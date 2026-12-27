@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-27 19:47",
+ "generated_at": "2026-12-27 20:09",
  "recent_days": 7,
  "industries": [
   {
@@ -305,15 +305,6 @@ window.DATA = {
      "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管"
     },
     {
-     "title": "Transforming raw NMR spectra into precise molecular structures",
-     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-     "time": "12-23 23:21",
-     "ts": 1798039270,
-     "summary": "General Science",
-     "source": "Google Research",
-     "zh": "将原始 NMR 光谱转化为精确的分子结构"
-    },
-    {
      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
      "time": "12-23 23:00",
@@ -366,24 +357,6 @@ window.DATA = {
      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to gro",
      "source": "KDnuggets",
      "zh": "商业自动化人工智能：如何利用人工智能代理、工具和真实示例来构建和运营一家公司"
-    },
-    {
-     "title": "Embedding-free topic discovery in Google Shopping",
-     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-     "time": "12-22 23:57",
-     "ts": 1797955060,
-     "summary": "Machine Intelligence",
-     "source": "Google Research",
-     "zh": "Google 购物中的免嵌入主题发现"
-    },
-    {
-     "title": "Bringing real-time security oversight to AI agents",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "time": "12-22 22:02",
-     "ts": 1797948166,
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "source": "DeepMind",
-     "zh": "为人工智能代理带来实时安全监督"
     },
     {
      "title": "An update on OpenAI’s approach to safety cases",
@@ -1697,6 +1670,51 @@ window.DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "time": "12-26 16:47",
+     "ts": 1798274864,
+     "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction d",
+     "source": "The Hacker News",
+     "zh": "Nexi 违规泄露了约 42,000 笔交易的卡数据，其中包括一些 CVV"
+    },
+    {
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "time": "12-26 14:46",
+     "ts": 1798267571,
+     "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a ",
+     "source": "The Hacker News",
+     "zh": "WebRTC Skimmer 可能窃取了 32,000 多名 Supré 客户的信用卡数据"
+    },
+    {
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "time": "12-26 06:10",
+     "ts": 1798236654,
+     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to",
+     "source": "The Hacker News",
+     "zh": "国际刑警组织主导的网络欺诈行动查获 1.42 亿美元，识别 5,760 名嫌疑人"
+    },
+    {
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+     "time": "12-26 02:28",
+     "ts": 1798223332,
+     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's netwo",
+     "source": "The Hacker News",
+     "zh": "攻击者在 WordPress 活动中滥用大学防火墙，扫描了超过 351,000 个站点"
+    },
+    {
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "time": "12-25 23:53",
+     "ts": 1798214027,
+     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The atta",
+     "source": "The Hacker News",
+     "zh": "管理员修复了关键的预授权 RCE 缺陷，但官方 Docker 镜像仍然发布有漏洞的版本"
+    },
+    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "time": "12-24 22:30",
@@ -1759,12 +1777,85 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+     "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+     "time": "12-27 20:00",
+     "ts": 1798372800,
+     "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+     "source": "WIRED",
+     "zh": "XGody Gimbal N8 投影仪评测：在竞争中脱颖而出"
+    },
+    {
+     "title": "电商行业最难的一年，可能马上来了",
+     "url": "https://www.huxiu.com/article/4917426.html?f=rss",
+     "time": "12-27 19:54",
+     "ts": 1798372462,
+     "summary": "本文来自微信公众号： 新眸 ，作者：鹿尧中国电商需要重新思考怎么赚钱。新眸原创·作者|鹿尧前段时间，我们编辑部讨论了一个问题：明年，会不会是电商行业最难的一年？之所以产生这个疑问，并不是觉得哪家平台的增长遇到了麻烦，而是放眼整个行业，我们发现，过去几年，电商巨头们似乎已经把能尝试的业务形态都尝试了一遍。淘宝做内容，抖音",
+     "source": "虎嗅"
+    },
+    {
+     "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
+     "url": "https://www.ithome.com/1/048/226.htm",
+     "time": "12-27 19:52",
+     "ts": 1798372379,
+     "summary": "IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版），即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。比亚迪强调，此次推出的是城市领航功能，而非此前规划的记忆领航功能。过去，天神之眼 C 为“智驾平权”而来，如今则要实现“城市领航平权”",
+     "source": "IT之家"
+    },
+    {
+     "title": "比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能",
+     "url": "https://www.ithome.com/1/048/225.htm",
+     "time": "12-27 19:48",
+     "ts": 1798372087,
+     "summary": "IT之家 12 月 27 日消息，比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地，还需要等待相关法规和配套体系完善。他提到，智能网联汽车自动驾驶系统安全要求将于 2027 年 7 月 1 日实施，届时车企可开展产品合规测试。但公告准入、车辆上牌及道",
+     "source": "IT之家"
+    },
+    {
      "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
      "url": "https://www.huxiu.com/article/4917422.html?f=rss",
      "time": "12-27 19:41",
      "ts": 1798371665,
      "summary": "本文来自微信公众号： 华尔街见闻 ，作者：李佳AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。摩根大通最新发布的报告显示，Alphabet、亚马逊、Meta、SpaceX、微软和",
      "source": "虎嗅"
+    },
+    {
+     "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+     "url": "https://www.tmtpost.com/8254454.html",
+     "time": "12-27 19:39",
+     "ts": 1798371565,
+     "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "老外开始组团来中国看病了",
+     "url": "https://www.tmtpost.com/8254413.html",
+     "time": "12-27 19:39",
+     "ts": 1798371560,
+     "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+     "url": "https://www.tmtpost.com/8238826.html",
+     "time": "12-27 19:39",
+     "ts": 1798371554,
+     "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+     "url": "https://www.tmtpost.com/8254202.html",
+     "time": "12-27 19:38",
+     "ts": 1798371514,
+     "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
+     "url": "https://www.tmtpost.com/8254365.html",
+     "time": "12-27 19:38",
+     "ts": 1798371501,
+     "summary": "能源央企正在通过怎样的组织调整，争夺下一轮大型能源项目开发和综合能源服务市场？",
+     "source": "钛媒体"
     },
     {
      "title": "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
@@ -1800,29 +1891,12 @@ window.DATA = {
      "source": "IT之家"
     },
     {
-     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-     "url": "https://eprint.iacr.org/2026/3595",
-     "time": "12-27 19:10",
-     "ts": 1798369856,
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 36 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "SHA-512 的新碰撞攻击（37 步和 38 步实际碰撞）"
-    },
-    {
      "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
      "url": "https://www.huxiu.com/article/4917420.html?f=rss",
      "time": "12-27 19:10",
      "ts": 1798369835,
      "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队“没必要追赶AI，毕竟三个月就从5.6升级到了6.1，不如大睡一觉。”这句“大睡理论”最近传得很广，说的也没错。但另一面容易被忽略：三个月，一份AI导演的薪资，也能狂降35%-45%。也就是说，早学三个月，仍然有优势。2026年9月23日，某家头部剧集公司北京地区挂出",
      "source": "虎嗅"
-    },
-    {
-     "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
-     "url": "https://www.ithome.com/1/048/220.htm",
-     "time": "12-27 19:08",
-     "ts": 1798369735,
-     "summary": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲",
-     "source": "IT之家"
     },
     {
      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
@@ -1852,60 +1926,12 @@ window.DATA = {
      "zh": "振动打印是制造业的未来"
     },
     {
-     "title": "2027 款九号 N3 系列电动摩托车发布，首发 4399 元起",
-     "url": "https://www.ithome.com/1/048/219.htm",
-     "time": "12-27 18:56",
-     "ts": 1798369002,
-     "summary": "IT之家 12 月 27 日消息，九号公司今日发布了 2027 款九号 N3 系列电摩，九号 N3 80 新品首发价 4399 元起，九号 N3 90 新品首发价 4899 元起，12 月 27 日 19:00 正式开启新品预约。据介绍，新品最大功率 2300W，极速可达 55km/h，配备 40L 大座桶及 400m",
-     "source": "IT之家"
-    },
-    {
-     "title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
-     "url": "https://www.tmtpost.com/8253360.html",
-     "time": "12-27 18:52",
-     "ts": 1798368752,
-     "summary": "OpenAI发布《献给另一台机器的十四行诗》。",
-     "source": "钛媒体"
-    },
-    {
-     "title": "王兴为什么把“小美”放在美团主App之外",
-     "url": "https://www.tmtpost.com/8253864.html",
-     "time": "12-27 18:52",
-     "ts": 1798368746,
-     "summary": "王兴不想让美团AI掉队。",
-     "source": "钛媒体"
-    },
-    {
-     "title": "繁荣的HBM市场，难救存储毛利率",
-     "url": "https://www.tmtpost.com/8254393.html",
-     "time": "12-27 18:52",
-     "ts": 1798368737,
-     "summary": "存储芯片盈利的达摩克利斯之剑仍悬于头顶。",
-     "source": "钛媒体"
-    },
-    {
-     "title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
-     "url": "https://www.tmtpost.com/8254397.html",
-     "time": "12-27 18:52",
-     "ts": 1798368731,
-     "summary": "北理智车：世界首创车载电磁弹射系统。",
-     "source": "钛媒体"
-    },
-    {
      "title": "女股神，看错了AI周期",
      "url": "https://www.huxiu.com/article/4917417.html?f=rss",
      "time": "12-27 18:42",
      "ts": 1798368130,
      "summary": "短缺，也可能是泡沫的序章",
      "source": "虎嗅"
-    },
-    {
-     "title": "限速与大睡，AI时代的“囚徒困境”",
-     "url": "https://www.tmtpost.com/8254449.html",
-     "time": "12-27 18:40",
-     "ts": 1798368033,
-     "summary": "AI正在步入速度控制权的争夺。",
-     "source": "钛媒体"
     },
     {
      "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
@@ -1924,32 +1950,6 @@ window.DATA = {
      "source": "虎嗅"
     },
     {
-     "title": "Climate Change Is Coming for Your Cup of Coffee",
-     "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-     "time": "12-27 18:30",
-     "ts": 1798367400,
-     "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-     "source": "WIRED",
-     "zh": "气候变化将影响您的咖啡"
-    },
-    {
-     "title": "封堵Personal Agent一年多后，亚马逊先向这家创业公司松口",
-     "url": "https://www.huxiu.com/article/4917414.html?f=rss",
-     "time": "12-27 18:25",
-     "ts": 1798367152,
-     "summary": "OpenAI和Meta会甘心只给亚马逊做导流吗？",
-     "source": "虎嗅"
-    },
-    {
-     "title": "Asahi Linux Progress Linux 7.4",
-     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-     "time": "12-27 18:13",
-     "ts": 1798366434,
-     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 60 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Asahi Linux 进度 Linux 7.4"
-    },
-    {
      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
      "url": "https://www.techmeme.com/261227/p7#a261227p7",
      "time": "12-27 18:01",
@@ -1965,24 +1965,6 @@ window.DATA = {
      "ts": 1798364873,
      "summary": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远",
      "source": "Solidot"
-    },
-    {
-     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-     "url": "https://www.nippon.com/en/articles/-/58275",
-     "time": "12-27 17:16",
-     "ts": 1798362999,
-     "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 122 # Comments: 69",
-     "source": "Hacker News",
-     "zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”"
-    },
-    {
-     "title": "Ask HN: Writing a Book",
-     "url": "https://news.ycombinator.com/item?id=51071910",
-     "time": "12-27 17:00",
-     "ts": 1798362001,
-     "summary": "I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback? Comments URL: https://news.ycombinator.com/item?id=51071910",
-     "source": "Hacker News",
-     "zh": "询问 HN：写一本书"
     },
     {
      "title": "巴西站点素材本地化后，关税信息反而拉低转化？",
@@ -2007,15 +1989,6 @@ window.DATA = {
      "ts": 1798358886,
      "summary": "上个月越南站跨境店保证金一扣，现金流直接紧了：我们做手机壳和车载支架，5人团队，月备货预算约8万元，走Shopee越南跨境店，毛利率18%。测了三个SKU，其中蓝牙耳机壳退货率12%，退货运费加弃件损失吃掉全部利润；手机壳退货率4%但客单价低，保证金占压后不敢多备货。现在卡在选品上：是继续压低价走量，还是砍掉高退货品类",
      "source": "白鲸出海"
-    },
-    {
-     "title": "OSMates, Parallels Alternative for macOS",
-     "url": "https://osmates.com/",
-     "time": "12-27 15:54",
-     "ts": 1798358058,
-     "summary": "Article URL: https://osmates.com/ Comments URL: https://news.ycombinator.com/item?id=51071534 Points: 11 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "OSMates，macOS 的 Parallels 替代方案"
     },
     {
      "title": "德国市场素材本地化后CPI反而涨了，是素材方向错了还是买量结构问题？",
@@ -2237,6 +2210,15 @@ window.DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+     "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+     "time": "12-27 20:00",
+     "ts": 1798372800,
+     "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to ",
+     "source": "9to5Google",
+     "zh": "沃尔玛在商店推出触碰支付后，在应用程序中添加了 Google Pay"
+    },
+    {
      "title": "Ulefone Armor 35 Pro hands-on",
      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
      "time": "12-27 17:02",
@@ -2397,15 +2379,6 @@ window.DATA = {
      "zh": "Android Auto 解决方案将 YouTube 应用引入更多汽车 [图库]"
     },
     {
-     "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-     "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-     "time": "12-25 23:40",
-     "ts": 1798213200,
-     "summary": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
-     "source": "9to5Google",
-     "zh": "谷歌分享了展示迄今为止每个 Pixel 内部的壁纸 [图库]"
-    },
-    {
      "title": "Merry Christmas and happy holidays from DPReview!",
      "url": "https://www.dpreview.com/articles/holiday-greetings-2026/",
      "time": "12-25 19:36",
@@ -2510,36 +2483,60 @@ window.DATA = {
    "total": 13,
    "items": [
     {
+     "title": "九号公司智能电动车国内累计出货量超1400万台 王野称不参与低水平价格竞争",
+     "url": "https://finance.eastmoney.com/news/11134,202612273965257421.html",
+     "time": "12-27 19:54",
+     "ts": 1798372454,
+     "summary": "12月27日消息，界面新闻获悉，九号公司在2027经销商大会上披露，其智能电动车国内累计出货量已超1400万台。九号公司联合创始人兼CEO王野表示，下一阶段将不参与低水平价格竞争，加大电芯、电池包及扁线电机等核心技术的自研投入，加快九号和赛格威双品牌的海外市场拓展。 九号公司同日发布N5系列、2027款N3等多款新品，",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "岱勒新材：新业务导入国际知名消费电子龙头供应链",
+     "url": "https://finance.eastmoney.com/news/11219,202612273965256221.html",
+     "time": "12-27 19:42",
+     "ts": 1798371720,
+     "summary": "岱勒新材(300700)在路演活动中表示，公司加快高端智能装备、消费电子新材料业务落地，目前该项业务已成功导入国际知名消费电子龙头供应链。截至目前，公司业务转型的新产品以及产能建设已基本完成，新业务订单已逐步取得，部分新材料产品逐步通过验证，从而迎接下一阶段的产能释放。（文章来源：人民财讯）",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
+     "url": "https://wallstreetcn.com/articles/3788997",
+     "time": "12-27 19:40",
+     "ts": 1798371634,
+     "summary": "全球央行购金潮仍在延续，但增持逻辑正在发生变化：未来可能有更多国家加入购金行列，但随着部分先行买家逐渐接近配置目标，各国购金行为将更加分散，也更加看重价格。 东方汇理投资研究院（Amundi Investment Institute）近日发布报告指出，近期黄金回调主要受到美联储政策预期重新定价、美元走强及市场仓位拥挤等",
+     "source": "华尔街见闻"
+    },
+    {
+     "title": "如何穿透一家公司的利润表？这部四十年前的经典影片，值得投资者借鉴",
+     "url": "https://finance.eastmoney.com/news/11215,202612273965256458.html",
+     "time": "12-27 19:39",
+     "ts": 1798371540,
+     "summary": "一家航空公司，怎样才能多赚些钱？ 年轻的证券经纪人巴德有不少主意。比如，改造一下老旧的订票系统。一个愿意花379美元买机票的旅客，何必只收他79美元？再比如，调整支线航班，增设航空枢纽，想办法让飞机上的空座位少一些。 他的合伙人戈登·盖柯也有小妙招儿，而且药效更猛—— 直接把飞机卖了。 奥利弗·斯通执导的1987年上映",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "百胜中国：12月24日斥资845.67万港元及330万美元回购8.29万股",
+     "url": "https://finance.eastmoney.com/news/11223,202612273965256314.html",
+     "time": "12-27 19:39",
+     "ts": 1798371540,
+     "summary": "百胜中国（09987.HK）发布翌日披露报表，2026年12月24日，公司于香港联交所回购2.06万股，每股最高购回价414.2港元，每股最低购回价409港元，付出的价格总额845.67万港元；于纽约证券交易所回购6.24万股，每股最高购回价52.99美元，每股最低购回价52.75美元，付出的价格总额330万美元。上述",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "【明日主题前瞻】前沿科技角逐的必争之地，量子多领域已步入产业化进程",
+     "url": "https://finance.eastmoney.com/news/11134,202612273965255356.html",
+     "time": "12-27 19:33",
+     "ts": 1798371203,
+     "summary": "【热点导读】 前沿科技角逐的必争之地，量子多领域已步入产业化进程 Kimi组建团队探索具身智能，舞肌前算法研究员加盟 西湖大学用阿里AI研发帕金森新药，获FDA人体试验许可 国际证监会组织敦促市场加快向后量子密码学迁移 人形机器人产业高速发展，谐波减速器需求持续提升 【主题详情】 前沿科技角逐的必争之地，量子多领域已步",
+     "source": "东方财富股票"
+    },
+    {
      "title": "12月27日晚间沪深上市公司重大事项公告最新快递",
      "url": "https://finance.eastmoney.com/news/1345,202612273965253897.html",
      "time": "12-27 19:30",
      "ts": 1798371037,
      "summary": "沪深两市多家上市公司12月27日晚间发布公司公告，以下为重要公告汇总。 【品大事】 德明利：增资宏祺芯已完成工商变更登记，公司持股7.05% 德明利披露投资进展公告，公司已与深圳市宏祺芯科技有限责任公司（简称“宏祺芯”）签订增资认购协议、战略合作协议；公司关联方杜铁军、深圳市铭宏芯企业管理合伙企业（有限合伙）已与宏祺芯",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "三井住友金融集团计划收购Yes Bank 耗资超过1.3万亿日元",
-     "url": "https://finance.eastmoney.com/news/1416,202612273965253973.html",
-     "time": "12-27 19:25",
-     "ts": 1798370758,
-     "summary": "三井住友金融集团计划收购Yes Bank，耗资超过1.3万亿日元。（文章来源：财联社）",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "纳斯达克100ETF大成将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理",
-     "url": "https://stock.eastmoney.com/news/11622,202612273965254126.html",
-     "time": "12-27 19:25",
-     "ts": 1798370733,
-     "summary": "纳斯达克100ETF大成(159513)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。（文章来源：财联社）",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "纳指科技ETF景顺将于2026年12月28日开市起停牌 自2026年12月28日10:30起复牌 停牌期间赎回业务照常办理",
-     "url": "https://stock.eastmoney.com/news/11622,202612273965254059.html",
-     "time": "12-27 19:25",
-     "ts": 1798370724,
-     "summary": "纳指科技ETF景顺(159509)将于2026年12月28日开市起停牌，自2026年12月28日10:30起复牌，停牌期间赎回业务照常办理。（文章来源：财联社）",
-     "source": "东方财富股票"
+     "source": "东方财富资讯"
     },
     {
      "title": "融资资金出逃股曝光（附名单）",
@@ -2547,7 +2544,7 @@ window.DATA = {
      "time": "12-27 19:25",
      "ts": 1798370700,
      "summary": "近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计225.15亿元。 融资净偿还方面，电子金额排在首位，为61.08亿元；通信随后，净偿还额34.98亿元；银行、机械设备、电力设备、计算机和非银金融净偿还额均超过10亿元。融资净",
-     "source": "东方财富股票"
+     "source": "东方财富资讯"
     },
     {
      "title": "IPO年终观察室｜问询、过会阶段卡壳 越疆科技等超50家公司还在闯关",
@@ -2671,14 +2668,6 @@ window.DATA = {
      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
      "source": "CNBC",
      "zh": "中国的相似汽车迫使西方汽车制造商在两条战线上展开战斗"
-    },
-    {
-     "title": "全球房地产都在崩盘",
-     "url": "https://wallstreetcn.com/articles/3788987",
-     "time": "12-27 13:04",
-     "ts": 1798347863,
-     "summary": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示，今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个",
-     "source": "华尔街见闻"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -3030,6 +3019,15 @@ window.DATA = {
    "total": 8,
    "items": [
     {
+     "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+     "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
+     "time": "12-27 20:00",
+     "ts": 1798372800,
+     "summary": "Humanity's future on other worlds may run through hidden networks of ancient holes, hollowed out by long-dormant volcanoes.Lava tubes are natural tunnels formed",
+     "source": "Live Science",
+     "zh": "“我们正试图了解我们可以在另一个星球上的熔岩管中预见到什么”：与研究地球熔岩管以作为月球未来基地的火山学家会面"
+    },
+    {
      "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
      "url": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
      "time": "12-27 19:00",
@@ -3082,15 +3080,6 @@ window.DATA = {
      "summary": "From a curious burrowing owlet to a real-life roadrunner chase, the 2026 Nikon Comedy Wildlife Awards captured some of nature’s funniest moments that seem like ",
      "source": "Live Science",
      "zh": "你见过比这更有趣的动物视频吗？"
-    },
-    {
-     "title": "What does 'coelacanth' mean?",
-     "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
-     "time": "12-26 22:00",
-     "ts": 1798293600,
-     "summary": "Science word of the day: CoelacanthPronunciation: SEE'-luh-kanthWhat it means: A coelacanth is a lobe-finned deep-sea fish that is considered a \"living fossil.\"",
-     "source": "Live Science",
-     "zh": "“腔棘鱼”是什么意思？"
     },
     {
      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
