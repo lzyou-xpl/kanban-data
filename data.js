@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-27 20:09",
+ "generated_at": "2026-12-27 20:15",
  "recent_days": 7,
  "industries": [
   {
@@ -305,6 +305,15 @@ window.DATA = {
      "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管"
     },
     {
+     "title": "Transforming raw NMR spectra into precise molecular structures",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+     "time": "12-23 23:21",
+     "ts": 1798039270,
+     "summary": "General Science",
+     "source": "Google Research",
+     "zh": "将原始 NMR 光谱转化为精确的分子结构"
+    },
+    {
      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
      "time": "12-23 23:00",
@@ -357,6 +366,24 @@ window.DATA = {
      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to gro",
      "source": "KDnuggets",
      "zh": "商业自动化人工智能：如何利用人工智能代理、工具和真实示例来构建和运营一家公司"
+    },
+    {
+     "title": "Embedding-free topic discovery in Google Shopping",
+     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+     "time": "12-22 23:57",
+     "ts": 1797955060,
+     "summary": "Machine Intelligence",
+     "source": "Google Research",
+     "zh": "Google 购物中的免嵌入主题发现"
+    },
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "time": "12-22 22:02",
+     "ts": 1797948166,
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+     "source": "DeepMind",
+     "zh": "为人工智能代理带来实时安全监督"
     },
     {
      "title": "An update on OpenAI’s approach to safety cases",
@@ -930,6 +957,15 @@ window.DATA = {
      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough f",
      "source": "The Verge Transport",
      "zh": "欧洲终于制造出世界一流的电动汽车——但美国人会为此付出代价吗？"
+    },
+    {
+     "title": "How China’s EVs became an existential threat to the US",
+     "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "time": "12-22 22:57",
+     "ts": 1797951440,
+     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Micha",
+     "source": "The Verge Transport",
+     "zh": "中国的电动汽车如何成为美国的生存威胁"
     },
     {
      "title": "Volkswagen is the canary in China’s automotive coal mine",
@@ -1777,6 +1813,30 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
+     "url": "https://www.ithome.com/1/048/237.htm",
+     "time": "12-27 20:11",
+     "ts": 1798373500,
+     "summary": "IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。官方称：她刚柔并济、身手矫健。优雅于外，以优雅勾勒科技之美，精密于内，以精密承载高阶智能。她让具身智能不止被看见，更被感知。这不止是一次新品发布，更是一",
+     "source": "IT之家"
+    },
+    {
+     "title": "51.1万一张卡：国产算力的价格，正在被集采规则重写",
+     "url": "https://www.huxiu.com/article/4917425.html?f=rss",
+     "time": "12-27 20:10",
+     "ts": 1798373438,
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣12月15日，中国移动公示第二批超节点集采候选人：52,160卡，七家报价265.73亿元到267.39亿元（不含税），按报价区间中值静态测算约266.56亿元，摊到每卡约51.1万元。10月第一批是20,480卡、约116.60亿元（不含税），每卡约56.9",
+     "source": "虎嗅"
+    },
+    {
+     "title": "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台",
+     "url": "https://www.ithome.com/1/048/236.htm",
+     "time": "12-27 20:08",
+     "ts": 1798373321,
+     "summary": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九号公司联合创始人兼 CEO 王野表示，下一阶段将不参与低水平价格竞争，加大电芯、电池包及扁线电机等核心技术的自研投入，加快九号和赛格威（SEGWAY）双品牌的海外市场拓展。据官",
+     "source": "IT之家"
+    },
+    {
      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
      "time": "12-27 20:00",
@@ -1866,14 +1926,6 @@ window.DATA = {
      "source": "IT之家"
     },
     {
-     "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-     "url": "https://www.ithome.com/1/048/223.htm",
-     "time": "12-27 19:33",
-     "ts": 1798371195,
-     "summary": "IT之家 12 月 27 日消息，据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示，为减少面向公众推出的 AI 服务“全民 AI”自上线以来接连暴露的推理错误，SK 电讯（SKT）、KT 和 Kakao 三大参与企业已通过追加模型训练等方式展开全面整改。该服务于韩国当地时间 12 月 15 日正",
-     "source": "IT之家"
-    },
-    {
      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
      "time": "12-27 19:30",
@@ -1881,14 +1933,6 @@ window.DATA = {
      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
      "source": "WIRED",
      "zh": "冷聚变的梦想正试图起死回生"
-    },
-    {
-     "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
-     "url": "https://www.ithome.com/1/048/222.htm",
-     "time": "12-27 19:29",
-     "ts": 1798370970,
-     "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Company Limited，面向海外市场：HONOR 800（LIN-NX9）与 HONOR 800 Pro Max（LNP-NX9）。据数据库截图记录，两条登记仅列出品牌、机型名",
-     "source": "IT之家"
     },
     {
      "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
@@ -1940,14 +1984,6 @@ window.DATA = {
      "ts": 1798367586,
      "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.6",
      "source": "Solidot"
-    },
-    {
-     "title": "530 亿是认缴，1000 亿是计划：中国移动的账怎么算？",
-     "url": "https://www.huxiu.com/article/4917416.html?f=rss",
-     "time": "12-27 18:30",
-     "ts": 1798367425,
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣，原文标题：《530 亿是认缴，1000 亿是计划：中国移动的账怎么算？》530亿元认缴，出资期限到2031年12月15日；第一年账上能有多少钱，工商登记看不到。能确定的是最晚期限，不能确定的是实缴节奏。12月23日，中移智算科技（北京）有限公司登记成立，由中",
-     "source": "虎嗅"
     },
     {
      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
