@@ -1,8 +1,471 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-28 13:12",
+ "generated_at": "2026-12-28 13:36",
  "recent_days": 7,
  "industries": [
+  {
+   "key": "macro",
+   "name": "财经 / 宏观",
+   "accent": "#eab308",
+   "total": 13,
+   "items": [
+    {
+     "title": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
+     "url": "https://seekingalpha.com/news/4686761-japan-retail-sales-slow-to-22-yy-in-november-industrial-production-ticks-up-02-mm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 13:31",
+     "ts": 1798435897,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "日本 11 月零售额同比放缓至 2.2%；工业生产环比增长 0.2%"
+    },
+    {
+     "title": "凯莱英回应股价跌停：经营情况正常，未看到行业对CDMO板块不看好信号",
+     "url": "https://stock.eastmoney.com/news/11215,202612283965503695.html",
+     "time": "12-28 13:29",
+     "ts": 1798435748,
+     "summary": "12月28日盘中，国内CDMO（医药合同研发生产机构）龙头凯莱英（SZ002821）股价跌停，跌停封单额为1830.08万元。截至发稿，当日成交额为11.25亿元。此前，公司的股价已然承压，近5日累计下跌14.07%。公司最新市值457亿元，盘面弱势尽显。 根据Wind数据（2026年三季报），凯莱英排名前九的股东中，",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "智谱(02513.HK)午后跌幅扩大至10%",
+     "url": "https://hk.eastmoney.com/news/1535,202612283965509498.html",
+     "time": "12-28 13:23",
+     "ts": 1798435401,
+     "summary": "智谱(02513.HK)午后跌幅扩大至10%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示 部分国有大行近期开展排查",
+     "url": "https://stock.eastmoney.com/news/11219,202612283965508127.html",
+     "time": "12-28 13:23",
+     "ts": 1798435390,
+     "summary": "近期，企业账户资金安全风险引发银行业关注。财联社记者注意到，泉州银行、杭州银行相继发布风险提示，提醒企业客户加强财务系统及相关服务器安全管理，防范系统遭非法入侵后引发资金损失。 其中，泉州银行于12月25日提示，近期省内外出现多起企业财务系统被犯罪分子攻击后转移大笔企业账户资金的案件，损失较大；杭州银行则于12月27日",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "韩股大跌！SK海力士跌超4% 芯片管制法案冲击HBM预期",
+     "url": "https://finance.eastmoney.com/news/1345,202612283965509045.html",
+     "time": "12-28 13:22",
+     "ts": 1798435367,
+     "summary": "12月28日，韩股跌幅扩大，韩国综合指数跌超2%。个股中，三星电子跌2%，SK海力士跌超4%。 消息面上，美国总统唐纳德·特朗普当地时间周日发帖称，他将允许2026年《出口管制现代化法案》在没有他签署的情况下成为法律，称该法案没有必要，并且对美中关系有害。 “我不会签署2026年出口管制现代化法案，因为它没有必要，而且",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
+     "url": "https://seekingalpha.com/news/4686760-boj-december-summary-signals-backing-for-further-rate-hikes-while-urging-caution-above-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 13:21",
+     "ts": 1798435310,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "日本央行 12 月摘要暗示支持进一步加息，同时敦促在 1.5% 以上保持谨慎"
+    },
+    {
+     "title": "断腕汇源、回购注销、增持托底，*ST国中“拆雷”进入最关键时刻",
+     "url": "https://finance.eastmoney.com/news/11215,202612283965511545.html",
+     "time": "12-28 13:20",
+     "ts": 1798435241,
+     "summary": "截至今日午盘，*ST国中（600187.SH）已连续五个交易日股价运行在1元红线以下。与此同时，公司抛出了一份重大资产出售提示性公告：拟转让持有的诸暨文盛汇36.486%股份，彻底退出对北京汇源的长达四年的间接投资。 从2022年高调牵手汇源，到2025年因汇源审计困局被出具保留意见、内控“无法表示意见”，再到如今断腕",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "创业板指半日上涨0.48% 通信行业领涨",
+     "url": "http://www.eeo.com.cn/2026/1228/1143048.shtml",
+     "time": "12-28 13:13",
+     "ts": 1798434808,
+     "summary": "12月28日，截至上午收盘，万得数据显示，上证指数报3554.36点；深证成指报10292.25点；创业板指报2199.78点，上涨0.48%。沪深北三市半日成交额合计7712亿元。申万一级行业中，通信行业领涨，涨幅为1.95%；建筑材料涨1.49%，机械设备涨0.89%，钢铁涨0.85%，国防军工涨0.66%，电力设",
+     "source": "经济观察网"
+    },
+    {
+     "title": "Monday's EconomicCalendar",
+     "url": "https://seekingalpha.com/news/4686741-mondays-economiccalendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 13:00",
+     "ts": 1798434000,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "周一经济日历"
+    },
+    {
+     "title": "中国三峡集团原总经理助理柳地接受审查调查",
+     "url": "http://www.eeo.com.cn/2026/1228/1143034.shtml",
+     "time": "12-28 12:52",
+     "ts": 1798433532,
+     "summary": "【中国三峡集团原总经理助理柳地接受审查调查】中央纪委国家监委网站通报，中国三峡集团原总经理助理柳地涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国三峡集团纪检监察组纪律审查和湖北省荆门市监委监察调查。（中新经纬APP）",
+     "source": "经济观察网"
+    },
+    {
+     "title": "台海观澜 | 谁的台积电\n——2027年两岸关系展望（二）",
+     "url": "http://www.eeo.com.cn/2026/1228/1143036.shtml",
+     "time": "12-28 12:49",
+     "ts": 1798433340,
+     "summary": "美国商务部长卢特尼克在美国参议院银行委员会的听证会上说，英伟达的芯片是在台湾生产的，如果中国大陆攻击台湾，美国就会陷入大麻烦‌。",
+     "source": "经济观察网"
+    },
+    {
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "time": "12-28 12:04",
+     "ts": 1798430699,
+     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+     "source": "CNBC",
+     "zh": "新加坡指控 Nvidia 前客户 Megaspeed 涉嫌犯罪所得逾 1.62 亿美元"
+    },
+    {
+     "title": "刚刚直线拉升！3分钟集体涨停！一则消息突然引爆",
+     "url": "https://finance.eastmoney.com/news/1344,202612283965482330.html",
+     "time": "12-28 12:00",
+     "ts": 1798430450,
+     "summary": "光伏、锂电池概念股集体异动！ 今日（12月28日），光伏、锂电池概念股集体走强。开盘后3分钟内，滨海能源、东尼电子、福莱蒽特、时代万恒等直线拉升涨停；随后，国光电器、石大胜华、泰坦股份、兰石重装、海陆重工、锡装股份等陆续封板。 消息面上，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年要加强",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "下一代AI存储，巨头突然官宣，开始量产！资金加仓股出炉",
+     "url": "https://stock.eastmoney.com/news/11134,202612283965482571.html",
+     "time": "12-28 11:57",
+     "ts": 1798430227,
+     "summary": "市场目前普遍预计，2027年HBM及相关零部件的供给增速将较2026年有所放缓，供需格局的收紧进一步支撑了涨价预期。 SK海力士宣布量产HBM4E 12月27日，SK海力士在官网宣布，公司已完成面向人工智能的下一代超高性能DRAM产品HBM4E的开发，并开始量产。此次投入量产的是8层堆叠、容量32GB的HBM4E。 公",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "“白犀牛”显现！光纤涨停潮 明年或强劲修复(附股)",
+     "url": "https://finance.eastmoney.com/news/11139,202612283965480465.html",
+     "time": "12-28 11:48",
+     "ts": 1798429734,
+     "summary": "光纤概念周一走强，截至午间收盘，长进光子20CM涨停，至纯科技、通鼎互联、永鼎股份等涨停。 国家统计局数据显示，今年前11个月计算机、通信和其他电子设备制造业利润同比增长1.0倍，其中算力驱动推高光纤光缆行业景气度，光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍。 光大证券研报观点指出，光纤行业核心需求正从传统&",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "一则大消息！电池赛道多股涨停 行业从“卷价格”转向“卷价值”(附股)",
+     "url": "https://finance.eastmoney.com/news/11822,202612283965480276.html",
+     "time": "12-28 11:47",
+     "ts": 1798429655,
+     "summary": "12月28日，电池板块逆势走高，石大胜华、时代万恒、滨海能源均强势封板，ST南都、曼恩斯特、尚水智能涨超10%，力佳科技、龙蟠科技、科恒股份、先惠技术、紫竹高科等多股跟涨。 消息面上，工信部部署2027年重点工作，明确提到将做好锂电池等行业的产能调控，而当锂电产业链“反内卷”向纵深推进，有企业表态“亏本的单子不接了”。",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "time": "12-28 10:29",
+     "ts": 1798424942,
+     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+     "source": "CNBC",
+     "zh": "特朗普称美联储是美国“最危险的敌人”，呼吁降低利率"
+    },
+    {
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+     "time": "12-28 09:02",
+     "ts": 1798419720,
+     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+     "source": "MarketWatch",
+     "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
+    },
+    {
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+     "time": "12-28 08:30",
+     "ts": 1798417800,
+     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+     "source": "MarketWatch",
+     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
+    },
+    {
+     "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+     "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+     "time": "12-28 08:15",
+     "ts": 1798416900,
+     "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+     "source": "MarketWatch",
+     "zh": "“我厌倦了被骗”：购买 SUV 可以打破我的“费率锁定”，并使我 1,700 美元的汽车保险翻倍。我能做些什么？"
+    },
+    {
+     "title": "Trump blasts chip export bill but lets it become law",
+     "url": "https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 07:53",
+     "ts": 1798415629,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "特朗普猛烈抨击芯片出口法案，但让它成为法律"
+    },
+    {
+     "title": "Trump calls the Fed America's 'biggest and most dangerous enemy'",
+     "url": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 07:32",
+     "ts": 1798414342,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "特朗普称美联储是美国“最大、最危险的敌人”"
+    },
+    {
+     "title": "Trump says he will let export-control bill become law without his signature",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "time": "12-28 06:58",
+     "ts": 1798412311,
+     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+     "source": "CNBC",
+     "zh": "特朗普表示，他将让出口管制法案在没有他签字的情况下成为法律"
+    },
+    {
+     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+     "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+     "time": "12-28 06:56",
+     "ts": 1798412160,
+     "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+     "source": "MarketWatch",
+     "zh": "准备好退休了吗？回答这 5 个问题，确保您下班后的生活是幸福的。"
+    },
+    {
+     "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+     "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+     "time": "12-28 06:45",
+     "ts": 1798411536,
+     "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+     "source": "CNBC",
+     "zh": "随着特朗普加强威胁，立法者对与古巴的潜在战争感到畏惧"
+    },
+    {
+     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+     "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+     "time": "12-28 05:54",
+     "ts": 1798408440,
+     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+     "source": "MarketWatch",
+     "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
+    },
+    {
+     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+     "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+     "time": "12-27 21:42",
+     "ts": 1798378926,
+     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+     "source": "CNBC",
+     "zh": "原子能部长表示伊朗的核活动“比以前更强”"
+    },
+    {
+     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+     "time": "12-22 05:00",
+     "ts": 1797886800,
+     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Decembe",
+     "source": "Federal Reserve",
+     "zh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效"
+    },
+    {
+     "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+     "time": "12-22 00:52",
+     "ts": 1797871961,
+     "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as ",
+     "source": "SEC",
+     "zh": "SEC 指控 Broad Street Capital Markets 及其首席执行官、首席交易员以及 SRN Advisors 及其联合创始人参与 6800 万美元的欺诈计划"
+    }
+   ]
+  },
+  {
+   "key": "fedgov",
+   "name": "美联储 / 财政部 / 白宫",
+   "accent": "#60a5fa",
+   "total": 11,
+   "items": [
+    {
+     "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26345/agency-information-collection-activities-proposed-collection-comment-request-provisions-pertaining",
+     "time": "12-28 13:00",
+     "ts": 1798434000,
+     "summary": "The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencie",
+     "source": "联邦公报 · 财政部",
+     "zh": "机构信息收集活动；拟议收藏；评论请求；有关外国人在美国进行某些投资的规定"
+    },
+    {
+     "title": "Notice of OFAC Sanctions Actions",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
+     "time": "12-28 13:00",
+     "ts": 1798434000,
+     "summary": "The U.S. Department of the Treasury&#39;s Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons whose property and interests in",
+     "source": "联邦公报 · 财政部",
+     "zh": "OFAC 制裁行动通知"
+    },
+    {
+     "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
+     "time": "12-28 13:00",
+     "ts": 1798434000,
+     "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
+     "source": "联邦公报 · 财政部",
+     "zh": "机构信息收集活动；对表格 15737 - 州长行政州灾难税减免请求的评论请求"
+    },
+    {
+     "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+     "time": "12-25 21:00",
+     "ts": 1798203600,
+     "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked D",
+     "source": "白宫 简报与声明",
+     "zh": "乔治·华盛顿将军横渡特拉华河 250 周年总统致辞"
+    },
+    {
+     "title": "Presidential Message on Christmas",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+     "time": "12-25 03:34",
+     "ts": 1798140879,
+     "summary": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. &#160;Two millennia later, this holy and joyous m",
+     "source": "白宫 简报与声明",
+     "zh": "总统圣诞节致辞"
+    },
+    {
+     "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+     "time": "12-25 01:30",
+     "ts": 1798133400,
+     "summary": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC ",
+     "source": "白宫 总统行动",
+     "zh": "保护美国工人免受企业白领工作外包的影响"
+    },
+    {
+     "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+     "time": "12-25 01:30",
+     "ts": 1798133400,
+     "summary": "SAFEGUARDING AMERICAN JOBS:&#160;Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authori",
+     "source": "白宫 新闻稿",
+     "zh": "情况说明书：唐纳德·J·特朗普总统保护美国工人免受企业白领工作外包的影响"
+    },
+    {
+     "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+     "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+     "time": "12-25 01:18",
+     "ts": 1798132727,
+     "summary": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump",
+     "source": "白宫 新闻稿",
+     "zh": "他们在说什么：特朗普总统签署历史性农业法案成为法律"
+    },
+    {
+     "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+     "time": "12-24 07:25",
+     "ts": 1798068306,
+     "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR",
+     "source": "白宫 总统行动",
+     "zh": "继续促进有利于科学、有利于农民的农业实践和研究"
+    },
+    {
+     "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+     "time": "12-24 06:47",
+     "ts": 1798066028,
+     "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy",
+     "source": "白宫 总统行动",
+     "zh": "保护补充营养援助计划的完整性"
+    },
+    {
+     "title": "Congressional Bill H.R. 11270 Signed into Law",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+     "time": "12-24 06:37",
+     "ts": 1798065479,
+     "summary": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the &#8220;Farm, Food, and National Security Act of 2026,&#8221; which further modif",
+     "source": "白宫 简报与声明",
+     "zh": "国会法案 H.R. 11270 签署成为法律"
+    },
+    {
+     "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+     "url": "https://home.treasury.gov/news/press-releases/sb0721",
+     "time": "12-24 02:21",
+     "ts": 1798050104,
+     "summary": "",
+     "source": "财政部 新闻稿",
+     "zh": "财政部发布《天才法案》最终规则，明确州级监管制度并建立过渡性安全港"
+    },
+    {
+     "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+     "time": "12-23 13:00",
+     "ts": 1798002000,
+     "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a &quo",
+     "source": "联邦公报 · 财政部",
+     "zh": "1996 年《个人责任和工作机会协调法案》对某些联邦可退还税收抵免的退还部分的适用"
+    },
+    {
+     "title": "Whistleblower Incentives and Protections",
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+     "time": "12-23 13:00",
+     "ts": 1798002000,
+     "summary": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information abou",
+     "source": "联邦公报 · 财政部",
+     "zh": "举报人的激励和保护"
+    },
+    {
+     "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+     "time": "12-23 13:00",
+     "ts": 1798002000,
+     "summary": "",
+     "source": "联邦公报 · 美联储",
+     "zh": "银行控制通知的变更；收购银行或银行控股公司的股份"
+    },
+    {
+     "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+     "time": "12-22 13:00",
+     "ts": 1797915600,
+     "summary": "",
+     "source": "联邦公报 · 美联储",
+     "zh": "银行控股公司的组建、收购和合并"
+    },
+    {
+     "title": "Updates to Regulatory Thresholds",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds",
+     "time": "12-22 13:00",
+     "ts": 1797915600,
+     "summary": "The Board of Governors of the Federal Reserve System (Board) is seeking comment on a proposed rule that would update certain non- statutory, fixed-dollar thresh",
+     "source": "联邦公报 · 美联储",
+     "zh": "监管阈值更新"
+    },
+    {
+     "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+     "time": "12-22 06:00",
+     "ts": 1797890400,
+     "summary": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) ",
+     "source": "白宫 简报与声明",
+     "zh": "第一夫人梅拉尼娅·特朗普在这一年创造了历史性的第一和持久的影响"
+    },
+    {
+     "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+     "time": "12-22 05:29",
+     "ts": 1797888560,
+     "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; Anthracite coal is an integral component used in electric arc furnace steelmaking, whic",
+     "source": "白宫 总统行动",
+     "zh": "调整美国无烟煤进口量"
+    },
+    {
+     "title": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
+     "url": "https://home.treasury.gov/news/press-releases/sb0720",
+     "time": "12-22 05:27",
+     "ts": 1797888431,
+     "summary": "",
+     "source": "财政部 新闻稿",
+     "zh": "财政部、国税局发布最终规则，保护可退还税收抵免免遭非法外国人滥用"
+    },
+    {
+     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+     "time": "12-22 05:00",
+     "ts": 1797886800,
+     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Decembe",
+     "source": "美联储 新闻稿",
+     "zh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效"
+    },
+    {
+     "title": "Treasury Takes Final Step to Begin Whistleblower Awards",
+     "url": "https://home.treasury.gov/news/press-releases/sb0719",
+     "time": "12-22 00:30",
+     "ts": 1797870640,
+     "summary": "",
+     "source": "财政部 新闻稿",
+     "zh": "财政部采取最后一步开始举报人奖励"
+    }
+   ]
+  },
   {
    "key": "ai",
    "name": "AI / 大模型",
@@ -305,15 +768,6 @@ window.DATA = {
      "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管"
     },
     {
-     "title": "Transforming raw NMR spectra into precise molecular structures",
-     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-     "time": "12-23 23:21",
-     "ts": 1798039270,
-     "summary": "General Science",
-     "source": "Google Research",
-     "zh": "将原始 NMR 光谱转化为精确的分子结构"
-    },
-    {
      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
      "time": "12-23 23:00",
@@ -368,15 +822,6 @@ window.DATA = {
      "zh": "商业自动化人工智能：利用人工智能代理建立和运营一家公司"
     },
     {
-     "title": "Embedding-free topic discovery in Google Shopping",
-     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-     "time": "12-22 23:57",
-     "ts": 1797955060,
-     "summary": "Machine Intelligence",
-     "source": "Google Research",
-     "zh": "Google 购物中的免嵌入主题发现"
-    },
-    {
      "title": "An update on OpenAI’s approach to safety cases",
      "url": "https://openai.com/index/openai-safety-cases-update",
      "time": "12-22 20:00",
@@ -402,24 +847,6 @@ window.DATA = {
      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
      "source": "OpenAI",
      "zh": "在加拿大开设 OpenAI 办事处"
-    },
-    {
-     "title": "Hardening Neural Networks for Space",
-     "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-     "time": "12-22 05:30",
-     "ts": 1797888600,
-     "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile",
-     "source": "BAIR Blog",
-     "zh": "强化太空神经网络"
-    },
-    {
-     "title": "Learning Continually from Inference Compute",
-     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-     "time": "12-22 04:54",
-     "ts": 1797886440,
-     "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose populati",
-     "source": "BAIR Blog",
-     "zh": "从推理计算中不断学习"
     },
     {
      "title": "Why biologists sense an AI reckoning ahead",
@@ -869,6 +1296,15 @@ window.DATA = {
      "zh": "可以是电动的，必须是柴油的：西门子的大型混合动力机车"
     },
     {
+     "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+     "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/",
+     "time": "12-27 21:00",
+     "ts": 1798376400,
+     "summary": "Even a free e-bike can't convince me to recommend this car.",
+     "source": "InsideEVs",
+     "zh": "如果您购买 VF8，VinFast 将免费赠送您一辆电动自行车（您仍然不应该）"
+    },
+    {
      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
      "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
      "time": "12-27 20:35",
@@ -885,6 +1321,42 @@ window.DATA = {
      "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the full article on CnE",
      "source": "CnEVPost",
      "zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系"
+    },
+    {
+     "title": "2026 Was The Year I Stopped Worrying About EV Range",
+     "url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
+     "time": "12-26 22:00",
+     "ts": 1798293600,
+     "summary": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
+     "source": "InsideEVs",
+     "zh": "2026 年是我不再担心电动汽车续航里程的一年"
+    },
+    {
+     "title": "The Rivian R2PD Is The First R2 Police Car",
+     "url": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
+     "time": "12-24 23:00",
+     "ts": 1798124400,
+     "summary": "Meet the R2PD, the first Rivian R2 turned into a police vehicle.",
+     "source": "InsideEVs",
+     "zh": "Rivian R2PD 是第一辆 R2 警车"
+    },
+    {
+     "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+     "url": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/",
+     "time": "12-24 22:00",
+     "ts": 1798120800,
+     "summary": "A new BMW i3 winter road trip test proves one thing: The best modern EVs make road trips a non-issue.",
+     "source": "InsideEVs",
+     "zh": "1,000 英里的冬季公路旅行需要多少充电时间？显然不多"
+    },
+    {
+     "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+     "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+     "time": "12-24 07:04",
+     "ts": 1798067046,
+     "summary": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
+     "source": "InsideEVs",
+     "zh": "你不能在家给特斯拉 Cyber​​cab 充电。这是解决方法"
     },
     {
      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
@@ -971,49 +1443,13 @@ window.DATA = {
      "source": "国际能源网"
     },
     {
-     "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
-     "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
-     "time": "12-28 12:02",
-     "ts": 1798430558,
-     "summary": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing",
-     "source": "CleanTechnica",
-     "zh": "向电动交通的转变正在世界各地开辟新的职业道路"
-    },
-    {
-     "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
-     "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
-     "time": "12-28 11:58",
-     "ts": 1798430292,
-     "summary": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point sof",
-     "source": "CleanTechnica",
-     "zh": "购买（和不购买）Rivian 股票的更多理由"
-    },
-    {
-     "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
-     "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
-     "time": "12-28 04:43",
-     "ts": 1798404180,
-     "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Delive",
-     "source": "CleanTechnica",
-     "zh": "Solaris 将向格丁尼亚交付 20 辆电动巴士"
-    },
-    {
-     "title": "It’s Game On For Big Power Vs. Little Power",
-     "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
-     "time": "12-28 04:25",
-     "ts": 1798403137,
-     "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in th",
-     "source": "CleanTechnica",
-     "zh": "强国对决的比赛开始了功率小"
-    },
-    {
-     "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
-     "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
-     "time": "12-27 12:48",
-     "ts": 1798346891,
-     "summary": "I&#8217;ve been driving electric for 15 years, and lately I&#8217;ve been thinking about an idea that sounds strange at first: climate has won transportation an",
-     "source": "CleanTechnica",
-     "zh": "气候已经赢得了电力和交通，下一阶段需要更多的实干者，更少的空谈者"
+     "title": "Firming Spain’s BESS financing",
+     "url": "https://www.pv-magazine.com/2026/12/28/firming-spains-bess-financing/",
+     "time": "12-28 13:00",
+     "ts": 1798434000,
+     "summary": "Energy storage is at a turning point in Spain. Significant regulatory advances have been made in the last few years, but these have not kept pace with the natio",
+     "source": "pv magazine",
+     "zh": "巩固西班牙 BESS 融资"
     },
     {
      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -1061,6 +1497,33 @@ window.DATA = {
      "zh": "尼日利亚能否成为石油强国和清洁能源领导者？"
     },
     {
+     "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+     "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+     "time": "12-25 16:30",
+     "ts": 1798187400,
+     "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded c",
+     "source": "pv magazine",
+     "zh": "农业光伏系统提高了西班牙葡萄园的葡萄产量"
+    },
+    {
+     "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+     "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+     "time": "12-24 22:52",
+     "ts": 1798123964,
+     "summary": "One attorney called the proposal &ldquo;half-baked.&rdquo; The National Electrical Manufacturers Association said &ldquo;it&rsquo;s clear the details will reall",
+     "source": "Utility Dive",
+     "zh": "美国能源部外国电网设备规则草案避免全面禁令，但缺乏细节"
+    },
+    {
+     "title": "Why hail risk matters for solar projects worldwide",
+     "url": "https://www.pv-magazine.com/2026/12/24/why-hail-risk-matters-for-solar-projects-worldwide/",
+     "time": "12-24 22:09",
+     "ts": 1798121381,
+     "summary": "As solar capacity continues to expand, understanding local hail exposure is increasingly important to protecting long-term performance. The post Why hail risk m",
+     "source": "pv magazine",
+     "zh": "为什么冰雹风险对全球太阳能项目很重要"
+    },
+    {
      "title": "The PV Review, 2026: High prices, low deployment and company shutdowns highlight uncertain solar financial dynamics",
      "url": "https://www.pv-tech.org/pv-review-2026-high-prices-low-deployment-company-shutdowns-uncertain-solar-financial-dynamics/",
      "time": "12-24 22:00",
@@ -1077,6 +1540,33 @@ window.DATA = {
      "summary": "As the year comes to an end, we bring you a recap of the most-read stories in 2026 covering cybersecurity, balcony solar and data centres.",
      "source": "PV Tech",
      "zh": "网络安全和阳台太阳能引领 PV Tech 2026 年十大故事"
+    },
+    {
+     "title": "Avalon revives 130 MW green hydrogen project in Spain",
+     "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+     "time": "12-24 18:30",
+     "ts": 1798108200,
+     "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW a",
+     "source": "pv magazine",
+     "zh": "Avalon 重启西班牙 130 兆瓦绿色氢能项目"
+    },
+    {
+     "title": "Swatten unveils 120 kWh C&I battery storage system",
+     "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
+     "time": "12-24 17:30",
+     "ts": 1798104600,
+     "summary": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten",
+     "source": "pv magazine",
+     "zh": "Swatten 推出 120 kWh C&I 电池存储系统"
+    },
+    {
+     "title": "Canary Media’s most-read stories of 2026",
+     "url": "https://www.canarymedia.com/articles/most-read-stories-2026",
+     "time": "12-24 16:30",
+     "ts": 1798101000,
+     "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, an",
+     "source": "Canary Media",
+     "zh": "Canary Media 2026 年阅读次数最多的故事"
     },
     {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
@@ -1124,6 +1614,33 @@ window.DATA = {
      "zh": "浮动离岸数据中心能否解决选址问题？ ——本周《清洁技术》"
     },
     {
+     "title": "My year-end gratitude list for California’s clean energy wins",
+     "url": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
+     "time": "12-24 02:00",
+     "ts": 1798048800,
+     "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the",
+     "source": "Canary Media",
+     "zh": "我对加州清洁能源胜利的年终感谢清单"
+    },
+    {
+     "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+     "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+     "time": "12-24 00:01",
+     "ts": 1798041705,
+     "summary": "It&rsquo;s a key &ldquo;speed to power&rdquo; lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+     "source": "Utility Dive",
+     "zh": "PPL 与 Camus Energy 合作开发数据中心灵活互连"
+    },
+    {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "time": "12-23 23:34",
+     "ts": 1798040053,
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power",
+     "source": "Utility Dive",
+     "zh": "Vistra 和亚马逊关注在宾夕法尼亚州部署 960 兆瓦 X-energy SMR"
+    },
+    {
      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
      "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
      "time": "12-23 22:58",
@@ -1151,6 +1668,15 @@ window.DATA = {
      "zh": "年度回顾：液流电池技术初创公司 CMBLU 探讨为何市场需要的不仅仅是锂离子电池"
     },
     {
+     "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+     "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+     "time": "12-23 20:50",
+     "ts": 1798030243,
+     "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower t",
+     "source": "Utility Dive",
+     "zh": "随着容量价格再次触及上限，PJM 面临“严重”的 16 吉瓦可靠性短缺"
+    },
+    {
      "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall",
      "url": "https://www.pv-tech.org/germany-ground-mount-pv-tender-oversubscribed/",
      "time": "12-23 20:05",
@@ -1158,6 +1684,24 @@ window.DATA = {
      "summary": "Germany has awarded 2.231GW of utility-scale solar PV capacity in its latest oversubscribed ground-mounted tender.",
      "source": "PV Tech",
      "zh": "由于平均价格下降，德国在最新的超额认购公用事业规模光伏招标中授予了 2.23GW 容量"
+    },
+    {
+     "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+     "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+     "time": "12-23 16:30",
+     "ts": 1798014600,
+     "summary": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the",
+     "source": "Canary Media",
+     "zh": "北卡罗来纳州的五个城镇获得清洁能源微电网联邦拨款"
+    },
+    {
+     "title": "What to read, watch, and play this holiday season if you’re into clean energy",
+     "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+     "time": "12-23 16:30",
+     "ts": 1798014600,
+     "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media te",
+     "source": "Canary Media",
+     "zh": "如果你喜欢清洁能源，这个假期该读什么、看什么、玩什么"
     },
     {
      "title": "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
@@ -1169,6 +1713,15 @@ window.DATA = {
      "zh": "分布式能源、人工智能和配电规划如何随着当今的电网发展并塑造未来？"
     },
     {
+     "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
+     "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+     "time": "12-23 01:51",
+     "ts": 1797961887,
+     "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according",
+     "source": "Utility Dive",
+     "zh": "LBNL 称零售电价上涨 20% 归咎于输电支出"
+    },
+    {
      "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
      "url": "https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity/",
      "time": "12-22 19:00",
@@ -1176,6 +1729,15 @@ window.DATA = {
      "summary": "Renewable energy is cheaper to build than ever, yet household electricity bills keep rising. Grid costs, gas pricing, and demand growth explain the gap, writes ",
      "source": "Renewable Energy World",
      "zh": "可再生能源越来越便宜。为什么这并不总是意味着更便宜的电力？"
+    },
+    {
+     "title": "Clean power is growing fast in the US. So are local bans on development.",
+     "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+     "time": "12-22 16:30",
+     "ts": 1797928200,
+     "summary": "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most r",
+     "source": "Canary Media",
+     "zh": "清洁能源在美国发展迅速。当地的开发禁令也是如此。"
     },
     {
      "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
@@ -1508,51 +2070,6 @@ window.DATA = {
    "total": 5,
    "items": [
     {
-     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-     "time": "12-28 12:34",
-     "ts": 1798432496,
-     "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last w",
-     "source": "The Hacker News",
-     "zh": "入侵者破坏了 Mistral AI 的 Vibe 沙箱，客户代码和未解秘密被曝光"
-    },
-    {
-     "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-     "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-     "time": "12-28 12:16",
-     "ts": 1798431380,
-     "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket co",
-     "source": "The Hacker News",
-     "zh": "Apache ActiveMQ 严重漏洞允许在启用 WebSocket 的代理上进行未经身份验证的 RCE"
-    },
-    {
-     "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-     "time": "12-28 11:49",
-     "ts": 1798429764,
-     "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, accordin",
-     "source": "The Hacker News",
-     "zh": "HaloPSA 的无登录漏洞公开后，Halo 使其整个托管 PSA 平台下线"
-    },
-    {
-     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-     "time": "12-28 11:04",
-     "ts": 1798427069,
-     "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it,",
-     "source": "The Hacker News",
-     "zh": "尽管有严格的模式行检查，但当用户打开文本文件时，Vim 漏洞仍可执行命令"
-    },
-    {
-     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-     "time": "12-26 16:47",
-     "ts": 1798274864,
-     "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction d",
-     "source": "The Hacker News",
-     "zh": "Nexi 违规泄露了约 42,000 笔交易的卡数据，其中包括一些 CVV"
-    },
-    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "time": "12-24 22:30",
@@ -1615,6 +2132,63 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+     "url": "https://www.techmeme.com/261228/p2#a261228p2",
+     "time": "12-28 13:35",
+     "ts": 1798436101,
+     "summary": "Shikhar Gupta / CNBC: Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia late",
+     "source": "Techmeme",
+     "zh": "新加坡指控 Megaspeed 与 Aperia 于 2024 年合谋转让 576 台配备 Nvidia H800 的服务器，价值 1.6184 亿美元，Aperia 后来将这些服务器卖给了 Superphi（Shikhar Gupta/CNBC）"
+    },
+    {
+     "title": "义乌老板娘的数字分身",
+     "url": "https://www.huxiu.com/article/4917596.html?f=rss",
+     "time": "12-28 13:28",
+     "ts": 1798435705,
+     "summary": "本文来自微信公众号： 经济观察报 ，作者：刘亚宁，原文标题：《义乌老板娘的数字分身｜我和我的AI搭子》数字人始终是外贸生意的补充工具。姚宝娟认为，线上名片、短视频种草、品宣这类轻量化、标准化的推广场景，可以交给数字分身去承接。但它们替代不了线下沟通里的情绪和信任，而这恰恰是义乌外贸生意的根基。编者按：2026年，AI正",
+     "source": "虎嗅"
+    },
+    {
+     "title": "曾毓群的电池生意，开始往天上做了",
+     "url": "https://www.huxiu.com/article/4917594.html?f=rss",
+     "time": "12-28 13:27",
+     "ts": 1798435657,
+     "summary": "本文来自微信公众号： 象限Trine ，作者：关注新科技的从汽车到飞机，宁德时代盯上的不只是一块电池，而是下一代交通工具的动力入口。有一种交通工具，正在挑战电池行业最基本的商业常识。汽车没电了，可以停在路边，叫拖车，甚至等一会儿再充电。但如果一架载着乘客的电动飞行器，在几百米的空中遭遇电池故障，留给它的选择就少得多了。",
+     "source": "虎嗅"
+    },
+    {
+     "title": "微软CEO反思：AI黄金时代未必属于今天的人",
+     "url": "https://www.huxiu.com/article/4917585.html?f=rss",
+     "time": "12-28 13:25",
+     "ts": 1798435531,
+     "summary": "只有当身处其中的人能够掌握自己的命运时，黄金时代才真正是一个黄金时代",
+     "source": "虎嗅"
+    },
+    {
+     "title": "娃哈哈下沙基地复工未复产，员工工资仍是问号",
+     "url": "https://www.huxiu.com/article/4917589.html?f=rss",
+     "time": "12-28 13:20",
+     "ts": 1798435227,
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：赵晓娟12月28日是娃哈哈下沙生产基地复工的日期。上午10点左右，位于杭州钱塘区的娃哈哈下沙基地厂区内聚集了不少员工。界面新闻获得的现场照片显示，厂区道路上停放着多辆汽车，员工分散聚集在道路和绿化区域附近。一名员工告诉界面新闻，上午9点左右，厂区内已经有不少工人，但当时还没有正式",
+     "source": "虎嗅"
+    },
+    {
+     "title": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
+     "url": "https://www.tmtpost.com/8253975.html",
+     "time": "12-28 13:14",
+     "ts": 1798434870,
+     "summary": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "我从来没看完过罗振宇的跨年演讲",
+     "url": "https://www.huxiu.com/article/4917558.html?f=rss",
+     "time": "12-28 13:13",
+     "ts": 1798434780,
+     "summary": "如果罗振宇不做跨年演讲了，我大概会觉得这个世界又有一样我熟悉的东西消失了",
+     "source": "虎嗅"
+    },
+    {
      "title": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
      "url": "https://www.techmeme.com/261228/p1#a261228p1",
      "time": "12-28 13:10",
@@ -1624,28 +2198,28 @@ window.DATA = {
      "zh": "随着人工智能繁荣的消退和监管审查的加强，香港 52.8B 美元的 IPO 热潮正在失去动力；今年 10 家最大的上市公司中有 9 家正在水下交易（Sangmi Cha/彭博社）"
     },
     {
-     "title": "全球金融系统遭遇AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-     "url": "https://www.huxiu.com/article/4917583.html?f=rss",
-     "time": "12-28 13:00",
-     "ts": 1798434040,
-     "summary": "本文来自微信公众号： AI前线 ，作者：冬梅，原文标题：《全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线》持续近三个月的全球AI金融网络攻击潮，终于出现了中国大陆的首个公开典型案例。12月24日夜间，国内银企直联业务遭遇新一轮网络攻击。黑客侵入企业内部的办公和财务系统，修改代码，随后通过企业平",
-     "source": "虎嗅"
+     "title": "Temu美国半托管备货，本地化素材转化差是备货节奏问题吗？",
+     "url": "https://www.baijing.cn/question/639724",
+     "time": "12-28 13:09",
+     "ts": 1798434581,
+     "summary": "Temu美国半托管刚起量，团队6人，月备货预算约15万美元，主推家居收纳。同一批SKU，用国内拍摄的素材跑美国站，点击率0.9%、转化率1.2%；换成当地家庭场景实拍后点击率到2.1%，但转化只到1.6%。已试过按平台建议调整主图和视频前3秒，也换了英文文案，备货仍按国内爆款节奏走，结果两款滞销库存压了40天。现在卡在",
+     "source": "白鲸出海"
     },
     {
-     "title": "天晟新材罚450万，吴海宙个人罚490万",
-     "url": "https://www.huxiu.com/article/4917579.html?f=rss",
-     "time": "12-28 13:00",
-     "ts": 1798434038,
-     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清天晟新材被罚450万元，吴海宙个人被罚490万元。个人罚单反超公司40万元。江苏证监局〔2026〕28号《行政处罚决定书》，2026年12月24日送达公司。风波源于2023年的一连串铜业贸易。天晟新材全资子公司常州天晟和岳科技有限公司，与吴海宙妻弟章某之关联的天长市铜淦铜业有",
-     "source": "虎嗅"
+     "title": "荣耀阔折叠手机电池入网：额定值 6940mAh，消息称新机发布档期为 2-3 月",
+     "url": "https://www.ithome.com/1/048/404.htm",
+     "time": "12-28 13:06",
+     "ts": 1798434379,
+     "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今日发文称，荣耀阔折叠手机的电池已经入网，额定值 4790+2150=6940mAh，典型值超 7000mAh。博主透露，荣耀阔折叠手机的屏幕比例近似 iPhone Duo，但电池远大于 Duo、折痕远小于 Duo，发布档期为 2-3 月，内部命名还没定。据IT之家",
+     "source": "IT之家"
     },
     {
-     "title": "专访英伟达首席数字艺术家光叔：别老觉得AI是冲着你来的",
-     "url": "https://www.huxiu.com/article/4917445.html?f=rss",
-     "time": "12-28 13:00",
-     "ts": 1798434000,
-     "summary": "本文来自微信公众号： 游戏研究社 ，作者：林致魔型志办了快10年，联合创始人、英伟达首席数字艺术家许喆隆（下称光叔）发现，来学3D的人越来越年轻了。以前在职的人会多一些，这几届大学生慢慢多了起来，甚至还有高中生。他们学得很认真，有几个做得特别好，但光叔也从中感觉到了一种焦虑：大家都想再快一点，再快一点，这样才好超过别人",
-     "source": "虎嗅"
+     "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+     "url": "https://www.ithome.com/1/048/403.htm",
+     "time": "12-28 13:05",
+     "ts": 1798434312,
+     "summary": "IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，",
+     "source": "IT之家"
     },
     {
      "title": "京东最“贵”的一群人",
@@ -1654,22 +2228,6 @@ window.DATA = {
      "ts": 1798433612,
      "summary": "对一家一年花九千多亿元进货的公司来说，26薪的人力成本并不算贵，买错货的代价要贵得多。",
      "source": "钛媒体"
-    },
-    {
-     "title": "存储周期进入下半场：现货是温度计，合约和库存才是定盘星",
-     "url": "https://www.huxiu.com/article/4917582.html?f=rss",
-     "time": "12-28 12:46",
-     "ts": 1798433172,
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣512Gb TLC NAND晶圆现货，9月底19.4美元，12月14日9.38美元，两个多月跌超一半。可你去买固态硬盘，渠道成品价和零售价都动了，只是都没跟着腰斩。颗粒只是SSD物料成本的一部分，渠道还压着高价库存。现货和合约本来是两本账：现货盘子小、先动，合",
-     "source": "虎嗅"
-    },
-    {
-     "title": "2026消费市场八大关键词",
-     "url": "https://www.huxiu.com/article/4917581.html?f=rss",
-     "time": "12-28 12:42",
-     "ts": 1798432964,
-     "summary": "本文来自微信公众号： 惊蛰研究所 ，作者：惊蛰研究所消费组，原文标题：《年度复盘丨2026消费市场八大关键词》如果说前几年消费市场的热门话题是消费升级、消费降级，那么2026年，人们的消费行为似乎已经很难再用“升级”或“降级”来定义。消费者一边精打细算地过日子，一边也愿意为自己的兴趣爱好和生活体验花钱。而为了满足消费者",
-     "source": "虎嗅"
     },
     {
      "title": "Lazada泰国大促报名条件卡在哪？3人团队排期能跟上吗",
@@ -1721,22 +2279,6 @@ window.DATA = {
      "source": "IT之家"
     },
     {
-     "title": "某厂母系骁龙 8E6 大屏旗舰曝光：双 2 亿影像、暂定 2027Q2，预计为小米 18 Max",
-     "url": "https://www.ithome.com/1/048/398.htm",
-     "time": "12-28 12:17",
-     "ts": 1798431445,
-     "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今天在微博发文称，某厂母系骁龙 8E6 大屏旗舰，目前工程机影像参数为双 2 亿，200Mp 1/1.28 英寸超大底主摄、200Mp 1/1.56 英寸大底潜望镜。IT之家注意到，博主称这台手机的近距离长焦微距还处于待定状态，排期暂定 2027 年第二季度。后续有",
-     "source": "IT之家"
-    },
-    {
-     "title": "提供收费荐股非法服务，广东证监局查处两名无资质财经大 V 网红",
-     "url": "https://www.ithome.com/1/048/396.htm",
-     "time": "12-28 12:11",
-     "ts": 1798431075,
-     "summary": "IT之家 12 月 28 日消息，据央视财经公众号，广东证监局近日接连查处两名财经网红，指两人在不具备证券投资咨询从业资格的情况下，通过社交媒体吸引投资者，之后向他们提供收费荐股服务。广东证监局公布的行政监管措施决定书显示，这两名财经网红分别是微信公众号“贩财局”范姓运营者，以及抖音账号“财经刘掌柜”刘姓运营者。其中，",
-     "source": "IT之家"
-    },
-    {
      "title": "年度复盘，2026年酒店业的八个转向",
      "url": "https://www.tmtpost.com/8254694.html",
      "time": "12-28 11:54",
@@ -1761,6 +2303,15 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
+     "title": "University of Arizona Systems Down After Cybersecurity Incident",
+     "url": "https://it.arizona.edu/incident",
+     "time": "12-28 11:45",
+     "ts": 1798429535,
+     "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 18 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "网络安全事件后亚利桑那大学系统瘫痪"
+    },
+    {
      "title": "奥动新能源：九年累计亏超35亿，自营换电站持续负毛利",
      "url": "https://www.tmtpost.com/8249203.html",
      "time": "12-28 11:29",
@@ -1777,12 +2328,13 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "何伟文：芯片铁幕和美国AI三大风险",
-     "url": "https://www.tmtpost.com/8254979.html",
-     "time": "12-28 11:14",
-     "ts": 1798427660,
-     "summary": "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。",
-     "source": "钛媒体"
+     "title": "Show HN: Multiplayer ADE for Teams Alignment",
+     "url": "https://chord.xerus.ai",
+     "time": "12-28 11:23",
+     "ts": 1798428214,
+     "summary": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to h",
+     "source": "Hacker News",
+     "zh": "Show HN：用于团队调整的多人 ADE"
     },
     {
      "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
@@ -1794,12 +2346,22 @@ window.DATA = {
      "zh": "新加坡根据旨在打击洗钱的法律正式对 Megaspeed 提出两项刑事指控，并定于 2 月 22 日举行法庭听证会（Katie Silver/BBC）"
     },
     {
-     "title": "Shopee越南跨境店保证金上调后，老店资金占用该怎么算？",
-     "url": "https://www.baijing.cn/question/639719",
-     "time": "12-28 11:03",
-     "ts": 1798426981,
-     "summary": "做越南站跨境店的3C配件，团队6人，月GMV约8万美元。最近一次Shopee越南站保证金规则调整后，我们两个老店被要求补缴，单个店铺占用资金比之前多出近一倍，原本用于备货的现金流被卡住。已经试过联系客户经理申请分期、也评估过合并店铺，但担心合并后权重和评价受影响。现在卡在“补缴保住老店”和“新开一店轻资产重跑”之间，判",
-     "source": "白鲸出海"
+     "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+     "time": "12-28 11:00",
+     "ts": 1798426808,
+     "summary": "Article URL: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md Comments URL: https://news.ycombinator.com/item",
+     "source": "Hacker News",
+     "zh": "Claude Desktop for Windows 设备检查：Umber Finch 的分析"
+    },
+    {
+     "title": "Writing Leads to Thinking",
+     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "time": "12-28 10:59",
+     "ts": 1798426746,
+     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=510",
+     "source": "Hacker News",
+     "zh": "写作引发思考"
     },
     {
      "title": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
@@ -1811,13 +2373,13 @@ window.DATA = {
      "zh": "YouGov 民意调查：西欧人和美国人绝大多数对人工智能持怀疑态度； 49% 的法国人和 71% 的英国人表示人工智能公司面临的监管太少（Jon Henley/卫报）"
     },
     {
-     "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
-     "url": "https://www.techmeme.com/261227/p15#a261227p15",
-     "time": "12-28 08:45",
-     "ts": 1798418701,
-     "summary": "Jim Carlton / Wall Street Journal: A profile of New Mexico AG Ra&uacute;l Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan g",
-     "source": "Techmeme",
-     "zh": "新墨西哥州 AG Raúl Torrez 简介，他今年在针对 Meta 的判决中赢得了近 26B 美元，并领导了两党 AG 小组起诉顶级人工智能开发商（Jim Carlton/华尔街日报）"
+     "title": "My Little Software Factory",
+     "url": "https://obryant.dev/p/little-software-factory/",
+     "time": "12-28 10:42",
+     "ts": 1798425720,
+     "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 28 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "我的小软件工厂"
     },
     {
      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
@@ -2311,509 +2873,6 @@ window.DATA = {
      "summary": "We asked our community last week what gear you wished would magically appear at your door, and here is what you said was most important to acquire.",
      "source": "DPReview",
      "zh": "DPReview读者最想要的2026年摄影装备"
-    }
-   ]
-  },
-  {
-   "key": "macro",
-   "name": "财经 / 宏观",
-   "accent": "#eab308",
-   "total": 13,
-   "items": [
-    {
-     "title": "公司的液冷产品是否适配华为昇腾系列产品？万马科技回应",
-     "url": "https://finance.eastmoney.com/news/1354,202612283965494295.html",
-     "time": "12-28 13:02",
-     "ts": 1798434132,
-     "summary": "有投资者向万马科技（300698.SZ）提问，公司的液冷产品适配华为昇腾系列产品吗？ 12月28日，公司回答表示，公司液冷业务主要包括智算中心用液冷服务器机柜和智算中心液冷机柜用冷量分配单元（CDU）等产品的预制、集成、交付，暂未涉及芯片侧相关方案，故相关产品可适配不同型号的GPU。其中，液冷服务器机柜已经完成研发，已",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "高伟达：公司尚未在金融量子安全领域与客户签署商业合作协议",
-     "url": "https://finance.eastmoney.com/news/1354,202612283965493297.html",
-     "time": "12-28 13:00",
-     "ts": 1798434011,
-     "summary": "有投资者向高伟达（300465.SZ）提问，“看到公司已与国光量子等合作布局金融量子安全。请问在近期网络安全事件频发、后量子密码迁移提速的背景下，公司面向银行核心系统（如支付清算、报文传输）的‘抗量子密码’或‘国密改造’解决方案，目前处于何种商业化阶段？是否已有银行客户试点或签约？” 12月28日，公司回答表示，公司尚",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "Monday's EconomicCalendar",
-     "url": "https://seekingalpha.com/news/4686741-mondays-economiccalendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 13:00",
-     "ts": 1798434000,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "周一经济日历"
-    },
-    {
-     "title": "力源信息：目前机器人相关业务营收占比约3% 对业绩不产生重大影响",
-     "url": "https://finance.eastmoney.com/news/11219,202612283965493392.html",
-     "time": "12-28 12:59",
-     "ts": 1798433940,
-     "summary": "力源信息(300184)12月28日在互动平台表示，机器人行业是公司近几年重点关注的下游行业之一，在消费机器人、工业机器人及人形机器人等各类机器人细分领域都进行了重点关注和布局，截至目前公司已有近百家各类机器人客户，目前相关业务占公司营业收入比例约3%，对公司业绩不产生重大影响。（文章来源：人民财讯）",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "A股午评来了！光纤概念股，集体拉升",
-     "url": "https://finance.eastmoney.com/news/11134,202612283965494672.html",
-     "time": "12-28 12:58",
-     "ts": 1798433900,
-     "summary": "【导读】A股主要指数涨跌互现，光纤概念股拉升，贵金属板块低迷 中国基金报记者张舟 一起来看下最新的市场情况及资讯。 12月28日上午，A股主要指数涨跌互现。截至午间收盘，沪指跌0.09%，报3554.36点；深证成指跌0.17%，创业板指涨0.48%，科创综指跌0.12%，北证50指数涨1.03%。 全市场超3100只",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "中国锂电池出口首破千亿美元大关 | 回望2026",
-     "url": "https://finance.eastmoney.com/news/11215,202612283965495811.html",
-     "time": "12-28 12:55",
-     "ts": 1798433722,
-     "summary": "界面新闻记者 | 高菁 2026年，全球锂电池供应仍高度依赖中国。 海关总署近期披露数据显示，今年1-11月，中国锂离子电池出口总额首次突破千亿美元，达1007.86亿美元，同比增长45.7%，与去年全年相比也增长超三成，创历史新高。 锂离子电池涵盖动力电池、储能电池和消费类电池等不同产品类型。上述统计并未披露中国锂离",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "中国三峡集团原总经理助理柳地接受审查调查",
-     "url": "http://www.eeo.com.cn/2026/1228/1143034.shtml",
-     "time": "12-28 12:52",
-     "ts": 1798433532,
-     "summary": "【中国三峡集团原总经理助理柳地接受审查调查】中央纪委国家监委网站通报，中国三峡集团原总经理助理柳地涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国三峡集团纪检监察组纪律审查和湖北省荆门市监委监察调查。（中新经纬APP）",
-     "source": "经济观察网"
-    },
-    {
-     "title": "台海观澜 | 谁的台积电\n——2027年两岸关系展望（二）",
-     "url": "http://www.eeo.com.cn/2026/1228/1143036.shtml",
-     "time": "12-28 12:49",
-     "ts": 1798433340,
-     "summary": "美国商务部长卢特尼克在美国参议院银行委员会的听证会上说，英伟达的芯片是在台湾生产的，如果中国大陆攻击台湾，美国就会陷入大麻烦‌。",
-     "source": "经济观察网"
-    },
-    {
-     "title": "强美元并非经济韧性，反而可能倒逼美联储“停止加息”",
-     "url": "https://wallstreetcn.com/articles/3789025",
-     "time": "12-28 12:26",
-     "ts": 1798431997,
-     "summary": "美元指数走强、美债收益率曲线趋平、黄金承压、银行股回调，这一组合正在向市场传递一个信号：投资者定价的并非美国经济韧性，而是货币政策过度紧缩的风险。 国金证券宏观在最新专题报告指出，美联储政策立场与美国经济实际承受能力之间正在出现错配，而这一错配的代价，可能由信用体系承担。 截至12月18日，2年期与10年期美债收益率利",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "A股三大股指探底回升，创业板一度涨1%，AI硬件集体反弹，恒科指跌超2%，权重科网股普遍下跌",
-     "url": "https://wallstreetcn.com/articles/3789012",
-     "time": "12-28 12:10",
-     "ts": 1798431034,
-     "summary": "12月28日，A股早盘探底回升，创业板指盘中涨超1%，沪指微跌，科创综指、科创50亦显著收窄跌幅，受到AI硬件、芯片半导体等科技股反弹拉升，光模块、光通信等AI硬件大涨。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股低开低走，恒指、恒科指盘初大幅下跌，恒科指跌超2%，权重科网股集",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-     "time": "12-28 12:04",
-     "ts": 1798430699,
-     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-     "source": "CNBC",
-     "zh": "新加坡指控 Nvidia 前客户 Megaspeed 涉嫌犯罪所得逾 1.62 亿美元"
-    },
-    {
-     "title": "11月工业利润增速回落，钢铁由盈转亏解释了约七成降幅",
-     "url": "https://wallstreetcn.com/articles/3789024",
-     "time": "12-28 12:00",
-     "ts": 1798430453,
-     "summary": "11月规上工业企业利润同比增速骤降至4.9%，较上月大幅回落15.2个百分点。国泰海通证券认为，这一剧烈波动的核心推手是钢铁行业——其单月由盈转亏，直接解释了整体利润降幅的约七成。 国泰海通在12月27日的研报中称，剔除钢铁扰动后，工业盈利展现出截然不同的图景：中游电子设备行业利润翻倍，成为最强支撑。未来的结构性机会将",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "刚刚直线拉升！3分钟集体涨停！一则消息突然引爆",
-     "url": "https://finance.eastmoney.com/news/1344,202612283965482330.html",
-     "time": "12-28 12:00",
-     "ts": 1798430450,
-     "summary": "光伏、锂电池概念股集体异动！ 今日（12月28日），光伏、锂电池概念股集体走强。开盘后3分钟内，滨海能源、东尼电子、福莱蒽特、时代万恒等直线拉升涨停；随后，国光电器、石大胜华、泰坦股份、兰石重装、海陆重工、锡装股份等陆续封板。 消息面上，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年要加强",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "下一代AI存储，巨头突然官宣，开始量产！资金加仓股出炉",
-     "url": "https://stock.eastmoney.com/news/11134,202612283965482571.html",
-     "time": "12-28 11:57",
-     "ts": 1798430227,
-     "summary": "市场目前普遍预计，2027年HBM及相关零部件的供给增速将较2026年有所放缓，供需格局的收紧进一步支撑了涨价预期。 SK海力士宣布量产HBM4E 12月27日，SK海力士在官网宣布，公司已完成面向人工智能的下一代超高性能DRAM产品HBM4E的开发，并开始量产。此次投入量产的是8层堆叠、容量32GB的HBM4E。 公",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "“白犀牛”显现！光纤涨停潮 明年或强劲修复(附股)",
-     "url": "https://finance.eastmoney.com/news/11139,202612283965480465.html",
-     "time": "12-28 11:48",
-     "ts": 1798429734,
-     "summary": "光纤概念周一走强，截至午间收盘，长进光子20CM涨停，至纯科技、通鼎互联、永鼎股份等涨停。 国家统计局数据显示，今年前11个月计算机、通信和其他电子设备制造业利润同比增长1.0倍，其中算力驱动推高光纤光缆行业景气度，光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍。 光大证券研报观点指出，光纤行业核心需求正从传统&",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "一则大消息！电池赛道多股涨停 行业从“卷价格”转向“卷价值”(附股)",
-     "url": "https://finance.eastmoney.com/news/11822,202612283965480276.html",
-     "time": "12-28 11:47",
-     "ts": 1798429655,
-     "summary": "12月28日，电池板块逆势走高，石大胜华、时代万恒、滨海能源均强势封板，ST南都、曼恩斯特、尚水智能涨超10%，力佳科技、龙蟠科技、科恒股份、先惠技术、紫竹高科等多股跟涨。 消息面上，工信部部署2027年重点工作，明确提到将做好锂电池等行业的产能调控，而当锂电产业链“反内卷”向纵深推进，有企业表态“亏本的单子不接了”。",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "工信部部署产能调控，国金预计光伏重在存量退出，锂电重在放慢扩产",
-     "url": "https://wallstreetcn.com/articles/3789023",
-     "time": "12-28 11:35",
-     "ts": 1798428917,
-     "summary": "上周，全国工业和信息化工作会议将“综合整治无序非理性竞争，做好光伏、锂电池等的产能调控”列入2027年十大重点工作任务。 国金证券在最新周报中预计，工信部对光伏的“调控”重点应聚焦存量产能，对锂电则是增量产能。这一判断建立在两个行业当前所处阶段不同的基础上：光伏的问题是已建产能过多，锂电的问题是各环节仍在规划新线。 国",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "创业板指上涨0.48% 光纤概念、玻璃玻纤走强 贵金属板块领跌",
-     "url": "https://finance.eastmoney.com/news/1345,202612283965474969.html",
-     "time": "12-28 11:30",
-     "ts": 1798428633,
-     "summary": "A股三大指数震荡，盘面上，光纤概念、玻璃玻纤、元件、光通信模块、工业母机、通信设备涨幅居前，贵金属、酒店餐饮、养殖业、乘用车、教育、渔业表现不佳，领跌市场。 截至午间收盘，沪指下跌0.10%，报3554.36点；深成指下跌0.17%，报10292.25点；创业板指上涨0.48%，报2199.78点；科创50指数下跌0.",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "AI推高网安预算，谁来买单？Academy证券：明年其他行业盈利增速将略受拖累",
-     "url": "https://wallstreetcn.com/articles/3789020",
-     "time": "12-28 11:20",
-     "ts": 1798428051,
-     "summary": "AI正在加快网络威胁演变，企业网络安全预算很可能随之上调。Academy证券认为，这笔开支将对网安以外行业的盈利增速构成轻微拖累，网安行业则有望增长。 Academy证券的Peter Tchir在12月27日发布的2027年展望（上篇）中表示，过去被认为要到2030年才会面对的网络安全问题，2026年已经摆在眼前。借助",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-     "time": "12-28 10:29",
-     "ts": 1798424942,
-     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-     "source": "CNBC",
-     "zh": "特朗普称美联储是美国“最危险的敌人”，呼吁降低利率"
-    },
-    {
-     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-     "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-     "time": "12-28 09:02",
-     "ts": 1798419720,
-     "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-     "source": "MarketWatch",
-     "zh": "“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？"
-    },
-    {
-     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-     "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-     "time": "12-28 08:30",
-     "ts": 1798417800,
-     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-     "source": "MarketWatch",
-     "zh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？"
-    },
-    {
-     "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-     "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-     "time": "12-28 08:15",
-     "ts": 1798416900,
-     "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-     "source": "MarketWatch",
-     "zh": "“我厌倦了被骗”：购买 SUV 可以打破我的“费率锁定”，并使我 1,700 美元的汽车保险翻倍。我能做些什么？"
-    },
-    {
-     "title": "Trump blasts chip export bill but lets it become law",
-     "url": "https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 07:53",
-     "ts": 1798415629,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "特朗普猛烈抨击芯片出口法案，但让它成为法律"
-    },
-    {
-     "title": "Trump calls the Fed America's 'biggest and most dangerous enemy'",
-     "url": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 07:32",
-     "ts": 1798414342,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "特朗普称美联储是美国“最大、最危险的敌人”"
-    },
-    {
-     "title": "Trump says he will let export-control bill become law without his signature",
-     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "time": "12-28 06:58",
-     "ts": 1798412311,
-     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-     "source": "CNBC",
-     "zh": "特朗普表示，他将让出口管制法案在没有他签字的情况下成为法律"
-    },
-    {
-     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-     "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-     "time": "12-28 06:56",
-     "ts": 1798412160,
-     "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-     "source": "MarketWatch",
-     "zh": "准备好退休了吗？回答这 5 个问题，确保您下班后的生活是幸福的。"
-    },
-    {
-     "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-     "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-     "time": "12-28 06:45",
-     "ts": 1798411536,
-     "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-     "source": "CNBC",
-     "zh": "随着特朗普加强威胁，立法者对与古巴的潜在战争感到畏惧"
-    },
-    {
-     "title": "SA Asks: What's the best-positioned AI developer stock right now?",
-     "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 06:42",
-     "ts": 1798411351,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA 问：目前位置最好的人工智能开发商股票是什么？"
-    },
-    {
-     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-     "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-     "time": "12-28 05:54",
-     "ts": 1798408440,
-     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-     "source": "MarketWatch",
-     "zh": "“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家"
-    },
-    {
-     "title": "Vance, Bessent proposed direct Iran talks 'to avoid escalation': report",
-     "url": "https://seekingalpha.com/news/4686756-vance-bessent-proposed-direct-iran-talks-to-avoid-esclation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 05:46",
-     "ts": 1798407977,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "万斯和贝森特提议直接与伊朗会谈“以避免升级”：报告"
-    },
-    {
-     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-     "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-     "time": "12-27 21:42",
-     "ts": 1798378926,
-     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-     "source": "CNBC",
-     "zh": "原子能部长表示伊朗的核活动“比以前更强”"
-    },
-    {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "time": "12-22 05:00",
-     "ts": 1797886800,
-     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Decembe",
-     "source": "Federal Reserve",
-     "zh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效"
-    },
-    {
-     "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-     "time": "12-22 00:52",
-     "ts": 1797871961,
-     "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as ",
-     "source": "SEC",
-     "zh": "SEC 指控 Broad Street Capital Markets 及其首席执行官、首席交易员以及 SRN Advisors 及其联合创始人参与 6800 万美元的欺诈计划"
-    }
-   ]
-  },
-  {
-   "key": "fedgov",
-   "name": "美联储 / 财政部 / 白宫",
-   "accent": "#60a5fa",
-   "total": 11,
-   "items": [
-    {
-     "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons",
-     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26345/agency-information-collection-activities-proposed-collection-comment-request-provisions-pertaining",
-     "time": "12-28 13:00",
-     "ts": 1798434000,
-     "summary": "The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencie",
-     "source": "联邦公报 · 财政部",
-     "zh": "机构信息收集活动；拟议收藏；评论请求；有关外国人在美国进行某些投资的规定"
-    },
-    {
-     "title": "Notice of OFAC Sanctions Actions",
-     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
-     "time": "12-28 13:00",
-     "ts": 1798434000,
-     "summary": "The U.S. Department of the Treasury&#39;s Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons whose property and interests in",
-     "source": "联邦公报 · 财政部",
-     "zh": "OFAC 制裁行动通知"
-    },
-    {
-     "title": "Agency Information Collection Activities; Comment Request on Form 15737-Governor's Request for Administrative State Disaster Tax Relief",
-     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26295/agency-information-collection-activities-comment-request-on-form-15737-governors-request-for",
-     "time": "12-28 13:00",
-     "ts": 1798434000,
-     "summary": "In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.",
-     "source": "联邦公报 · 财政部",
-     "zh": "机构信息收集活动；对表格 15737 - 州长行政州灾难税减免请求的评论请求"
-    },
-    {
-     "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
-     "time": "12-25 21:00",
-     "ts": 1798203600,
-     "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked D",
-     "source": "白宫 简报与声明",
-     "zh": "乔治·华盛顿将军横渡特拉华河 250 周年总统致辞"
-    },
-    {
-     "title": "Presidential Message on Christmas",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
-     "time": "12-25 03:34",
-     "ts": 1798140879,
-     "summary": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. &#160;Two millennia later, this holy and joyous m",
-     "source": "白宫 简报与声明",
-     "zh": "总统圣诞节致辞"
-    },
-    {
-     "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-     "time": "12-25 01:30",
-     "ts": 1798133400,
-     "summary": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC ",
-     "source": "白宫 总统行动",
-     "zh": "保护美国工人免受企业白领工作外包的影响"
-    },
-    {
-     "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
-     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-     "time": "12-25 01:30",
-     "ts": 1798133400,
-     "summary": "SAFEGUARDING AMERICAN JOBS:&#160;Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authori",
-     "source": "白宫 新闻稿",
-     "zh": "情况说明书：唐纳德·J·特朗普总统保护美国工人免受企业白领工作外包的影响"
-    },
-    {
-     "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
-     "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
-     "time": "12-25 01:18",
-     "ts": 1798132727,
-     "summary": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump",
-     "source": "白宫 新闻稿",
-     "zh": "他们在说什么：特朗普总统签署历史性农业法案成为法律"
-    },
-    {
-     "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-     "time": "12-24 07:25",
-     "ts": 1798068306,
-     "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR",
-     "source": "白宫 总统行动",
-     "zh": "继续促进有利于科学、有利于农民的农业实践和研究"
-    },
-    {
-     "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-     "time": "12-24 06:47",
-     "ts": 1798066028,
-     "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy",
-     "source": "白宫 总统行动",
-     "zh": "保护补充营养援助计划的完整性"
-    },
-    {
-     "title": "Congressional Bill H.R. 11270 Signed into Law",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
-     "time": "12-24 06:37",
-     "ts": 1798065479,
-     "summary": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the &#8220;Farm, Food, and National Security Act of 2026,&#8221; which further modif",
-     "source": "白宫 简报与声明",
-     "zh": "国会法案 H.R. 11270 签署成为法律"
-    },
-    {
-     "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
-     "url": "https://home.treasury.gov/news/press-releases/sb0721",
-     "time": "12-24 02:21",
-     "ts": 1798050104,
-     "summary": "",
-     "source": "财政部 新闻稿",
-     "zh": "财政部发布《天才法案》最终规则，明确州级监管制度并建立过渡性安全港"
-    },
-    {
-     "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
-     "time": "12-23 13:00",
-     "ts": 1798002000,
-     "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a &quo",
-     "source": "联邦公报 · 财政部",
-     "zh": "1996 年《个人责任和工作机会协调法案》对某些联邦可退还税收抵免的退还部分的适用"
-    },
-    {
-     "title": "Whistleblower Incentives and Protections",
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
-     "time": "12-23 13:00",
-     "ts": 1798002000,
-     "summary": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information abou",
-     "source": "联邦公报 · 财政部",
-     "zh": "举报人的激励和保护"
-    },
-    {
-     "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
-     "time": "12-23 13:00",
-     "ts": 1798002000,
-     "summary": "",
-     "source": "联邦公报 · 美联储",
-     "zh": "银行控制通知的变更；收购银行或银行控股公司的股份"
-    },
-    {
-     "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
-     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
-     "time": "12-22 13:00",
-     "ts": 1797915600,
-     "summary": "",
-     "source": "联邦公报 · 美联储",
-     "zh": "银行控股公司的组建、收购和合并"
-    },
-    {
-     "title": "Updates to Regulatory Thresholds",
-     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds",
-     "time": "12-22 13:00",
-     "ts": 1797915600,
-     "summary": "The Board of Governors of the Federal Reserve System (Board) is seeking comment on a proposed rule that would update certain non- statutory, fixed-dollar thresh",
-     "source": "联邦公报 · 美联储",
-     "zh": "监管阈值更新"
-    },
-    {
-     "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
-     "time": "12-22 06:00",
-     "ts": 1797890400,
-     "summary": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) ",
-     "source": "白宫 简报与声明",
-     "zh": "第一夫人梅拉尼娅·特朗普在这一年创造了历史性的第一和持久的影响"
-    },
-    {
-     "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
-     "time": "12-22 05:29",
-     "ts": 1797888560,
-     "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; Anthracite coal is an integral component used in electric arc furnace steelmaking, whic",
-     "source": "白宫 总统行动",
-     "zh": "调整美国无烟煤进口量"
-    },
-    {
-     "title": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
-     "url": "https://home.treasury.gov/news/press-releases/sb0720",
-     "time": "12-22 05:27",
-     "ts": 1797888431,
-     "summary": "",
-     "source": "财政部 新闻稿",
-     "zh": "财政部、国税局发布最终规则，保护可退还税收抵免免遭非法外国人滥用"
-    },
-    {
-     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-     "time": "12-22 05:00",
-     "ts": 1797886800,
-     "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Decembe",
-     "source": "美联储 新闻稿",
-     "zh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效"
-    },
-    {
-     "title": "Treasury Takes Final Step to Begin Whistleblower Awards",
-     "url": "https://home.treasury.gov/news/press-releases/sb0719",
-     "time": "12-22 00:30",
-     "ts": 1797870640,
-     "summary": "",
-     "source": "财政部 新闻稿",
-     "zh": "财政部采取最后一步开始举报人奖励"
     }
    ]
   },
