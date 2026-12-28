@@ -1,0 +1,9 @@
+{
+ "provider": "api",
+ "api": {
+  "base_url": "https://api.deepseek.com",
+  "api_key": "",
+  "api_key_env": "LLM_API_KEY",
+  "model": "deepseek-chat"
+ }
+}
