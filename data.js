@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-28 11:11",
+ "generated_at": "2026-12-28 11:15",
  "recent_days": 7,
  "industries": [
   {
@@ -225,39 +225,12 @@ window.DATA = {
      "source": "机器之心"
     },
     {
-     "title": "Jensen Huang and the dark side of the founder myth",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-     "time": "12-26 10:00",
-     "ts": 1798250437,
-     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a",
-     "source": "The Verge AI",
-     "zh": "黄仁勋和创始人神话的阴暗面"
-    },
-    {
      "title": "两个95后，估值468亿",
      "url": "https://zhidx.com/p/621870.html",
      "time": "12-25 21:00",
      "ts": 1798203638,
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 成立5年，融资近9亿美元，估值飙升至70亿美元！ 最近，一家由两个哈佛95后创办的AI搜索创企Exa，正站在聚光灯下。 这家公司的来头不小，创始人是哈佛校友，技术团队里还聚集了清华大学姚班、哈佛大学、卡内基梅隆大学等名校背景的华人技术人才。 Exa瞄准的市场更有意思，它专门为大模",
      "source": "智东西"
-    },
-    {
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-     "time": "12-25 00:13",
-     "ts": 1798128797,
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware",
-     "source": "The Verge AI",
-     "zh": "OS3 软件大改让 Rabbit R1 获得“重生”"
-    },
-    {
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "time": "12-24 21:08",
-     "ts": 1798117683,
-     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to",
-     "source": "The Verge AI",
-     "zh": "Meta 员工知道人工智能答案可能会“驱散出版商的流量”"
     },
     {
      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
@@ -267,15 +240,6 @@ window.DATA = {
      "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun",
      "source": "KDnuggets",
      "zh": "假期期间构建的 5 个有趣项目（克劳德代码 + 本地模型）"
-    },
-    {
-     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-     "time": "12-24 18:50",
-     "ts": 1798109437,
-     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered t",
-     "source": "The Verge AI",
-     "zh": "OpenAI 恢复测试写诗和举办婚礼的模型"
     },
     {
      "title": "AI is giving people an extreme case of future shock",
@@ -303,15 +267,6 @@ window.DATA = {
      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through",
      "source": "MIT Tech Review AI",
      "zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。"
-    },
-    {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "time": "12-24 00:24",
-     "ts": 1798043041,
-     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according ",
-     "source": "The Verge AI",
-     "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管"
     },
     {
      "title": "Transforming raw NMR spectra into precise molecular structures",
@@ -583,15 +538,6 @@ window.DATA = {
      "zh": "西门子通过 Breker 交易瞄准芯片制造商本土验证负担"
     },
     {
-     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
-     "time": "12-24 04:42",
-     "ts": 1798058538,
-     "summary": "1AU Technologies of Austin, TX, USA — a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems — ha",
-     "source": "Semiconductor Today",
-     "zh": "1AU 斥资 3.25 亿美元走出隐秘，为美国国防提供定向能系统"
-    },
-    {
      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
      "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
      "time": "12-24 00:04",
@@ -608,33 +554,6 @@ window.DATA = {
      "summary": "Ever since Bluetooth® 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth® LE) has remained capped at 2 Mbps. After account",
      "source": "EE Times",
      "zh": "突破2Mbps天花板：蓝牙HDT&泰凌TL753X解锁四大场景"
-    },
-    {
-     "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
-     "time": "12-23 22:46",
-     "ts": 1798037173,
-     "summary": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FE",
-     "source": "Semiconductor Today",
-     "zh": "EPC量产EPC2375 100V GaN FET，用于人工智能数据中心、工业和电机驱动电源系统"
-    },
-    {
-     "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
-     "time": "12-23 22:34",
-     "ts": 1798036496,
-     "summary": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes a",
-     "source": "Semiconductor Today",
-     "zh": "Innoscience 表示，德国联邦专利法院宣告英飞凌侵权判决的关键索赔无效"
-    },
-    {
-     "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
-     "time": "12-23 17:48",
-     "ts": 1798019307,
-     "summary": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrate",
-     "source": "Semiconductor Today",
-     "zh": "Wolfspeed 针对 Navitas 的专利侵权诉讼因专利局复审而暂停"
     },
     {
      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
@@ -662,15 +581,6 @@ window.DATA = {
      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared fi",
      "source": "Semiconductor Engineering",
      "zh": "博客评论：12 月 23 日"
-    },
-    {
-     "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
-     "url": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
-     "time": "12-23 05:06",
-     "ts": 1797973599,
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public fil",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass 向 SEC 提交美国 IPO 和纳斯达克上市计划的文件"
     },
     {
      "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
@@ -726,6 +636,51 @@ window.DATA = {
      "zh": "人形机器人从腿上退一步"
     },
     {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "time": "12-24 04:23",
+     "ts": 1798057396,
+     "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings in the city, usually when inv",
+     "source": "Robotics & Automation",
+     "zh": "火车、大脑和电力政治：Canopy 计算和人工智能革命"
+    },
+    {
+     "title": "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
+     "time": "12-24 01:16",
+     "ts": 1798046188,
+     "summary": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follo",
+     "source": "Robotics & Automation",
+     "zh": "谁让过失方对您的伤害承担全部责任？"
+    },
+    {
+     "title": "The Hidden Costs of Picking the Wrong Forklift Rental Service",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/the-hidden-costs-of-picking-the-wrong-forklift-rental-service/109385/",
+     "time": "12-24 01:13",
+     "ts": 1798046001,
+     "summary": "A forklift rental can look affordable on paper, yet the wrong machine or contract can disrupt a shift and increase expenses well beyond the quoted rate. Capacit",
+     "source": "Robotics & Automation",
+     "zh": "选择错误叉车租赁服务的隐性成本"
+    },
+    {
+     "title": "Beyond the Factory Floor: The Growing Role of Enterprise Software in Industrial Automation",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/beyond-the-factory-floor-the-growing-role-of-enterprise-software-in-industrial-automation/109384/",
+     "time": "12-24 01:10",
+     "ts": 1798045817,
+     "summary": "Enterprise software shapes industrial automation through production data, updates and integrations, making software change a factory-floor reliability concern.",
+     "source": "Robotics & Automation",
+     "zh": "超越工厂车间：企业软件在工业自动化中的作用日益增强"
+    },
+    {
+     "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+     "time": "12-23 23:51",
+     "ts": 1798041064,
+     "summary": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the ",
+     "source": "Robotics & Automation",
+     "zh": "欧盟在新法规发布之前通过了约 800 项协调机械标准"
+    },
+    {
      "title": "The Top 5 Robotics Stories of 2026",
      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
      "time": "12-23 23:00",
@@ -769,6 +724,24 @@ window.DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Leapmotor hits 1 million annual sales target ahead of schedule, eyes 1.4 million in 2027",
+     "url": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/?ref=rss",
+     "time": "12-28 10:09",
+     "ts": 1798423778,
+     "summary": "Leapmotor becomes the first Chinese EV startup to surpass 1 million in annual sales, with models priced above 100,000 yuan ($14,920) accounting for over 70%. Re",
+     "source": "CnEVPost",
+     "zh": "零跑汽车提前实现年销量100万辆目标 2027年销量目标140万辆"
+    },
+    {
+     "title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
+     "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss",
+     "time": "12-28 09:40",
+     "ts": 1798422014,
+     "summary": "Xpeng's chip unit Xenith will work with 2 partners to develop domain controllers and launch L4 heavy-duty physical AI solutions based on the Turing chip. Read t",
+     "source": "CnEVPost",
+     "zh": "小鹏汽车在分拆报告后宣布建立新的芯片部门外部供应合作伙伴关系"
+    },
     {
      "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
@@ -815,40 +788,76 @@ window.DATA = {
      "zh": "可以是电动的，必须是柴油的：西门子的大型混合动力机车"
     },
     {
-     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-     "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-     "time": "12-24 05:15",
-     "ts": 1798060548,
-     "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverl",
-     "source": "The Verge Transport",
-     "zh": "特斯拉向私人买家交付首款无方向盘 Cyber​​cab"
+     "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+     "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/",
+     "time": "12-27 21:00",
+     "ts": 1798376400,
+     "summary": "Even a free e-bike can't convince me to recommend this car.",
+     "source": "InsideEVs",
+     "zh": "如果您购买 VF8，VinFast 将免费赠送您一辆电动自行车（您仍然不应该）"
     },
     {
-     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-     "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-     "time": "12-23 21:10",
-     "ts": 1798031428,
-     "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough f",
-     "source": "The Verge Transport",
-     "zh": "欧洲终于制造出世界一流的电动汽车——但美国人会为此付出代价吗？"
+     "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+     "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+     "time": "12-27 20:35",
+     "ts": 1798374933,
+     "summary": "BYD has launched its largest-ever driver-assistance OTA upgrade, adding free city navigation to its entry-level vision-only God's Eye C system. Read the full ar",
+     "source": "CnEVPost",
+     "zh": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户"
     },
     {
-     "title": "How China’s EVs became an existential threat to the US",
-     "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-     "time": "12-22 22:57",
-     "ts": 1797951440,
-     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Micha",
-     "source": "The Verge Transport",
-     "zh": "中国的电动汽车如何成为美国的生存威胁"
+     "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+     "time": "12-27 19:28",
+     "ts": 1798370900,
+     "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the full article on CnE",
+     "source": "CnEVPost",
+     "zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系"
     },
     {
-     "title": "Volkswagen is the canary in China’s automotive coal mine",
-     "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-     "time": "12-21 22:56",
-     "ts": 1797864992,
-     "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone",
-     "source": "The Verge Transport",
-     "zh": "大众汽车是中国汽车煤矿里的金丝雀"
+     "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
+     "url": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss",
+     "time": "12-27 18:25",
+     "ts": 1798367100,
+     "summary": "The latest milestone means at least 4,670 units of the ES9 were delivered in the first 27 days of December. Read the full article on CnEVPost.",
+     "source": "CnEVPost",
+     "zh": "蔚来旗舰SUV ES9累计交付量达5万辆，最近1万辆用时46天"
+    },
+    {
+     "title": "2026 Was The Year I Stopped Worrying About EV Range",
+     "url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
+     "time": "12-26 22:00",
+     "ts": 1798293600,
+     "summary": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
+     "source": "InsideEVs",
+     "zh": "2026 年是我不再担心电动汽车续航里程的一年"
+    },
+    {
+     "title": "The Rivian R2PD Is The First R2 Police Car",
+     "url": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
+     "time": "12-24 23:00",
+     "ts": 1798124400,
+     "summary": "Meet the R2PD, the first Rivian R2 turned into a police vehicle.",
+     "source": "InsideEVs",
+     "zh": "Rivian R2PD 是第一辆 R2 警车"
+    },
+    {
+     "title": "How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+     "url": "https://insideevs.com/news/819611/bmw-i3-winter-range-test/",
+     "time": "12-24 22:00",
+     "ts": 1798120800,
+     "summary": "A new BMW i3 winter road trip test proves one thing: The best modern EVs make road trips a non-issue.",
+     "source": "InsideEVs",
+     "zh": "1,000 英里的冬季公路旅行需要多少充电时间？显然不多"
+    },
+    {
+     "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+     "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+     "time": "12-24 07:04",
+     "ts": 1798067046,
+     "summary": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
+     "source": "InsideEVs",
+     "zh": "你不能在家给特斯拉 Cyber​​cab 充电。这是解决方法"
     }
    ]
   },
@@ -897,6 +906,51 @@ window.DATA = {
      "ts": 1798448309,
      "summary": "12月24日，华电能源公告拟投资5.8亿元建设牡丹江第二发电厂“风火储热”一体化项目，涵盖100MW风电场（16台6.25MW风机）及电锅炉系统（2×45MW电极式蓄热锅炉、8000m³储罐、30MW/60MWh储能等），创新实现新能源直供煤电供热。",
      "source": "国际能源网"
+    },
+    {
+     "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
+     "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
+     "time": "12-28 04:43",
+     "ts": 1798404180,
+     "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Delive",
+     "source": "CleanTechnica",
+     "zh": "Solaris 将向格丁尼亚交付 20 辆电动巴士"
+    },
+    {
+     "title": "It’s Game On For Big Power Vs. Little Power",
+     "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
+     "time": "12-28 04:25",
+     "ts": 1798403137,
+     "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in th",
+     "source": "CleanTechnica",
+     "zh": "强国对决的比赛开始了功率小"
+    },
+    {
+     "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+     "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+     "time": "12-27 12:48",
+     "ts": 1798346891,
+     "summary": "I&#8217;ve been driving electric for 15 years, and lately I&#8217;ve been thinking about an idea that sounds strange at first: climate has won transportation an",
+     "source": "CleanTechnica",
+     "zh": "气候已经赢得了电力和交通，下一阶段需要更多的实干者，更少的空谈者"
+    },
+    {
+     "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
+     "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+     "time": "12-27 12:11",
+     "ts": 1798344705,
+     "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was a",
+     "source": "CleanTechnica",
+     "zh": "小鹏悠悠推出商务级Robotaxi服务"
+    },
+    {
+     "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+     "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+     "time": "12-27 12:10",
+     "ts": 1798344646,
+     "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post",
+     "source": "CleanTechnica",
+     "zh": "欧洲小型绿色氢发动机不断尝试，因为俄罗斯（还有伊朗）"
     },
     {
      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -951,6 +1005,15 @@ window.DATA = {
      "summary": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded c",
      "source": "pv magazine",
      "zh": "农业光伏系统提高了西班牙葡萄园的葡萄产量"
+    },
+    {
+     "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+     "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+     "time": "12-24 22:52",
+     "ts": 1798123964,
+     "summary": "One attorney called the proposal &ldquo;half-baked.&rdquo; The National Electrical Manufacturers Association said &ldquo;it&rsquo;s clear the details will reall",
+     "source": "Utility Dive",
+     "zh": "美国能源部外国电网设备规则草案避免全面禁令，但缺乏细节"
     },
     {
      "title": "Why hail risk matters for solar projects worldwide",
@@ -1070,6 +1133,24 @@ window.DATA = {
      "zh": "我对加州清洁能源胜利的年终感谢清单"
     },
     {
+     "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+     "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+     "time": "12-24 00:01",
+     "ts": 1798041705,
+     "summary": "It&rsquo;s a key &ldquo;speed to power&rdquo; lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+     "source": "Utility Dive",
+     "zh": "PPL 与 Camus Energy 合作开发数据中心灵活互连"
+    },
+    {
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+     "time": "12-23 23:34",
+     "ts": 1798040053,
+     "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power",
+     "source": "Utility Dive",
+     "zh": "Vistra 和亚马逊关注在宾夕法尼亚州部署 960 兆瓦 X-energy SMR"
+    },
+    {
      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
      "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
      "time": "12-23 22:58",
@@ -1095,6 +1176,15 @@ window.DATA = {
      "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
      "source": "Energy Storage News",
      "zh": "年度回顾：液流电池技术初创公司 CMBLU 探讨为何市场需要的不仅仅是锂离子电池"
+    },
+    {
+     "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+     "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+     "time": "12-23 20:50",
+     "ts": 1798030243,
+     "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower t",
+     "source": "Utility Dive",
+     "zh": "随着容量价格再次触及上限，PJM 面临“严重”的 16 吉瓦可靠性短缺"
     },
     {
      "title": "Germany awards 2.23GW in latest oversubscribed utility-scale PV tender as average prices fall",
@@ -1131,6 +1221,15 @@ window.DATA = {
      "summary": "DTECH and POWERGEN events will address utility sector challenges, featuring leaders from Duke Energy, ComEd, and others discussing operational strategies.",
      "source": "Renewable Energy World",
      "zh": "分布式能源、人工智能和配电规划如何随着当今的电网发展并塑造未来？"
+    },
+    {
+     "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
+     "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+     "time": "12-23 01:51",
+     "ts": 1797961887,
+     "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according",
+     "source": "Utility Dive",
+     "zh": "LBNL 称零售电价上涨 20% 归咎于输电支出"
     },
     {
      "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
@@ -1240,6 +1339,42 @@ window.DATA = {
      "zh": "ALS 结果导致 MediciNova 股价下跌； Grail 发行筹集了 4.03 亿美元"
     },
     {
+     "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+     "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+     "time": "12-24 00:01",
+     "ts": 1798041660,
+     "summary": "A verdict for &ldquo;COMP360,&rdquo; a synthetic form of psilocybin tested against&nbsp;hard-to-treat depression, should arrive by July 4 at the latest.",
+     "source": "BioPharma Dive",
+     "zh": "Compass 备受关注的迷幻药将获得 FDA 快速审查"
+    },
+    {
+     "title": "Where does Duchenne drug research go from here?",
+     "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+     "time": "12-23 23:01",
+     "ts": 1798038060,
+     "summary": "Despite another high-profile setback for Capricor&rsquo;s cell therapy, there&rsquo;s more innovation in the pipeline for the muscle-wasting disorder.",
+     "source": "BioPharma Dive",
+     "zh": "杜兴药物研究下一步将走向何方？"
+    },
+    {
+     "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+     "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+     "time": "12-23 20:42",
+     "ts": 1798029720,
+     "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte re",
+     "source": "BioPharma Dive",
+     "zh": "安全争论掩盖了库里南数据； FDA 开始审查默克、Moderna 疫苗"
+    },
+    {
+     "title": "AstraZeneca axes bispecific cancer drug in research setback",
+     "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+     "time": "12-23 05:16",
+     "ts": 1797974160,
+     "summary": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; once projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s ot",
+     "source": "BioPharma Dive",
+     "zh": "阿斯利康在研究受挫中​​放弃了双特异性癌症药物"
+    },
+    {
      "title": "NIH testing addiction med naltrexone as a long Covid remedy",
      "url": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
      "time": "12-23 02:47",
@@ -1249,6 +1384,15 @@ window.DATA = {
      "zh": "美国国立卫生研究院测试成瘾药物纳曲酮作为新冠病毒的长期治疗方法"
     },
     {
+     "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+     "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+     "time": "12-23 01:20",
+     "ts": 1797960000,
+     "summary": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array ",
+     "source": "BioPharma Dive",
+     "zh": "Vertex 的肌肉萎缩症药物在华尔街的评价褒贬不一"
+    },
+    {
      "title": "FDA acting chief of staff to resign next month",
      "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
      "time": "12-23 01:19",
@@ -1256,6 +1400,15 @@ window.DATA = {
      "summary": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since Ma",
      "source": "Endpoints News",
      "zh": "FDA 代理参谋长将于下月辞职"
+    },
+    {
+     "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+     "url": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+     "time": "12-22 00:29",
+     "ts": 1797870591,
+     "summary": "Stanford bioengineering student Brian Bahr Goldshtein began research in high school, engineering SIRT7 proteins to study their relationship with lung carcinoma.",
+     "source": "GEN",
+     "zh": "本科生研究人员设计蛋白质来研究肺癌"
     }
    ]
   },
@@ -1399,6 +1552,24 @@ window.DATA = {
      "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from ",
      "source": "Spaceflight Now",
      "zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
+    },
+    {
+     "title": "Italian startup Space Industries maps growth plans for new factory",
+     "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+     "time": "12-23 01:24",
+     "ts": 1797960268,
+     "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 mi",
+     "source": "SpaceNews",
+     "zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
+    },
+    {
+     "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+     "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+     "time": "12-22 23:00",
+     "ts": 1797951600,
+     "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
+     "source": "SpaceNews",
+     "zh": "Sparkwing 已为 GEO 做好准备：为 SWISSto12 的 HummingSat 完成第一个对地静止飞行翼"
     }
    ]
   },
@@ -1516,6 +1687,39 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+     "url": "https://www.techmeme.com/261227/p18#a261227p18",
+     "time": "12-28 11:10",
+     "ts": 1798427401,
+     "summary": "Katie Silver / BBC: Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February ",
+     "source": "Techmeme",
+     "zh": "新加坡根据旨在打击洗钱的法律正式对 Megaspeed 提出两项刑事指控，并定于 2 月 22 日举行法庭听证会（Katie Silver/BBC）"
+    },
+    {
+     "title": "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元",
+     "url": "https://www.ithome.com/1/048/344.htm",
+     "time": "12-28 11:09",
+     "ts": 1798427364,
+     "summary": "IT之家 12 月 28 日消息，科大讯飞现已在京东上架“科大讯飞 AI 陪伴台灯 LL‑20Pro”，该产品主打“AI 智能坐姿引导”及“AI 学伴智能问答”功能，定价为 1499 元。京东科大讯飞 AI 智能护眼台灯 LL‑20Pro 1499 元直达链接该台灯整体采用白色简约造型，灯头采用宽幅条形设计，适配 12",
+     "source": "IT之家"
+    },
+    {
+     "title": "实测GPT6.3Astra：AI医疗的最强模型来了",
+     "url": "https://www.huxiu.com/article/4917544.html?f=rss",
+     "time": "12-28 11:06",
+     "ts": 1798427195,
+     "summary": "本文来自微信公众号： 稳定的坤 ，作者：吕坤12月11日，OpenAI发布GPT6.3 Astra。这几天，我在X上看到不少医生分享自己借助AI开发的专业工具：从医学影像分析、三维解剖重建，到心脏杂音模拟、免疫细胞仿真。与此同时，我们山甲实验室也完成了对Astra的医疗实测，患者端100分，医生端75.42分，均超过1",
+     "source": "虎嗅"
+    },
+    {
+     "title": "网友让 AI 解决马桶水溅屁股难题，图纸坐标已开源",
+     "url": "https://www.ithome.com/1/048/338.htm",
+     "time": "12-28 11:04",
+     "ts": 1798427095,
+     "summary": "亏贼！上厕所被马桶水溅到屁股的百年难题，终于被不用马桶的 AI 解决了～最近，一位名叫 @noclipepe 的外国小哥，决定用先进 AI 工具保护屁屁，vibe coding 一款好马桶。根据他的博客，他用上了目前最 SOTA 的 GPT-6.3 Astra，建模了马桶的内部造型，以及上厕所时必要的流体力学。在历经 ",
+     "source": "IT之家"
+    },
+    {
      "title": "Twitter改名X，靠一句话暂时保住了美国商标，在中国管用吗？",
      "url": "https://www.huxiu.com/article/4917546.html?f=rss",
      "time": "12-28 11:04",
@@ -1604,27 +1808,11 @@ window.DATA = {
      "source": "虎嗅"
     },
     {
-     "title": "荣耀 X90 Pro Max“7 英寸大阔”手机现身官网：至高 12GB+512GB，明年 1 月 4 日发布",
-     "url": "https://www.ithome.com/1/048/333.htm",
-     "time": "12-28 10:50",
-     "ts": 1798426207,
-     "summary": "IT之家 12 月 28 日消息，荣耀正式官宣首款 7 英寸阔屏手机 —— 荣耀 X90 Pro Max。该机也是荣耀首款 7 英寸超窄边框大阔屏直板手机，定档 2027 年 1 月 4 日发布。目前，荣耀 X90 Pro Max 已现身官网，公布了部分配置版本信息：颜色月影白年年有鱼幻夜黑版本8GB+128GB8GB",
-     "source": "IT之家"
-    },
-    {
      "title": "OpenAI，陷入一场昂贵的时间赛跑",
      "url": "https://www.huxiu.com/article/4917540.html?f=rss",
      "time": "12-28 10:50",
      "ts": 1798426206,
      "summary": "IPO倒计时，收入再不加速，万亿估值难稳住",
-     "source": "虎嗅"
-    },
-    {
-     "title": "别把烟民当公敌，站台控烟有更好的办法",
-     "url": "https://www.huxiu.com/article/4917542.html?f=rss",
-     "time": "12-28 10:48",
-     "ts": 1798426127,
-     "summary": "本文来自微信公众号： 冰川思享号 ，作者：孤云法律不可能解决所有社会问题，但足够的集体约束和个体自觉却能够化解部分问题。最近，因为《铁路法》修订草案公开征求意见的缘故，在网上又引发了一波“高铁站台是否该禁烟”的讨论，颇为热闹。网上声音无非几种：或者认为站台虽不是全封闭空间，也应像动车组列车、车站候车室那样严格禁烟；或者",
      "source": "虎嗅"
     },
     {
@@ -1635,14 +1823,6 @@ window.DATA = {
      "summary": "Jon Henley / The Guardian: YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies fac",
      "source": "Techmeme",
      "zh": "YouGov 民意调查：西欧人和美国人绝大多数对人工智能持怀疑态度； 49% 的法国人和 71% 的英国人表示人工智能公司面临的监管太少（Jon Henley/卫报）"
-    },
-    {
-     "title": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-     "url": "https://www.ithome.com/1/048/332.htm",
-     "time": "12-28 10:43",
-     "ts": 1798425793,
-     "summary": "IT之家 12 月 28 日消息，据央视新闻今日报道，市场监管总局近日批准发布新版《表面清洁器具第 7 部分：家用和类似用途干式清洁机器人性能测试方法》国家标准。该标准统一家用干式清洁机器人性能评价标尺，为行业技术迭代、消费者选购产品提供技术依据。IT之家从报道获悉，本次修订紧密结合行业技术发展和消费需求升级，主要作出",
-     "source": "IT之家"
     },
     {
      "title": "巴基斯坦独立站投放CPA涨到3.8美元，收款迟迟卡在结汇，该怎么取舍？",
@@ -1755,15 +1935,6 @@ window.DATA = {
      "summary": "Kevin Liptak / CNN: Trump says he won't sign the chip export bill, which passed unanimously, because it does &ldquo;serious damage&rdquo; to US-China ties, but ",
      "source": "Techmeme",
      "zh": "特朗普表示，他不会签署一致通过的芯片出口法案，因为它对美中关系造成“严重损害”，但他会放任其向前发展（Kevin Liptak/CNN）"
-    },
-    {
-     "title": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)",
-     "url": "https://www.techmeme.com/261227/p12#a261227p12",
-     "time": "12-28 04:45",
-     "ts": 1798404300,
-     "summary": "Alex Isenstadt / Axios: Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &ldquo;inevitable&rdquo",
-     "source": "Techmeme",
-     "zh": "消息来源：在他表示将签署该法案几天后，代表特朗普发送的一条短信告诉共和党议员，芯片出口法案使中国对台湾的攻击“不可避免”（Alex Isenstadt/Axios）"
     },
     {
      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
@@ -2275,6 +2446,22 @@ window.DATA = {
      "source": "经济观察网"
     },
     {
+     "title": "烟台海阳国资新设20亿能源平台，成立即投资5家企业",
+     "url": "https://finance.eastmoney.com/news/1355,202612283965459220.html",
+     "time": "12-28 11:03",
+     "ts": 1798427021,
+     "summary": "文 | 导报财经组 国家企业信用信息公示系统显示，近日，海阳昌海能源发展有限公司（下称 “昌海能源”）完成工商注册登记，注册资本20亿元，法定代表人为李超，注册地位于山东省烟台市海阳市东村街道。公司大股东、实控人为海阳市财政局（海阳市国有资产监督管理局）。 主要人员方面，李超任董事长、经理，并担任法定代表人；张程、迟萌",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "卫蓝新能源约20亿元Pre-IPO融资落地，加码固态电池产业化",
+     "url": "https://stock.eastmoney.com/news/11622,202612283965459048.html",
+     "time": "12-28 11:02",
+     "ts": 1798426964,
+     "summary": "截至12月28日10时48分，创业板电池ETF华安（158079）跟踪指数上涨0.04%。相关个股方面，海科新源上涨5.54%，信德新材上涨3.79%，天力锂能上涨2.59%，中一科技上涨2.02%，德方纳米上涨1.86%，宁德时代上涨0.78%。 消息面上，北京卫蓝新能源科技股份有限公司完成Pre-IPO轮融资，合计",
+     "source": "东方财富股票"
+    },
+    {
      "title": "工业母机概念走强！特斯拉落子机器人上游设备 多股获融资客抢筹(名单)",
      "url": "https://finance.eastmoney.com/news/11822,202612283965458592.html",
      "time": "12-28 11:02",
@@ -2283,35 +2470,19 @@ window.DATA = {
      "source": "东方财富股票"
     },
     {
+     "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
+     "url": "https://finance.eastmoney.com/news/11790,202612283965459433.html",
+     "time": "12-28 11:00",
+     "ts": 1798426838,
+     "summary": "市场监管总局近日批准发布《机动车号牌自动识别系统》国家标准，将自2027年6月1日起实施。为更好适应新形势新要求，市场监管总局会同交通运输部加快推进标准更新升级。 首先是号牌范围覆盖面。该标准将新能源汽车专用号牌、应急救援专用号牌、香港和澳门地区机动车号牌等纳入识别范围，实现除摩托车、低速车、临时行驶车、拖拉机以外的现",
+     "source": "东方财富股票"
+    },
+    {
      "title": "国家移民管理局：2027年1月1日起扩大公民出入境证件“全程网办”政策实施范围",
      "url": "https://finance.eastmoney.com/news/1350,202612283965457416.html",
      "time": "12-28 11:00",
      "ts": 1798426818,
      "summary": "北京商报讯（记者吴其芸）12月28日，国家移民管理局发布的公告显示，为进一步提升移民管理“互联网+政务服务”水平，服务促进高水平对外开放，国家移民管理局决定自2027年1月1日起，扩大公民出入境证件“全程网办”政策实施范围。 在现有的普通护照、往来港澳通行证、往来台湾通行证换发补发基础上，新增上述出入境证件过期失效后重",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "国家出入境管理局：往来港澳人才签注政策实施范围扩大至全国",
-     "url": "https://finance.eastmoney.com/news/1350,202612283965456927.html",
-     "time": "12-28 11:00",
-     "ts": 1798426815,
-     "summary": "北京商报讯（记者吴其芸）12月28日，国家出入境管理局发布的公告显示，为便利内地与港澳间人员往来，支持港澳经济社会发展、更好融入和服务国家发展大局，助力港澳打造国际高端人才集聚高地，在前期试点基础上，中华人民共和国出入境管理局决定，自2026年12月28日起，将往来港澳人才签注政策实施范围扩大至全国。 内地居民中的杰出",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "娃哈哈下沙基地复工首日 员工回应：人在厂里 但没活干",
-     "url": "https://finance.eastmoney.com/news/1350,202612283965456063.html",
-     "time": "12-28 11:00",
-     "ts": 1798426809,
-     "summary": "12月28日，一名娃哈哈下沙基地员工向《每日经济新闻》记者透露，今天下沙基地复工，人在厂里，但没活干。“今天基地人很多，政府（工作人员）的车也很多”。 据了解，12月23日，娃哈哈下沙生产基地数百名员工就停工、降薪等事项向公司寻求解决路径，员工代表与相关负责人展开沟通会。娃哈哈相关负责人表示半个月左右会召开董事会，就重",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "开业仅四个多月 贾国龙旗下“天边羊多”首店停业",
-     "url": "https://finance.eastmoney.com/news/1373,202612283965456139.html",
-     "time": "12-28 10:59",
-     "ts": 1798426780,
-     "summary": "【导读】贾国龙旗下“天边羊多”首店停业 大众点评平台显示，贾国龙旗下“天边”系列第二个独立品牌“天边羊多”全国首店状态已显示为“暂停营业”。据多位接近西贝餐饮集团的人士透露，该店于12月21日停止运营，对于后续是否重启、调整换牌或彻底撤店，尚无定论。 今年8月7日，位于北京丰科万达广场的“天边羊多”全国首店正式开业。该",
      "source": "东方财富股票"
     },
     {
