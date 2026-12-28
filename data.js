@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-28 11:57",
+ "generated_at": "2026-12-28 12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -17,15 +17,6 @@ window.DATA = {
      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and",
      "source": "MarkTechPost",
      "zh": "从全双工模型到语音计算机使用：2026 年 12 项顶级语音 AI 技术"
-    },
-    {
-     "title": "Dedicated cryptanalysis safeguards for Gemini",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "time": "12-27 22:50",
-     "ts": 1798383031,
-     "summary": "",
-     "source": "DeepMind",
-     "zh": "Gemini 的专用密码分析保护措施"
     },
     {
      "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
@@ -314,6 +305,15 @@ window.DATA = {
      "zh": "安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管"
     },
     {
+     "title": "Transforming raw NMR spectra into precise molecular structures",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+     "time": "12-23 23:21",
+     "ts": 1798039270,
+     "summary": "General Science",
+     "source": "Google Research",
+     "zh": "将原始 NMR 光谱转化为精确的分子结构"
+    },
+    {
      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
      "time": "12-23 23:00",
@@ -368,13 +368,13 @@ window.DATA = {
      "zh": "商业自动化人工智能：利用人工智能代理建立和运营一家公司"
     },
     {
-     "title": "Bringing real-time security oversight to AI agents",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "time": "12-22 22:02",
-     "ts": 1797948166,
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "source": "DeepMind",
-     "zh": "为人工智能代理带来实时安全监督"
+     "title": "Embedding-free topic discovery in Google Shopping",
+     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+     "time": "12-22 23:57",
+     "ts": 1797955060,
+     "summary": "Machine Intelligence",
+     "source": "Google Research",
+     "zh": "Google 购物中的免嵌入主题发现"
     },
     {
      "title": "An update on OpenAI’s approach to safety cases",
@@ -439,49 +439,49 @@ window.DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Renesas and Atom to explore chip development for humanoid robots",
-     "url": "https://www.digitimes.com/news/a20261228VL204/renesas-atom-development-startup-mou.html",
-     "time": "12-28 10:55",
-     "ts": 1798426500,
-     "summary": "Renesas Electronics and Tokyo-based robotics startup Atom have agreed to explore developing semiconductors for humanoid robots, with the startup providing test ",
+     "title": "Singapore charges Megaspeed over transfer of US$162 million in Nvidia servers",
+     "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
+     "time": "12-28 11:55",
+     "ts": 1798430143,
+     "summary": "Singapore on December 28 charged Megaspeed International with conspiring to illegally transfer 576 servers containing Nvidia chips, valued at about US$161.84 mi",
      "source": "DIGITIMES",
-     "zh": "瑞萨电子与Atom将探索人形机器人芯片的开发"
+     "zh": "新加坡就Megaspeed转移1.62亿美元的Nvidia服务器提起诉讼"
     },
     {
-     "title": "SK Hynix starts HBM4E production early as Samsung gains ground",
-     "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html",
-     "time": "12-28 10:50",
-     "ts": 1798426200,
-     "summary": "SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-",
+     "title": "Primax Electronics, Foxconn Technology target Japan food service robots for 2027 mass production",
+     "url": "https://www.digitimes.com/news/a20261224PD233/primax-foxconn-ftc-production-2027.html",
+     "time": "12-28 11:45",
+     "ts": 1798429500,
+     "summary": "On December 24, Primax Electronics and Foxconn Technology (FTC) announced a strategic partnership under which Primax Tymphany Group will contribute technologies",
      "source": "DIGITIMES",
-     "zh": "三星取得领先地位，SK海力士提前启动HBM4E生产"
+     "zh": "正崴精密与富士康科技计划于 2027 年实现餐饮服务机器人的批量生产"
     },
     {
-     "title": "AI investment shifts toward interconnects in 2027 as Lightmatter warns of laser, fiber shortages",
-     "url": "https://www.digitimes.com/news/a20261228PD202/laser-2027-ai-applications-lightmatter-investment.html",
-     "time": "12-28 10:48",
-     "ts": 1798426118,
-     "summary": "As artificial intelligence (AI) applications evolve from generative AI to agentic AI, data center performance will increasingly depend on interconnect efficienc",
+     "title": "China's top 12-inch wafer maker plans US$2.35bn push before its core business makes money",
+     "url": "https://www.digitimes.com/news/a20261228VL210/12-inch-wafer-business-capacity-2027.html",
+     "time": "12-28 11:40",
+     "ts": 1798429200,
+     "summary": "Xi'an Eswin Material Technology plans to spend CNY15.7 billion (about US$2.35 billion) on 12-inch silicon wafer capacity in Wuhan and Hefei, extending China's p",
      "source": "DIGITIMES",
-     "zh": "随着Lightmatter警告激光和光纤短缺，人工智能投资将在2027年转向互连领域"
+     "zh": "中国最大的 12 英寸晶圆制造商计划在核心业务盈利之前投入 23.5 亿美元"
     },
     {
-     "title": "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO",
-     "url": "https://www.digitimes.com/news/a20261228VL209/deepseek-huawei-chips-ipo-training.html",
-     "time": "12-28 10:35",
-     "ts": 1798425300,
-     "summary": "DeepSeek has begun training its AI models on Huawei Technologies' chips as well as Nvidia's, a step that strengthens China's effort to work around US export res",
+     "title": "DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals",
+     "url": "https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html",
+     "time": "12-28 11:35",
+     "ts": 1798428935,
+     "summary": "Arm crossed a line in March 2026. With the launch of its AGI CPU, the world's largest supplier of silicon intellectual property began designing and selling chip",
      "source": "DIGITIMES",
-     "zh": "DeepSeek 在计划中的 2500 亿美元 IPO 之前依赖华为芯片"
+     "zh": "《数位时代》洞察：Arm 的 AGI CPU 使英伟达和高通从被许可方转变为服务器芯片竞争对手"
     },
     {
-     "title": "AI supply chain drives copper demand as Taiwan plans to revise PCB recycling rules",
-     "url": "https://www.digitimes.com/news/a20261228PD207/copper-taiwan-pcb-demand-supply-chain.html",
-     "time": "12-28 10:33",
-     "ts": 1798425186,
-     "summary": "Traditional wastewater treatment requires large amounts of chemicals, raising costs and generating substantial volumes of copper-containing sludge. Taiwan's Min",
+     "title": "China's new silicon photonics foundry gives itself six months to match global leaders",
+     "url": "https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html",
+     "time": "12-28 11:21",
+     "ts": 1798428118,
+     "summary": "Xingyue Photonics has opened what is described as China's first dedicated 8-inch, 90nm silicon photonics production line, giving the country's optical chip desi",
      "source": "DIGITIMES",
-     "zh": "随着台湾计划修订PCB回收规则，人工智能供应链推动了铜需求"
+     "zh": "中国的新型硅光代工厂给自己六个月的时间来追赶全球领先者"
     },
     {
      "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
@@ -500,15 +500,6 @@ window.DATA = {
      "summary": "Power measurements are a crucial indicator when evaluating the ideal network switch for your data center. Validation engineers first set up their DUT (device un",
      "source": "SemiWiki",
      "zh": "硬件实验室如何使用流量模拟器来测试 AI 网络工作负载"
-    },
-    {
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "url": "https://spectrum.ieee.org/analog-ai-chips",
-     "time": "12-26 23:00",
-     "ts": 1798297202,
-     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and relat",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "高耗能数据中心将于 2027 年迎来模拟芯片"
     },
     {
      "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
@@ -662,24 +653,6 @@ window.DATA = {
      "summary": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first on Semiconductor Engi",
      "source": "Semiconductor Engineering",
      "zh": "单调机器学习改进全芯片逆光刻"
-    },
-    {
-     "title": "The Top 6 Tech Policy Stories of 2026",
-     "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
-     "time": "12-22 00:00",
-     "ts": 1797868802,
-     "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also ch",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "2026 年 6 大科技政策故事"
-    },
-    {
-     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-     "url": "https://spectrum.ieee.org/chinese-memory-industry",
-     "time": "12-21 23:00",
-     "ts": 1797865202,
-     "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone, which uses an advanced memory from Chinese memory make",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "2027年中国存储芯片制造商将挑战世界"
     }
    ]
   },
@@ -689,24 +662,6 @@ window.DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
-    {
-     "title": "Video Friday: Happy Robot Holidays 2026!",
-     "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-     "time": "12-26 01:00",
-     "ts": 1798218002,
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcomin",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "视频星期五：2026 年机器人假期快乐！"
-    },
-    {
-     "title": "Humanoid Robots Take a Step Back From Legs",
-     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-     "time": "12-24 22:00",
-     "ts": 1798120803,
-     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "人形机器人从腿上退一步"
-    },
     {
      "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
      "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
@@ -751,15 +706,6 @@ window.DATA = {
      "summary": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the ",
      "source": "Robotics & Automation",
      "zh": "欧盟在新法规发布之前通过了约 800 项协调机械标准"
-    },
-    {
-     "title": "The Top 5 Robotics Stories of 2026",
-     "url": "https://spectrum.ieee.org/top-robots-stories-2026",
-     "time": "12-23 23:00",
-     "ts": 1798038002,
-     "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wr",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "2026 年 5 大机器人故事"
     },
     {
      "title": "Happy holidays robot videos",
@@ -976,6 +922,14 @@ window.DATA = {
    "total": 9,
    "items": [
     {
+     "title": "我国东北最大光热项目并网发电",
+     "url": "https://www.in-en.com/article/html/energy-2344443.shtml",
+     "time": "12-28 19:59",
+     "ts": 1798459193,
+     "summary": "12月26日，吉西基地鲁固直流140万千瓦外送项目1单元（100兆瓦光热+8小时储热）在吉林通榆并网，实现整体闭环运行。作为国家首批“沙戈荒”风光热储一体化示范工程，该项目突破高纬度高寒、盐碱地建设难题，首创多项技术与工法，填补国内空白；具备长时调峰能力，支撑鲁固直流“送得稳”；年减碳14.6万吨，并探索“新能源+农牧",
+     "source": "国际能源网"
+    },
+    {
      "title": "青海“十五五”能源规划：到2030年清洁能源装机超1.5亿千瓦，“沙戈荒”外送大基地配套新能源不低于30GW！",
      "url": "https://www.in-en.com/article/html/energy-2344442.shtml",
      "time": "12-28 17:44",
@@ -1008,12 +962,13 @@ window.DATA = {
      "source": "国际能源网"
     },
     {
-     "title": "总投资5.81亿元！华电能源投建“风火储热”一体化项目",
-     "url": "https://www.in-en.com/article/html/energy-2344435.shtml",
-     "time": "12-28 16:58",
-     "ts": 1798448309,
-     "summary": "12月24日，华电能源公告拟投资5.8亿元建设牡丹江第二发电厂“风火储热”一体化项目，涵盖100MW风电场（16台6.25MW风机）及电锅炉系统（2×45MW电极式蓄热锅炉、8000m³储罐、30MW/60MWh储能等），创新实现新能源直供煤电供热。",
-     "source": "国际能源网"
+     "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+     "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
+     "time": "12-28 11:58",
+     "ts": 1798430292,
+     "summary": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point sof",
+     "source": "CleanTechnica",
+     "zh": "购买（和不购买）Rivian 股票的更多理由"
     },
     {
      "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
@@ -1050,15 +1005,6 @@ window.DATA = {
      "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was a",
      "source": "CleanTechnica",
      "zh": "小鹏悠悠推出商务级Robotaxi服务"
-    },
-    {
-     "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
-     "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
-     "time": "12-27 12:10",
-     "ts": 1798344646,
-     "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post",
-     "source": "CleanTechnica",
-     "zh": "欧洲小型绿色氢发动机不断尝试，因为俄罗斯（还有伊朗）"
     },
     {
      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -1178,6 +1124,15 @@ window.DATA = {
      "zh": "“我们想出了爱尔兰完美太阳能电池板的配方”"
     },
     {
+     "title": "Canary Media’s most-read stories of 2026",
+     "url": "https://www.canarymedia.com/articles/most-read-stories-2026",
+     "time": "12-24 16:30",
+     "ts": 1798101000,
+     "summary": "Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, an",
+     "source": "Canary Media",
+     "zh": "Canary Media 2026 年阅读次数最多的故事"
+    },
+    {
      "title": "Upstream integration to take centre stage in India’s next solar manufacturing phase in 2027",
      "url": "https://www.pv-tech.org/upstream-integration-to-take-centre-stage-in-indias-next-solar-manufacturing-phase-in-2027/",
      "time": "12-24 15:48",
@@ -1221,6 +1176,15 @@ window.DATA = {
      "summary": "On this episode of the This Week in Cleantech podcast, the Cleantecher of the Year committee discusses this year's winners.",
      "source": "Renewable Energy World",
      "zh": "浮动离岸数据中心能否解决选址问题？ ——本周《清洁技术》"
+    },
+    {
+     "title": "My year-end gratitude list for California’s clean energy wins",
+     "url": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
+     "time": "12-24 02:00",
+     "ts": 1798048800,
+     "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome to the",
+     "source": "Canary Media",
+     "zh": "我对加州清洁能源胜利的年终感谢清单"
     },
     {
      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
@@ -1286,6 +1250,24 @@ window.DATA = {
      "zh": "由于平均价格下降，德国在最新的超额认购公用事业规模光伏招标中授予了 2.23GW 容量"
     },
     {
+     "title": "Five North Carolina towns get federal grant for clean energy microgrids",
+     "url": "https://www.canarymedia.com/articles/clean-energy/five-north-carolina-towns-microgrids",
+     "time": "12-23 16:30",
+     "ts": 1798014600,
+     "summary": "When it comes to household electricity, the people of Farmville, North Carolina, are especially plagued by the two major problems confronting so many across the",
+     "source": "Canary Media",
+     "zh": "北卡罗来纳州的五个城镇获得清洁能源微电网联邦拨款"
+    },
+    {
+     "title": "What to read, watch, and play this holiday season if you’re into clean energy",
+     "url": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+     "time": "12-23 16:30",
+     "ts": 1798014600,
+     "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break — and a bit more free time than usual. If you’re anything like the Canary Media te",
+     "source": "Canary Media",
+     "zh": "如果你喜欢清洁能源，这个假期该读什么、看什么、玩什么"
+    },
+    {
      "title": "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
      "url": "https://www.renewableenergyworld.com/power-grid/how-are-ders-ai-and-distribution-planning-evolving-with-the-grid-of-today-and-shaping-it-for-tomorrow/",
      "time": "12-23 01:57",
@@ -1311,6 +1293,15 @@ window.DATA = {
      "summary": "Renewable energy is cheaper to build than ever, yet household electricity bills keep rising. Grid costs, gas pricing, and demand growth explain the gap, writes ",
      "source": "Renewable Energy World",
      "zh": "可再生能源越来越便宜。为什么这并不总是意味着更便宜的电力？"
+    },
+    {
+     "title": "Clean power is growing fast in the US. So are local bans on development.",
+     "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+     "time": "12-22 16:30",
+     "ts": 1797928200,
+     "summary": "Solar and wind energy have grown rapidly in the U.S. over the last decade. So, too, has opposition to these large-scale projects in the rural areas where most r",
+     "source": "Canary Media",
+     "zh": "清洁能源在美国发展迅速。当地的开发禁令也是如此。"
     },
     {
      "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
@@ -1705,6 +1696,54 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "89 元：小米推出米家电动清洁刷，配备 6 款磁吸可替换刷头",
+     "url": "https://www.ithome.com/1/048/378.htm",
+     "time": "12-28 12:00",
+     "ts": 1798430406,
+     "summary": "IT之家 12 月 28 日消息，小米米家电动清洁刷近日推出，新品现已在有品平台上架，定价 89 元，1 月 4 日开启众筹。（商品页：米家电动清洁刷-小米有品）IT之家了解到，这款产品配备 6 款磁吸可替换刷头，可以刷厨房、咖啡机、鱼缸、鞋子、汽车局部等。机身支持智能压感，可实时感知刷头受压变化，下压自动增力，辅助清",
+     "source": "IT之家"
+    },
+    {
+     "title": "AI 巨头的知识“圈地运动”：切书毁书背后的理性与荒诞",
+     "url": "https://www.huxiu.com/article/4917547.html?f=rss",
+     "time": "12-28 12:00",
+     "ts": 1798430400,
+     "summary": "本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《AI 巨头的知识「圈地运动」：切书毁书背后的理性与荒诞》从2025年下半年开始，世界各地的二手书商突然迎来了一波莫名其妙的「旺季」。大批订单涌入二手书平台，而且买家还从来不砍价。Alibris原本是二手书行业最冷清的交易平台之一，但如今，许多独立书店一晚",
+     "source": "虎嗅"
+    },
+    {
+     "title": "大睡理论成了坑：我们用一个AI，算出了人类该睡觉",
+     "url": "https://www.huxiu.com/article/4917565.html?f=rss",
+     "time": "12-28 11:54",
+     "ts": 1798430081,
+     "summary": "本文来自微信公众号： 安可有话说 ，作者：Anchor&nbsp;hyj一、一个荒诞的完美闭环2026年12月底，arXiv上出现了一篇36页的论文，题目是《大睡理论：AI时代，何时该睡觉？》。作者来自新加坡国立大学和新加坡科技设计大学。他们不是在做行为艺术——论文搜集了34组AI价格历史、119次降价事件，模拟了10",
+     "source": "虎嗅"
+    },
+    {
+     "title": "年度复盘，2026年酒店业的八个转向",
+     "url": "https://www.tmtpost.com/8254694.html",
+     "time": "12-28 11:54",
+     "ts": 1798430047,
+     "summary": "站在岁末眺望2027年，变革仍将继续。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "老铺黄金：一门天然的杠杆生意",
+     "url": "https://www.tmtpost.com/8254962.html",
+     "time": "12-28 11:54",
+     "ts": 1798430045,
+     "summary": "毛利率回升靠金价，估值跌六成也赖金价",
+     "source": "钛媒体"
+    },
+    {
+     "title": "国内首条时速 200 公里客运单线铁路，银巴铁路今天通车",
+     "url": "https://www.ithome.com/1/048/366.htm",
+     "time": "12-28 11:53",
+     "ts": 1798430016,
+     "summary": "IT之家 12 月 28 日消息，据央视新闻报道，12 月 28 日，银川至巴彦浩特铁路正式建成通车，这也是国内首条时速 200 公里客运单线铁路，为西部地区高质量发展注入新动能。银巴铁路为包银高铁支线工程，自银川站引出，穿越贺兰山进入内蒙古自治区阿拉善盟阿拉善左旗，终点巴彦浩特站，正线全长 111.106 公里，设计",
+     "source": "IT之家"
+    },
+    {
      "title": "从争吵到妥协，3GPP艰难敲定6G迁移思路",
      "url": "https://www.huxiu.com/article/4917566.html?f=rss",
      "time": "12-28 11:53",
@@ -1745,22 +1784,6 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "机器人巨头CEO炮轰人形机器人进厂替代人工",
-     "url": "https://www.huxiu.com/article/4917561.html?f=rss",
-     "time": "12-28 11:50",
-     "ts": 1798429824,
-     "summary": "本文来自微信公众号： 芯智能头条 ，编辑：Mark，作者：何同学人形机器人行业正在密集推进工厂落地。整机厂商陆续发布进厂视频，车企、电子代工厂和零部件企业纷纷宣布试点，\"人形机器人替代产线工人\"几乎成了这条赛道最常见的商业叙事。不过，一家老牌工业机器人企业的掌门人，对这个叙事提出了明确的不同意见。12月27日，英国《金",
-     "source": "虎嗅"
-    },
-    {
-     "title": "被黑客逼疯的华尔街，把打印机和磁带买成了“抗AI 神股”",
-     "url": "https://www.huxiu.com/article/4917562.html?f=rss",
-     "time": "12-28 11:48",
-     "ts": 1798429732,
-     "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的，原文标题：《被黑客逼疯的华尔街，把打印机和磁带买成了“抗 AI 神股”》2007年的经典美剧《办公室》里，那位总被下属嫌弃老派的经理迈克尔·斯科特，曾梗着脖子说过一句名言：“真正的生意，都是在纸上做的。”快二十年过去，AI把世界搅得天翻地覆，这句话竟然成",
-     "source": "虎嗅"
-    },
-    {
      "title": "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等",
      "url": "https://www.ithome.com/1/048/361.htm",
      "time": "12-28 11:41",
@@ -1769,27 +1792,11 @@ window.DATA = {
      "source": "IT之家"
     },
     {
-     "title": "《机动车号牌自动识别系统》国家标准发布，2027 年 6 月 1 日起实施",
+     "title": "《机动车号牌自动识别系统》国家标准发布：纳入新能源车牌、港澳车牌等",
      "url": "https://www.ithome.com/1/048/360.htm",
      "time": "12-28 11:37",
      "ts": 1798429039,
      "summary": "IT之家 12 月 28 日消息，据央视新闻今天报道，市场监管总局近日批准发布《机动车号牌自动识别系统》国家标准，将于 2027 年 6 月 1 日起实施。IT之家从原报道获悉，机动车号牌自动识别系统广泛应用于高速通行、道路交通管理、城市治理等方面。随着道路通行条件持续改善、新能源汽车等专用号牌启用以及“港车北上”“澳",
-     "source": "IT之家"
-    },
-    {
-     "title": "消息称三星电子完成 1.4nm 先进制程基础技术研发，即将进入量产转移阶段",
-     "url": "https://www.ithome.com/1/048/359.htm",
-     "time": "12-28 11:36",
-     "ts": 1798428985,
-     "summary": "IT之家 12 月 28 日消息，《韩国经济日报》当地时间 23 日报道称，三星电子的研发团队已完成 1.4nm 先进逻辑制程的基础技术开发，即将进入量产转移阶段。三星电子目标到 2029 年实现 SF1.4 节点的量产，而在此之前需要先建设一条小规模的中试线。该实验性产线将设在韩国京畿道华城市 S3 晶圆厂，这里也是",
-     "source": "IT之家"
-    },
-    {
-     "title": "网易撤资工作室关停后首露面：前《人中之龙》制作人名越稔洋定调 2027“回归原点”，如今接近“自由职业者”",
-     "url": "https://www.ithome.com/1/048/358.htm",
-     "time": "12-28 11:30",
-     "ts": 1798428621,
-     "summary": "IT之家 12 月 28 日消息，前《人中之龙》系列制作人名越稔洋离开 SEGA 后，在网易支持下创立名越工作室，并着手开发新作《GANG OF DRAGON》。然而今年网易决定撤资，导致这款游戏的开发计划搁浅，名越工作室也随之关闭。工作室解散后，原本跟随名越稔洋的开发人员也各自寻找新的发展方向。沉寂数月后，名越稔洋近",
      "source": "IT之家"
     },
     {
@@ -1807,6 +1814,24 @@ window.DATA = {
      "ts": 1798428431,
      "summary": "做南非独立站家居小件，团队6人，月投Meta约3万美金，用Shopify+Paystack收款。起量后尾程走The Courier Guy和Pargo自提点，约翰内斯堡城区48小时签收率约72%，但开普敦乡镇要5-7天。我们在落地页和广告素材里写“3日达”，结果差评和拒收率涨到9%，客服每天接到“为什么还没到”的咨询。",
      "source": "白鲸出海"
+    },
+    {
+     "title": "Show HN: Multiplayer ADE for Teams Alignment",
+     "url": "https://chord.xerus.ai",
+     "time": "12-28 11:23",
+     "ts": 1798428214,
+     "summary": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to h",
+     "source": "Hacker News",
+     "zh": "Show HN：用于团队协作的多人ADE"
+    },
+    {
+     "title": "Ask HN: Why don't tech workers have a strong union?",
+     "url": "https://news.ycombinator.com/item?id=51081228",
+     "time": "12-28 11:17",
+     "ts": 1798427853,
+     "summary": "It's always something I've been super curious about. How has the industry been so successful at preventing one? Comments URL: https://news.ycombinator.com/item?",
+     "source": "Hacker News",
+     "zh": "提问HN：为什么技术工人没有一个强大的工会？"
     },
     {
      "title": "何伟文：芯片铁幕和美国AI三大风险",
@@ -1834,27 +1859,29 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
+     "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+     "time": "12-28 11:00",
+     "ts": 1798426808,
+     "summary": "Article URL: https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md Comments URL: https://news.ycombinator.com/item",
+     "source": "Hacker News",
+     "zh": "适用于 Windows 设备的 Claude Desktop 检查：对 Umber Finch 的分析"
+    },
+    {
+     "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "time": "12-28 10:59",
+     "ts": 1798426746,
+     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=510",
+     "source": "Hacker News",
+     "zh": "写作促使思考（而不是反过来）"
+    },
+    {
      "title": "影石失去了什么？增速不及大疆三分之一",
      "url": "https://www.tmtpost.com/8254663.html",
      "time": "12-28 10:52",
      "ts": 1798426321,
      "summary": "竞争格局生变",
-     "source": "钛媒体"
-    },
-    {
-     "title": "从土地兼并到智力兼并，普通人靠什么翻身？",
-     "url": "https://www.tmtpost.com/8254625.html",
-     "time": "12-28 10:52",
-     "ts": 1798426320,
-     "summary": "一场前所未有的“智力兼并”。",
-     "source": "钛媒体"
-    },
-    {
-     "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
-     "url": "https://www.tmtpost.com/8254672.html",
-     "time": "12-28 10:51",
-     "ts": 1798426318,
-     "summary": "如果说2025年是AI眼镜的入场年，那么2026年，行业已经开始进入一场更现实的竞争。",
      "source": "钛媒体"
     },
     {
@@ -1867,6 +1894,15 @@ window.DATA = {
      "zh": "YouGov民意调查：西欧人和美国人对人工智能的怀疑情绪普遍高涨；49%的法国人和71%的英国人认为人工智能公司受到的监管太少（Jon Henley/卫报）"
     },
     {
+     "title": "My Little Software Factory",
+     "url": "https://obryant.dev/p/little-software-factory/",
+     "time": "12-28 10:42",
+     "ts": 1798425720,
+     "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "我的小软件工厂"
+    },
+    {
      "title": "巴基斯坦独立站投放CPA涨到3.8美元，收款迟迟卡在结汇，该怎么取舍？",
      "url": "https://www.baijing.cn/question/639718",
      "time": "12-28 10:37",
@@ -1875,57 +1911,12 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-     "time": "12-28 10:32",
-     "ts": 1798425135,
-     "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 211 # Comments: 73",
-     "source": "Hacker News",
-     "zh": "Anthropic工程师证实将木马植入Claude Desktop"
-    },
-    {
      "title": "沙特直播团队只有4个人，佣金怎么排班才能撑住？",
      "url": "https://www.baijing.cn/question/639717",
      "time": "12-28 10:14",
      "ts": 1798424072,
      "summary": "TikTok Shop 沙特站做斋月大促直播，我们团队只有4个人（1主播+1中控+1运营+1剪辑），在阿联酋和沙特两地排班。现在佣金按GMV阶梯给，但直播时长一拉到每天6小时，主播状态和场观就掉，单场GMV从1.2万里亚尔掉到7000左右。试过改佣金比例激励主播加播，结果中控跟不上、选品和脚本都来不及更新。卡在人力排期",
      "source": "白鲸出海"
-    },
-    {
-     "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-     "url": "https://arxiv.org/abs/2612.32252",
-     "time": "12-28 09:49",
-     "ts": 1798422556,
-     "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 18 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "研究人员使用 RH Lean 形式化方法大幅提升了 Qwen 的数学能力"
-    },
-    {
-     "title": "Why people don't use RSS readers",
-     "url": "https://dynomight.net/feed-readers/",
-     "time": "12-28 09:08",
-     "ts": 1798420081,
-     "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 28 # Comments: 17",
-     "source": "Hacker News",
-     "zh": "人们为什么不使用 RSS 阅读器"
-    },
-    {
-     "title": "M4 Max on Linux: up to 2.8× the battery life",
-     "url": "https://axxzywastaken.github.io/aurora-feed/",
-     "time": "12-28 08:56",
-     "ts": 1798419404,
-     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 218 # Comments: 93",
-     "source": "Hacker News",
-     "zh": "Linux 上的 M4 Max：电池寿命延长至 2.8 倍"
-    },
-    {
-     "title": "I want my MTV Rewind",
-     "url": "https://wantmymtv.org/",
-     "time": "12-28 08:54",
-     "ts": 1798419290,
-     "summary": "Article URL: https://wantmymtv.org/ Comments URL: https://news.ycombinator.com/item?id=51080029 Points: 25 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "我想看我的 MTV Rewind"
     },
     {
      "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
@@ -2456,52 +2447,60 @@ window.DATA = {
    "total": 13,
    "items": [
     {
-     "title": "国内首条时速200公里客运单线铁路！银巴铁路今天通车",
-     "url": "https://finance.eastmoney.com/news/11790,202612283965479692.html",
-     "time": "12-28 11:42",
-     "ts": 1798429330,
-     "summary": "12月28日，银川至巴彦浩特铁路正式建成通车，这也是国内首条时速200公里客运单线铁路，为西部地区高质量发展注入新动能。 银巴铁路为包银高铁支线工程，自银川站引出，穿越贺兰山进入内蒙古自治区阿拉善盟阿拉善左旗，终点巴彦浩特站，正线全长111.106公里，设计时速200公里。全线共设银川、巴润别立、巴彦浩特3座车站，其中",
+     "title": "12月28日午间涨停复盘：45股涨停 天融信9天5板",
+     "url": "https://stock.eastmoney.com/news/11781,202612283965480831.html",
+     "time": "12-28 11:57",
+     "ts": 1798430256,
+     "summary": "今日午盘沪指跌0.1%，深成指跌0.17%，创业板指涨0.48%，今日午盘大盘成交额7666.72亿，较上个交易日缩量98.60亿。 涨停个股数量方面，今日午盘共计45股涨停，另有16只个股盘中一度触及涨停，封板率73.77%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此",
      "source": "东方财富股票"
     },
     {
-     "title": "午间涨跌停股分析：45只涨停股、38只跌停股，铜箔/覆铜板概念活跃，宏和科技、海星股份涨停",
-     "url": "https://finance.eastmoney.com/news/11215,202612283965479865.html",
-     "time": "12-28 11:41",
-     "ts": 1798429282,
-     "summary": "12月28日午间，A股半日下来共有45只涨停股、38只跌停股。铜箔/覆铜板概念活跃，宏和科技、海星股份涨停；玻纤概念走强，山东玻纤涨停；CPO概念上涨，永鼎股份涨停。 连板股方面，天融信9天5板，秦川机床、金帝股份3天2板，浙江东方、华宏科技等2连板，通鼎互联、长进光子等涨停。 *ST发展连续13日跌停，*ST华西连续",
+     "title": "纽约白银期货主力合约跌超2% 报41.86美元/盎司",
+     "url": "https://finance.eastmoney.com/news/11233,202612283965481564.html",
+     "time": "12-28 11:56",
+     "ts": 1798430205,
+     "summary": "纽约白银期货主力合约跌超2%，报41.86美元/盎司。（文章来源：财联社）",
      "source": "东方财富股票"
     },
     {
-     "title": "北京：1-11月规模以上工业企业实现营业收入29930.2亿元，同比增长1.8%",
-     "url": "https://finance.eastmoney.com/news/1352,202612283965479769.html",
-     "time": "12-28 11:41",
-     "ts": 1798429281,
-     "summary": "北京市统计局发布2026年1-11月北京规模以上工业企业效益情况。 1-11月，全市规模以上工业企业实现营业收入29930.2亿元，同比增长1.8%；实现利润总额1952.3亿元，同比增长13%。 分登记注册类型看，内资企业实现利润总额1503.6亿元，同比增长39.7%；外商及港澳台投资企业实现利润总额448.7亿元",
+     "title": "午评：主要股指震荡整理 光纤、工业母机板块涨幅靠前",
+     "url": "https://finance.eastmoney.com/news/11215,202612283965481189.html",
+     "time": "12-28 11:54",
+     "ts": 1798430092,
+     "summary": "新华财经北京12月28日电（罗浩）沪深两市主要股指28日早间普遍低开。早盘期间，各股指均呈震荡整理态势，其中，沪指在窄幅整理后小幅下跌，深成指和科创综指在宽幅震荡后小幅下跌，创业板指在宽幅震荡后小幅上涨。 从盘面来看，开盘时，网络安全、多元金融、石油等板块涨幅居前，稀土永磁、光刻机、海南自贸港等板块跌幅居前。开盘后，固",
      "source": "东方财富股票"
     },
     {
-     "title": "ETF午盘：机床ETF华夏领涨2.33% 港股通100ETF易方达领跌10.02%",
-     "url": "https://stock.eastmoney.com/news/11622,202612283965478686.html",
-     "time": "12-28 11:39",
-     "ts": 1798429175,
-     "summary": "数据显示，ETF午间收盘，机床ETF华夏领涨2.33%，成长ETF易方达涨2.24%，通信ETF国泰涨2.21%；港股通100ETF易方达领跌10.02%，港股通互联网ETF国联跌3.34%，港股通信息技术ETF易方达跌3.2%。（文章来源：财联社）",
+     "title": "招标投标法修订草案二审稿完善监督管理措施",
+     "url": "https://finance.eastmoney.com/news/1350,202612283965480746.html",
+     "time": "12-28 11:53",
+     "ts": 1798430033,
+     "summary": "招标投标法修订草案12月28日提请十四届全国人大常委会第二十六次会议二次审议。草案二审稿拟增加“监督和管理”一章，明确国家完善全链条全领域监管，增加约谈等措施，规定审计机关、监察机关依法实施监督等。（文章来源：财联社）",
      "source": "东方财富股票"
     },
     {
-     "title": "ETF两市成交额2453.61亿 同比增加408.34亿",
-     "url": "https://stock.eastmoney.com/news/11215,202612283965478532.html",
-     "time": "12-28 11:39",
-     "ts": 1798429167,
-     "summary": "数据显示，截至午间收盘，ETF两市成交额报2453.61亿元，较昨日此时增加408.34亿元。 分类型来看，股票型ETF成交额838.97亿元，增加137.14亿元；债券型ETF成交额1036.45亿元，增加113.68亿元；货币型ETF成交额184.03亿元，减少4.18亿元；商品型ETF成交额37.07亿元，增加1",
+     "title": "我国拟为产业工人队伍建设专门立法",
+     "url": "https://finance.eastmoney.com/news/1355,202612283965480653.html",
+     "time": "12-28 11:52",
+     "ts": 1798429946,
+     "summary": "产业工人队伍建设法草案12月28日提请十四届全国人大常委会第二十六次会议初次审议，为产业工人队伍建设夯实法治保障。草案共七章51条，主要内容包括采取务实举措，多渠道发展壮大产业工人队伍；采取有效举措，提高产业工人政治素质和技能水平；国家保障产业工人的各项权益；鼓励和支持产业工人建功立业的相关举措，特别是在创新创造等方面",
      "source": "东方财富股票"
     },
     {
-     "title": "工信部部署产能调控，国金预计光伏重在存量退出，锂电重在放慢扩产",
-     "url": "https://wallstreetcn.com/articles/3789023",
-     "time": "12-28 11:35",
-     "ts": 1798428917,
-     "summary": "上周，全国工业和信息化工作会议将“综合整治无序非理性竞争，做好光伏、锂电池等的产能调控”列入2027年十大重点工作任务。 国金证券在最新周报中预计，工信部对光伏的“调控”重点应聚焦存量产能，对锂电则是增量产能。这一判断建立在两个行业当前所处阶段不同的基础上：光伏的问题是已建产能过多，锂电的问题是各环节仍在规划新线。 国",
-     "source": "华尔街见闻"
+     "title": "“白犀牛”显现！光纤涨停潮 明年或强劲修复(附股)",
+     "url": "https://finance.eastmoney.com/news/11139,202612283965480465.html",
+     "time": "12-28 11:48",
+     "ts": 1798429734,
+     "summary": "光纤概念周一走强，截至午间收盘，长进光子20CM涨停，至纯科技、通鼎互联、永鼎股份等涨停。 国家统计局数据显示，今年前11个月计算机、通信和其他电子设备制造业利润同比增长1.0倍，其中算力驱动推高光纤光缆行业景气度，光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍。 光大证券研报观点指出，光纤行业核心需求正从传统&",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "一则大消息！电池赛道多股涨停 行业从“卷价格”转向“卷价值”(附股)",
+     "url": "https://finance.eastmoney.com/news/11822,202612283965480276.html",
+     "time": "12-28 11:47",
+     "ts": 1798429655,
+     "summary": "12月28日，电池板块逆势走高，石大胜华、时代万恒、滨海能源均强势封板，ST南都、曼恩斯特、尚水智能涨超10%，力佳科技、龙蟠科技、科恒股份、先惠技术、紫竹高科等多股跟涨。 消息面上，工信部部署2027年重点工作，明确提到将做好锂电池等行业的产能调控，而当锂电产业链“反内卷”向纵深推进，有企业表态“亏本的单子不接了”。",
+     "source": "东方财富资讯"
     },
     {
      "title": "创业板指上涨0.48% 光纤概念、玻璃玻纤走强 贵金属板块领跌",
@@ -2510,22 +2509,6 @@ window.DATA = {
      "ts": 1798428633,
      "summary": "A股三大指数震荡，盘面上，光纤概念、玻璃玻纤、元件、光通信模块、工业母机、通信设备涨幅居前，贵金属、酒店餐饮、养殖业、乘用车、教育、渔业表现不佳，领跌市场。 截至午间收盘，沪指下跌0.10%，报3554.36点；深成指下跌0.17%，报10292.25点；创业板指上涨0.48%，报2199.78点；科创50指数下跌0.",
      "source": "东方财富资讯"
-    },
-    {
-     "title": "AI推高网安预算，谁来买单？Academy证券：明年其他行业盈利增速将略受拖累",
-     "url": "https://wallstreetcn.com/articles/3789020",
-     "time": "12-28 11:20",
-     "ts": 1798428051,
-     "summary": "AI正在加快网络威胁演变，企业网络安全预算很可能随之上调。Academy证券认为，这笔开支将对网安以外行业的盈利增速构成轻微拖累，网安行业则有望增长。 Academy证券的Peter Tchir在12月27日发布的2027年展望（上篇）中表示，过去被认为要到2030年才会面对的网络安全问题，2026年已经摆在眼前。借助",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "美股价值股强势碾压成长股，跑赢程度创2000年来之最",
-     "url": "https://wallstreetcn.com/articles/3789021",
-     "time": "12-28 11:19",
-     "ts": 1798427964,
-     "summary": "美股价值股今年对成长股的优势，创下2000年互联网泡沫破裂以来之最。罗素1000价值指数年内上涨21.8%，罗素1000成长指数下跌4.5%。这场轮动的实质，是投资者开始质疑由人工智能驱动的科技股牛市，转而寻找安全边际。 据英国《金融时报》周一报道，罗素1000成长指数在10月初创下历史新高后，于年末最后几个月大幅下挫",
-     "source": "华尔街见闻"
     },
     {
      "title": "1月22日前有黑天鹅？趁华尔街过圣诞 有人布下一场“惊天赌局”！",
@@ -2574,38 +2557,6 @@ window.DATA = {
      "ts": 1798426331,
      "summary": "【两市融资余额减少199.62亿元】截至12月25日，上交所融资余额报11355.25亿元，较前一交易日减少110.77亿元；深交所融资余额报10218.40亿元，较前一交易日减少88.85亿元；两市合计21573.65亿元，较前一交易日减少199.62亿元。（中新经纬APP）",
      "source": "经济观察网"
-    },
-    {
-     "title": "霍尔木兹海峡接连有船只遇袭，布油为何却跌破90美元？",
-     "url": "https://wallstreetcn.com/articles/3789010",
-     "time": "12-28 10:50",
-     "ts": 1798426254,
-     "summary": "尽管中东地缘冲突持续且霍尔木兹海峡接连发生船只遇袭事件，国际原油价格却意外承压下行，市场对供应中断的担忧正在让位于对全球供应过剩的预期。 在连续两周上涨后，布伦特原油在周一亚洲早盘跌破90美元关口，布伦特原油交投于每桶90美元下方，而西德克萨斯中质油（WTI）则在每桶80美元附近徘徊。 刚刚过去的周末，霍尔木兹海峡的紧",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "用电负荷连创新高 电力板块表现活跃 绿电再迎价值重估？(名单)",
-     "url": "https://finance.eastmoney.com/news/11822,202612283965450784.html",
-     "time": "12-28 10:46",
-     "ts": 1798425986,
-     "summary": "12月28日早盘，电力板块表现活跃，滨海能源、梅雁吉祥、杭州热电均直线封板，滨化股份、大连热电、赣能股份等多股跟涨。 消息面上，全国用电负荷连创冬季历史新高，广东2027年度长协电价高价落地。机构认为，电力行业正从“成本驱动”向“价值重估”切换，算电协同打开绿电成长空间。 负荷创新高叠加电价落地 受超强厄尔尼诺带来的寒",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "防范AI“暴力破解”！谷歌开始限制两款Gemini模型的密码分析用途",
-     "url": "https://wallstreetcn.com/articles/3789005",
-     "time": "12-28 10:44",
-     "ts": 1798425879,
-     "summary": "谷歌DeepMind已开始为旗下最新Gemini模型Carbon和Neon部署专项防护，阻止其被用于破解广泛使用的加密方案。谷歌同时表示，防御性安全审查、后量子加密迁移以及密码学教学研究仍可正常使用，但承认此类防护可能对正常请求造成误拒。 据谷歌DeepMind 27日发布的官方博客公告，此次部署已启动，但并不意味着防",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "金融法草案三审稿进一步规范金融产品营销行为",
-     "url": "https://finance.eastmoney.com/news/1345,202612283965446922.html",
-     "time": "12-28 10:36",
-     "ts": 1798425373,
-     "summary": "金融法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议，草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。 金融法是我国金融领域管总的基础性、综合性、统领性法律，定位于金融法律体系中的“1”，发挥指导、统领、规范作用。2026年6月、11月，全国人大常委会会议对金",
-     "source": "东方财富资讯"
     },
     {
      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -2796,78 +2747,6 @@ window.DATA = {
      "zh": "机构信息收集活动；对表格 15737 - 州长行政州灾难税减免请求的评论请求"
     },
     {
-     "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
-     "time": "12-25 21:00",
-     "ts": 1798203600,
-     "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked D",
-     "source": "白宫 简报与声明",
-     "zh": "乔治·华盛顿将军横渡特拉华河 250 周年总统致辞"
-    },
-    {
-     "title": "Presidential Message on Christmas",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
-     "time": "12-25 03:34",
-     "ts": 1798140879,
-     "summary": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. &#160;Two millennia later, this holy and joyous m",
-     "source": "白宫 简报与声明",
-     "zh": "总统圣诞节致辞"
-    },
-    {
-     "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-     "time": "12-25 01:30",
-     "ts": 1798133400,
-     "summary": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC ",
-     "source": "白宫 总统行动",
-     "zh": "保护美国工人免受企业白领工作外包的影响"
-    },
-    {
-     "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
-     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-     "time": "12-25 01:30",
-     "ts": 1798133400,
-     "summary": "SAFEGUARDING AMERICAN JOBS:&#160;Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authori",
-     "source": "白宫 新闻稿",
-     "zh": "情况说明书：唐纳德·J·特朗普总统保护美国工人免受企业白领工作外包的影响"
-    },
-    {
-     "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
-     "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
-     "time": "12-25 01:18",
-     "ts": 1798132727,
-     "summary": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump",
-     "source": "白宫 新闻稿",
-     "zh": "他们在说什么：特朗普总统签署历史性农业法案成为法律"
-    },
-    {
-     "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-     "time": "12-24 07:25",
-     "ts": 1798068306,
-     "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR",
-     "source": "白宫 总统行动",
-     "zh": "继续促进有利于科学、有利于农民的农业实践和研究"
-    },
-    {
-     "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-     "time": "12-24 06:47",
-     "ts": 1798066028,
-     "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy",
-     "source": "白宫 总统行动",
-     "zh": "保护补充营养援助计划的完整性"
-    },
-    {
-     "title": "Congressional Bill H.R. 11270 Signed into Law",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
-     "time": "12-24 06:37",
-     "ts": 1798065479,
-     "summary": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the &#8220;Farm, Food, and National Security Act of 2026,&#8221; which further modif",
-     "source": "白宫 简报与声明",
-     "zh": "国会法案 H.R. 11270 签署成为法律"
-    },
-    {
      "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
      "url": "https://home.treasury.gov/news/press-releases/sb0721",
      "time": "12-24 02:21",
@@ -2920,24 +2799,6 @@ window.DATA = {
      "summary": "The Board of Governors of the Federal Reserve System (Board) is seeking comment on a proposed rule that would update certain non- statutory, fixed-dollar thresh",
      "source": "联邦公报 · 美联储",
      "zh": "监管阈值更新"
-    },
-    {
-     "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
-     "time": "12-22 06:00",
-     "ts": 1797890400,
-     "summary": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) ",
-     "source": "白宫 简报与声明",
-     "zh": "第一夫人梅拉尼娅·特朗普在这一年创造了历史性的第一和持久的影响"
-    },
-    {
-     "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
-     "time": "12-22 05:29",
-     "ts": 1797888560,
-     "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; Anthracite coal is an integral component used in electric arc furnace steelmaking, whic",
-     "source": "白宫 总统行动",
-     "zh": "调整美国无烟煤进口量"
     },
     {
      "title": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
