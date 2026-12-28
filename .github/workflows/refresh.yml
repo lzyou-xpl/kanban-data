@@ -1,1 +1,50 @@
+name: refresh-data
 
+on:
+  schedule:
+    # 每 15 分钟一次（cron 是 UTC；错开整点，GitHub 排程更容易准点）
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      FETCH_TIMEOUT: "25"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取各源
+        run: python scripts/fetch.py
+
+      - name: 补齐中文标题
+        continue-on-error: true
+        run: python scripts/translate.py
+
+      - name: 生成 AI 要点（配了 LLM_API_KEY 才跑）
+        if: env.LLM_API_KEY != ''
+        continue-on-error: true
+        run: python scripts/digest.py
+
+      - name: 发布到 auto 分支
+        run: |
+          git config user.name "kanban-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B auto
+          git add -A data.js .translate_cache.json
+          git diff --cached --quiet && echo "内容没变，不提交" && exit 0
+          git commit -m "auto $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push -f origin auto
