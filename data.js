@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-28 14:28",
+ "generated_at": "2026-12-28 15:00",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,55 @@ window.DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Elon Musk says SpaceX will transfer two shares to more children 'as soon as possible'",
+     "url": "https://seekingalpha.com/news/4686769-elon-musk-says-spacex-will-transfer-two-shares-to-more-children-as-soon-as-possible?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "time": "12-28 14:56",
+     "ts": 1798440975,
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "埃隆·马斯克表示，SpaceX 将“尽快”向更多子女转让两份股份"
+    },
+    {
+     "title": "日本央行据称敦促地区性银行加强网络安全应对",
+     "url": "https://finance.eastmoney.com/news/1351,202612283965560271.html",
+     "time": "12-28 14:45",
+     "ts": 1798440313,
+     "summary": "日本央行据称敦促地区性银行加强网络安全应对。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "创纪录！中证500ETF嘉实天量成交",
+     "url": "https://finance.eastmoney.com/news/11440,202612283965557048.html",
+     "time": "12-28 14:44",
+     "ts": 1798440271,
+     "summary": "中证500ETF嘉实（159922）成交额超55亿，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为2026年12月9日52.09亿元。",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "中国人民银行法修改拟明确宏观审慎管理目标",
+     "url": "https://finance.eastmoney.com/news/1350,202612283965556922.html",
+     "time": "12-28 14:43",
+     "ts": 1798440237,
+     "summary": "记者12月28日从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。 今年6月，全国人大常委会会议对中国人民银行法修订草案进行了初次审议，会后草案向社会公开征求意见。有意见认为，除制定和执行货币政策外，进行宏观审慎管理是中国人民银行的另一项重要职责，建议明",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "浦东组建“浦安居“，整合区域内保租房资产，品牌、标准、服务都会统一",
+     "url": "https://finance.eastmoney.com/news/11261,202612283965559083.html",
+     "time": "12-28 14:42",
+     "ts": 1798440177,
+     "summary": "上海浦东安居建设发展有限公司今天揭牌成立，覆盖不同群体、贯通“一张床、一间房、一套房”的“浦安居”品牌矩阵同步亮相，标志着浦东新区专业化住房保障运营平台的全面落地。 安居事业一头连着民生福祉，一头关乎城市核心竞争力，住房是人才扎根浦东的第一道关口。在浦东新区区委、区政府统筹部署下，区国资委、区委组织部、区建交委等职能部",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "【焦点】放量超5成！红利质量ETF招商(159209)盘中吸金近2000万，红利底仓跨年的来了？",
+     "url": "https://stock.eastmoney.com/news/11622,202612283965558876.html",
+     "time": "12-28 14:42",
+     "ts": 1798440162,
+     "summary": "红利质量板块盘中延续升势，资金交投显著升温。截至2026年12月28日14时27分，中证红利质量涨0.06%，红利质量ETF招商(159209)盘中净流入约1900万元，换手率达3.74%，成交额约9900万元、环比前日全天放量52.16%。 消息面上，中证红利质量指数12月14日完成24进24出调样，调入组ROE中位",
+     "source": "东方财富股票"
+    },
     {
      "title": "Asian equities slide ahead of final trading week as softer China industrial data, U.S. chip curbs weigh on sentiment",
      "url": "https://seekingalpha.com/news/4686765-asian-equities-slide-ahead-of-final-trading-week-as-softer-china-industrial-data-us-chip-curbs-weigh-on-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -68,6 +117,22 @@ window.DATA = {
      "source": "经济观察网"
     },
     {
+     "title": "知情人称有企业被AI盗划几千万 金蝶用友紧急发出风险提示",
+     "url": "https://stock.eastmoney.com/news/11219,202612283965542812.html",
+     "time": "12-28 14:04",
+     "ts": 1798437862,
+     "summary": "据第一财经日报，国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵。 涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。 “断电",
+     "source": "东方财富资讯"
+    },
+    {
+     "title": "全球亿万富翁人数首次突破3000人！他们明年计划投资这些领域",
+     "url": "https://finance.eastmoney.com/news/1352,202612283965534191.html",
+     "time": "12-28 14:01",
+     "ts": 1798437666,
+     "summary": "人工智能正在快速造“富”。据瑞银集团发布的一份最新报告，今年全球新增300名亿万富翁（billionaires），使得亿万富翁人数首次超过3000人。 瑞银自2017年开始发布年度亿万富翁报告，当时全球的亿万富翁总人数为2158人，这意味着九年时间亿万富翁净增53%。 其中，美国拥有最多的亿万富翁，共1009位，几乎占",
+     "source": "东方财富资讯"
+    },
+    {
      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
      "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
      "time": "12-28 14:00",
@@ -86,46 +151,6 @@ window.DATA = {
      "zh": "SK海力士开始量产速度超过16Gbps的8-High HBM4E"
     },
     {
-     "title": "2026跨年档预售票房超5000万",
-     "url": "https://finance.eastmoney.com/news/1350,202612283965532586.html",
-     "time": "12-28 13:56",
-     "ts": 1798437390,
-     "summary": "据猫眼专业版数据，2026年跨年档预售票房超5000万。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "大单涌入！不到4分钟，垂直涨停",
-     "url": "https://finance.eastmoney.com/news/11215,202612283965532651.html",
-     "time": "12-28 13:53",
-     "ts": 1798437229,
-     "summary": "今天午后，网络安全概念持续活跃，安妮股份直线涨停，走出2连板，神州信息回封涨停。三六零、启明星辰、久其软件、电科网安、榕基软件等纷纷冲高。 安妮股份午后出现大单涌入，13:10该股下跌超1%，之后不到4分钟垂直涨停，报7.99元/股，成交额超8亿元。 消息面上，近期全球出现多起AI参与的网络攻击事件。网络安全概念持续受",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "“蔚小理”芯片战升级：小鹏落子L4重载，理想瞄准机器人，蔚来已探路外部收入",
-     "url": "https://finance.eastmoney.com/news/11219,202612283965532820.html",
-     "time": "12-28 13:52",
-     "ts": 1798437177,
-     "summary": "继蔚来、理想汽车之后，小鹏集团也正式明确了旗下自研芯片业务的对外商业化主体。 12月28日，小鹏汽车官方宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵AI芯片，联合开发高算力域控制器，并推出L4级重载物理AI解决方案。 据小鹏汽车方面介绍，极睿智芯是小鹏集团旗下芯",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "资深玩家起诉王者荣耀或将迎来二审结果，双方争辩匹配机制是否属于商业机密",
-     "url": "https://finance.eastmoney.com/news/11362,202612283965532943.html",
-     "time": "12-28 13:52",
-     "ts": 1798437161,
-     "summary": "二审相比于一审时，最主要的区别是需要讨论王者荣耀匹配机制的定性。孙千和表示，只有知道匹配机制的内容，才能判断哪些属于商业机密，哪些不属于，而一审时法院完全没有考虑这个内容。 财闻注意到，曾质疑王者荣耀匹配机制并发起诉讼的当事人孙千和，近日公开发视频，披露案件二审的最新进展。 孙千和称，目前案件的二审已经结束，二审相比于",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "中金：开年后该如何配置？",
-     "url": "https://hk.eastmoney.com/news/1797,202612283965532163.html",
-     "time": "12-28 13:52",
-     "ts": 1798437143,
-     "summary": "11月下旬以来，中国资产区间震荡，结构上消费与恒生科技领涨。截至12月25日，恒生指数较我们11月底发布展望报告以来上涨1.4%，沪深300下跌1.4%；结构上，中证消费与恒生科技均上涨3.2%，创业板指下跌3.9%。整体看，市场尚未出现整体回暖，收益仍主要来源于结构甚至避险机会。 这一格局印证了我们在《港股市场202",
-     "source": "东方财富股票"
-    },
-    {
      "title": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y",
      "url": "https://seekingalpha.com/news/4686762-china-industrial-profit-growth-slows-sharply-in-november-jan-nov-fdi-drops-46-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "time": "12-28 13:40",
@@ -135,13 +160,12 @@ window.DATA = {
      "zh": "11月中国工业利润增速大幅放缓； 1-11月FDI同比下降4.6%"
     },
     {
-     "title": "Google bars Gemini from helping crack encryption",
-     "url": "https://seekingalpha.com/news/4686767-google-bars-gemini-from-helping-crack-encryption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "time": "12-28 13:39",
-     "ts": 1798436384,
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "谷歌禁止 Gemini 帮助破解加密"
+     "title": "比亚迪回应马斯克15年前的嘲笑 连说三遍“不在乎”",
+     "url": "https://finance.eastmoney.com/news/11158,202612283965519078.html",
+     "time": "12-28 13:31",
+     "ts": 1798435906,
+     "summary": "近日，美国哥伦比亚广播公司（CBS）老牌新闻节目《60分钟》播出对比亚迪执行副总裁李柯的专访。节目回放一段2011年马斯克接受彭博电视台采访的历史画面，将十余年间全球电动车格局的反转呈现在观众面前。 2011年，电动车行业尚处在早期阶段。主持人在采访中提及比亚迪正在扩大电动汽车产能，将其列为特斯拉的竞争者。听到这个说法",
+     "source": "东方财富资讯"
     },
     {
      "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示 部分国有大行近期开展排查",
@@ -160,30 +184,6 @@ window.DATA = {
      "source": "东方财富资讯"
     },
     {
-     "title": "强美元并非经济韧性，反而可能倒逼美联储“停止加息”",
-     "url": "https://wallstreetcn.com/articles/3789025",
-     "time": "12-28 12:26",
-     "ts": 1798431997,
-     "summary": "美元指数走强、美债收益率曲线趋平、黄金承压、银行股回调，这一组合正在向市场传递一个信号：投资者定价的并非美国经济韧性，而是货币政策过度紧缩的风险。 国金证券宏观在最新专题报告指出，美联储政策立场与美国经济实际承受能力之间正在出现错配，而这一错配的代价，可能由信用体系承担。 截至12月18日，2年期与10年期美债收益率利",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "我国境内发现针对人工智能开发环境的木马病毒 可能造成用户敏感信息泄露及经济损失",
-     "url": "https://finance.eastmoney.com/news/1355,202612283965500572.html",
-     "time": "12-28 12:23",
-     "ts": 1798431811,
-     "summary": "国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室发布关于针对人工智能开发环境的复合型木马病毒攻击活动的预警报告。报告称，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "A股三大股指探底回升，创业板一度涨1%，AI硬件集体反弹，恒科指跌超2%，权重科网股普遍下跌",
-     "url": "https://wallstreetcn.com/articles/3789012",
-     "time": "12-28 12:10",
-     "ts": 1798431034,
-     "summary": "12月28日，A股早盘探底回升，创业板指盘中涨超1%，沪指微跌，科创综指、科创50亦显著收窄跌幅，受到AI硬件、芯片半导体等科技股反弹拉升，光模块、光通信等AI硬件大涨。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股低开低走，恒指、恒科指盘初大幅下跌，恒科指跌超2%，权重科网股集",
-     "source": "华尔街见闻"
-    },
-    {
      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
      "time": "12-28 12:04",
@@ -191,46 +191,6 @@ window.DATA = {
      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
      "source": "CNBC",
      "zh": "新加坡指控 Nvidia 前客户 Megaspeed 涉嫌犯罪所得逾 1.62 亿美元"
-    },
-    {
-     "title": "11月工业利润增速回落，钢铁由盈转亏解释了约七成降幅",
-     "url": "https://wallstreetcn.com/articles/3789024",
-     "time": "12-28 12:00",
-     "ts": 1798430453,
-     "summary": "11月规上工业企业利润同比增速骤降至4.9%，较上月大幅回落15.2个百分点。国泰海通证券认为，这一剧烈波动的核心推手是钢铁行业——其单月由盈转亏，直接解释了整体利润降幅的约七成。 国泰海通在12月27日的研报中称，剔除钢铁扰动后，工业盈利展现出截然不同的图景：中游电子设备行业利润翻倍，成为最强支撑。未来的结构性机会将",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "刚刚直线拉升！3分钟集体涨停！一则消息突然引爆",
-     "url": "https://finance.eastmoney.com/news/1344,202612283965482330.html",
-     "time": "12-28 12:00",
-     "ts": 1798430450,
-     "summary": "光伏、锂电池概念股集体异动！ 今日（12月28日），光伏、锂电池概念股集体走强。开盘后3分钟内，滨海能源、东尼电子、福莱蒽特、时代万恒等直线拉升涨停；随后，国光电器、石大胜华、泰坦股份、兰石重装、海陆重工、锡装股份等陆续封板。 消息面上，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年要加强",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "下一代AI存储，巨头突然官宣，开始量产！资金加仓股出炉",
-     "url": "https://stock.eastmoney.com/news/11134,202612283965482571.html",
-     "time": "12-28 11:57",
-     "ts": 1798430227,
-     "summary": "市场目前普遍预计，2027年HBM及相关零部件的供给增速将较2026年有所放缓，供需格局的收紧进一步支撑了涨价预期。 SK海力士宣布量产HBM4E 12月27日，SK海力士在官网宣布，公司已完成面向人工智能的下一代超高性能DRAM产品HBM4E的开发，并开始量产。此次投入量产的是8层堆叠、容量32GB的HBM4E。 公",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "工信部部署产能调控，国金预计光伏重在存量退出，锂电重在放慢扩产",
-     "url": "https://wallstreetcn.com/articles/3789023",
-     "time": "12-28 11:35",
-     "ts": 1798428917,
-     "summary": "上周，全国工业和信息化工作会议将“综合整治无序非理性竞争，做好光伏、锂电池等的产能调控”列入2027年十大重点工作任务。 国金证券在最新周报中预计，工信部对光伏的“调控”重点应聚焦存量产能，对锂电则是增量产能。这一判断建立在两个行业当前所处阶段不同的基础上：光伏的问题是已建产能过多，锂电的问题是各环节仍在规划新线。 国",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "AI推高网安预算，谁来买单？Academy证券：明年其他行业盈利增速将略受拖累",
-     "url": "https://wallstreetcn.com/articles/3789020",
-     "time": "12-28 11:20",
-     "ts": 1798428051,
-     "summary": "AI正在加快网络威胁演变，企业网络安全预算很可能随之上调。Academy证券认为，这笔开支将对网安以外行业的盈利增速构成轻微拖累，网安行业则有望增长。 Academy证券的Peter Tchir在12月27日发布的2027年展望（上篇）中表示，过去被认为要到2030年才会面对的网络安全问题，2026年已经摆在眼前。借助",
-     "source": "华尔街见闻"
     },
     {
      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -552,15 +512,6 @@ window.DATA = {
      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and",
      "source": "MarkTechPost",
      "zh": "从全双工模型到语音计算机使用：2026 年 12 项顶级语音 AI 技术"
-    },
-    {
-     "title": "Dedicated cryptanalysis safeguards for Gemini",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "time": "12-27 22:50",
-     "ts": 1798383031,
-     "summary": "",
-     "source": "DeepMind",
-     "zh": "Gemini 的专用密码分析保护措施"
     },
     {
      "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
@@ -893,15 +844,6 @@ window.DATA = {
      "summary": "AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send invoices wi",
      "source": "KDnuggets",
      "zh": "商业自动化人工智能：利用人工智能代理建立和运营一家公司"
-    },
-    {
-     "title": "Bringing real-time security oversight to AI agents",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "time": "12-22 22:02",
-     "ts": 1797948166,
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "source": "DeepMind",
-     "zh": "为人工智能代理带来实时安全监督"
     },
     {
      "title": "An update on OpenAI’s approach to safety cases",
@@ -1324,6 +1266,15 @@ window.DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nio's battery asset operator Mirattery issues 2 ABS tranches totaling $204 million",
+     "url": "https://cnevpost.com/2026/12/28/mirattery-issues-2-abs-tranches/?ref=rss",
+     "time": "12-28 14:48",
+     "ts": 1798440508,
+     "summary": "This marks Mirattery's latest financing move following the first expansion of its power battery institutional REIT last week. Read the full article on CnEVPost.",
+     "source": "CnEVPost",
+     "zh": "蔚来电池资产运营商蔚然发布2笔资产支持证券（ABS）分期，总额达2.04亿美元"
+    },
+    {
      "title": "Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users",
      "url": "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss",
      "time": "12-28 11:49",
@@ -1414,15 +1365,6 @@ window.DATA = {
      "zh": "比亚迪将类似特斯拉FSD的城市导航引入海鸥等经济型车型，覆盖中国300万用户"
     },
     {
-     "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
-     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
-     "time": "12-27 19:28",
-     "ts": 1798370900,
-     "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the full article on CnE",
-     "source": "CnEVPost",
-     "zh": "比亚迪增持地平线机器人，深化智能驾驶和人工智能关系"
-    },
-    {
      "title": "2026 Was The Year I Stopped Worrying About EV Range",
      "url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
      "time": "12-26 22:00",
@@ -1502,46 +1444,6 @@ window.DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
-    {
-     "title": "我国东北最大光热项目并网发电",
-     "url": "https://www.in-en.com/article/html/energy-2344443.shtml",
-     "time": "12-28 19:59",
-     "ts": 1798459193,
-     "summary": "12月26日，吉西基地鲁固直流140万千瓦外送项目1单元（100兆瓦光热+8小时储热）在吉林通榆并网，实现整体闭环运行。作为国家首批“沙戈荒”风光热储一体化示范工程，该项目突破高纬度高寒、盐碱地建设难题，首创多项技术与工法，填补国内空白；具备长时调峰能力，支撑鲁固直流“送得稳”；年减碳14.6万吨，并探索“新能源+农牧",
-     "source": "国际能源网"
-    },
-    {
-     "title": "青海“十五五”能源规划：到2030年清洁能源装机超1.5亿千瓦，“沙戈荒”外送大基地配套新能源不低于30GW！",
-     "url": "https://www.in-en.com/article/html/energy-2344442.shtml",
-     "time": "12-28 17:44",
-     "ts": 1798451088,
-     "summary": "青海省印发《能源发展“十五五”规划》，明确到2030年清洁能源装机超1.5亿千瓦、占比超90%，发电量占比超80%；电源总装机达1.65亿千瓦以上，跨区输电能力超2500万千瓦，外送电量1120亿千瓦时；建成“沙戈荒”基地配套新能源不低于3000万千瓦，光热装机达500万千瓦；抽水蓄能达240万千瓦，新型储能力争300",
-     "source": "国际能源网"
-    },
-    {
-     "title": "2.03GW！广东2026年第三批火电机组关停公示",
-     "url": "https://www.in-en.com/article/html/energy-2344441.shtml",
-     "time": "12-28 17:34",
-     "ts": 1798450480,
-     "summary": "12月21日，广东省能源局公示2026年第三批火电机组关停计划：沙角电厂C厂#1—#3机组（3×66万千瓦）及南海长海电厂#8、#9机组（2×2.5万千瓦）拟关停，合计容量203万千瓦。依据多部门淘汰落后产能政策，经东莞、佛山发改局及广东电网核查，公示期为12月22日至28日。",
-     "source": "国际能源网"
-    },
-    {
-     "title": "国家电投北京经开公司天元锰业90万千瓦锰基产业绿电园区项目开工",
-     "url": "https://www.in-en.com/article/html/energy-2344440.shtml",
-     "time": "12-28 17:18",
-     "ts": 1798449539,
-     "summary": "12月26日，国家电投首个离网型风光储绿电直连项目——宁夏天元锰业90万千瓦锰基产业绿电园区在中宁县开工。项目含光伏40万千瓦、风电50万千瓦及350兆瓦/700兆瓦时储能，依托企业柔性负荷实现绿电直连与就近消纳，并建设“风光火储荷一体化智能管控平台”，推动源荷协同与锰基新材料产业绿色融合。",
-     "source": "国际能源网"
-    },
-    {
-     "title": "第13个！江苏电力现货市场转入正式运行",
-     "url": "https://www.in-en.com/article/html/energy-2344439.shtml",
-     "time": "12-28 17:13",
-     "ts": 1798449204,
-     "summary": "12月24日，江苏电力现货市场正式运行，成为全国第13个转入正式运行的地区。该市场自2025年9月1日起连续结算试运行近16个月，经受高负荷、新能源大发及极端天气等考验，系统总体平稳。同步开展应急演练，聚焦平台异常、区外来电故障等场景，检验风险防控能力。此举标志江苏电力市场建设迈入新阶段，对服务经济大省、深化电改、构建",
-     "source": "国际能源网"
-    },
     {
      "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
@@ -2215,6 +2117,51 @@ window.DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+     "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+     "time": "12-28 13:46",
+     "ts": 1798436815,
+     "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass wor",
+     "source": "The Hacker News",
+     "zh": "Cacti存在严重漏洞，攻击者无需登录即可在某些Nginx配置中创建管理员账户"
+    },
+    {
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "time": "12-28 12:34",
+     "ts": 1798432496,
+     "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last w",
+     "source": "The Hacker News",
+     "zh": "入侵者破坏了 Mistral AI 的 Vibe 沙箱，客户代码和未解秘密被曝光"
+    },
+    {
+     "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+     "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+     "time": "12-28 12:16",
+     "ts": 1798431380,
+     "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket co",
+     "source": "The Hacker News",
+     "zh": "Apache ActiveMQ 严重漏洞允许在启用 WebSocket 的代理上进行未经身份验证的 RCE"
+    },
+    {
+     "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+     "time": "12-28 11:49",
+     "ts": 1798429764,
+     "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, accordin",
+     "source": "The Hacker News",
+     "zh": "HaloPSA 的无登录漏洞公开后，Halo 使其整个托管 PSA 平台下线"
+    },
+    {
+     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+     "time": "12-28 11:04",
+     "ts": 1798427069,
+     "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it,",
+     "source": "The Hacker News",
+     "zh": "尽管有严格的模式行检查，但当用户打开文本文件时，Vim 漏洞仍可执行命令"
+    },
+    {
      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
      "time": "12-24 22:30",
@@ -2277,19 +2224,124 @@ window.DATA = {
    "total": 16,
    "items": [
     {
-     "title": "鑫谷推出无极 M1000W 标准长 ATX 电源：铂金全模组，5 年质保",
-     "url": "https://www.ithome.com/1/048/421.htm",
-     "time": "12-28 14:22",
-     "ts": 1798438922,
-     "summary": "IT之家 12 月 28 日消息，鑫谷 (Segotep) 近日上架了首款无极系列电源产品无极 M1000W。这一型号遵循标准 ATX 外形规格，采用全模组输出设计，获得 80 PLUS 铂金转换效率认证，享受 5 年质保。无极 M1000W 符合 ATX12V 3.1 规范，可承受 200% 整机峰值输出。其内部为 ",
+     "title": "营销没有新故事",
+     "url": "https://www.huxiu.com/article/4917628.html?f=rss",
+     "time": "12-28 14:53",
+     "ts": 1798440812,
+     "summary": "本文来自微信公众号： 空手 ，作者：空手2026年12月24日，也就是4天前，拉面说清空了天猫旗舰店，店内已无商品可买。又一个曾经盛极一时最终走向折戟沉沙的新消费网红品牌。不由得让人想起2026年5月破产的自嗨锅，2026年2月破产的肉班长。列夫·托尔斯泰在《安娜·卡列尼娜》开篇写过一句经典开头：幸福的家庭都是相似的，",
+     "source": "虎嗅"
+    },
+    {
+     "title": "历时 6 小时 9 分钟，两名宇航员成功拆换国际空间站 354 公斤故障冷却泵模块",
+     "url": "https://www.ithome.com/1/048/452.htm",
+     "time": "12-28 14:52",
+     "ts": 1798440726,
+     "summary": "IT之家 12 月 28 日消息，据 Space.com 报道，美国国家航空航天局（NASA）宇航员阿尼尔 · 梅农（Anil Menon）与加拿大航天局（CSA）宇航员约书亚 · 库特里克（Joshua Kutryk）于美国东部时间 12 月 27 日 07 时 14 分（北京时间 12 月 27 日 20 时 14",
      "source": "IT之家"
     },
     {
-     "title": "韩文菜单、日本车、中文热，在越南我看到东亚三国的另一种竞合",
-     "url": "https://www.huxiu.com/article/4917611.html?f=rss",
-     "time": "12-28 14:21",
-     "ts": 1798438908,
-     "summary": "本文来自微信公众号： 底线思维 ，作者：安霁一编者按：12月初，作者前往越南旅行，从河内一路南下，途经岘港、芽庄、大叻、美奈，最后抵达胡志明市，用时16日。本文为越南观察第二篇。安霁一时政观察员从大叻到美奈的包车司机Hung是个话痨，从沿途的咖啡树到越南的社会现象，什么都爱扯两句。而我们一行五人，又都有不忍心让话掉地上",
+     "title": "王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品",
+     "url": "https://www.ithome.com/1/048/450.htm",
+     "time": "12-28 14:49",
+     "ts": 1798440562,
+     "summary": "IT之家 12 月 28 日消息，比亚迪集团-品牌及公关处总经理李云飞在接受采访时透露，集团董事长兼总裁王传福要求所有高管，无论是发布会还是采访，对外讲话一定要客观、要准确，过头的话不能说，尽可能不要评价同行或者竞品。根据要求，如果憋不住一定要说的话，那就去夸同行、去肯定同行。据IT之家此前报道，在 2025 年的股东",
+     "source": "IT之家"
+    },
+    {
+     "title": "OPPO 钱包优行卡 · 北京互通卡上线：畅行全国公交地铁，免开卡费、无需充值",
+     "url": "https://www.ithome.com/1/048/449.htm",
+     "time": "12-28 14:49",
+     "ts": 1798440544,
+     "summary": "IT之家 12 月 28 日消息，据 OPPO 官方微博，OPPO 钱包优行卡 · 北京互通卡现已正式上线，免开卡费、无需充值，用户使用支付宝签约开通后，即可使用一张卡畅行全国公交地铁，并领取蚂蚁森林能量。公开信息显示，OPPO 交通优行卡支持 0 元开卡、先乘后付，覆盖全国 330 多个城市的公交地铁系统。用户将 O",
+     "source": "IT之家"
+    },
+    {
+     "title": "东南亚小包清关时效波动，备货和退货该怎么调整？",
+     "url": "https://www.baijing.cn/question/639734",
+     "time": "12-28 14:47",
+     "ts": 1798440464,
+     "summary": "做美妆个护的，团队12人，主攻印尼和菲律宾，走Shopee跨境小包。最近两个月清关时效波动很大，印尼线从7天拉到14天以上，菲律宾线也有10天左右。原来按7天时效备的货，现在经常断货或压仓，退货率从5%涨到9%。试过改走本地仓，但SKU多、周转慢，压货成本吃不消。现在卡在备货节奏和退货处理上：是继续用小包、提前备货，还",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "微信小游戏《跳一跳》上线 9 周年，每天依然有超 150 万玩家",
+     "url": "https://www.ithome.com/1/048/446.htm",
+     "time": "12-28 14:47",
+     "ts": 1798440452,
+     "summary": "IT之家 12 月 28 日消息，微信公开课官方今日披露，于 2017 年 12 月 28 日上线的微信小游戏《跳一跳》，直到今天每天依然有超过 150 万玩家。当年为了抢占好友榜第一、熬夜才跳过的 300 分，放在今天依然足以把 80% 的玩家甩在身后。而能跳到 1000 分及以上的，只有约 1%。游戏中，玩家需要扮",
+     "source": "IT之家"
+    },
+    {
+     "title": "里拉汇率波动下，土耳其站跨境定价该如何调整？",
+     "url": "https://www.baijing.cn/question/639733",
+     "time": "12-28 14:42",
+     "ts": 1798440164,
+     "summary": "我们做3C配件，团队12人，刚在土耳其站起量，月销约15万美元。近两周里拉汇率波动明显，原本按固定汇率定的售价，实际回款折算后利润被压缩了约8%。目前用平台自动汇率结算，但回款周期约14天，期间汇率变化完全无法锁定。也试过手动调价，但调价后转化率掉了约2个百分点。想请教：在土耳其站这种汇率波动大的市场，定价时应该按什么",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "张雪机车夺冠背后：AI提效的账，不能只算时间",
+     "url": "https://www.huxiu.com/article/4917625.html?f=rss",
+     "time": "12-28 14:40",
+     "ts": 1798440009,
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣2025年，张雪机车卖了约2.5万台，亏损2278万元，研发投入6958万元，还拿到900余万元税收支持；2026年夺冠、第10万台整车下线、估值约60亿元，同年召回286辆、部分车型停产、新工厂开工。气门弹簧迭代十几个版本，项目负责人曾智勇算过一笔账：“20",
+     "source": "虎嗅"
+    },
+    {
+     "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+     "url": "https://www.ithome.com/1/048/431.htm",
+     "time": "12-28 14:39",
+     "ts": 1798439998,
+     "summary": "IT之家 12 月 28 日消息，针对社区曝光的 Claude Desktop 桌面客户端内置隐藏设备检测模块“Umber Finch”一事，Anthropic 旗下 Claude Code 团队工程师 Addy Osmani 于协调世界时（UTC）12 月 27 日 19 时 55 分（北京时间 12 月 28 日 ",
+     "source": "IT之家"
+    },
+    {
+     "title": "AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider)",
+     "url": "https://www.techmeme.com/261228/p4#a261228p4",
+     "time": "12-28 14:35",
+     "ts": 1798439701,
+     "summary": "Stephen Council / Business Insider: AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battl",
+     "source": "Techmeme",
+     "zh": "尽管求职申请激增，人工智能安全公司和非营利组织仍面临人才限制，因为像 METR 这样的团体正在与前沿实验室争夺稀缺的专业知识（Stephen Council/Business Insider）"
+    },
+    {
+     "title": "印度买量CPI从0.12涨到0.35美元，是市场问题还是素材问题？",
+     "url": "https://www.baijing.cn/question/639732",
+     "time": "12-28 14:33",
+     "ts": 1798439623,
+     "summary": "一款休闲合成手游在印度上线三个月，团队12人，月投放预算约8万美元，主要跑Google Ads和Meta。9月CPI还是0.12美元，10月同素材同定向涨到0.35美元，D1留存没掉，但首日ROI从18%降到11%。已经试过换3套素材、把定向收窄到Tier2城市、把出价从tCPA改回最低成本，都没压回去。现在卡在判断：",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "地产行业大分化，城投化债倒计时，2026年“拆雷”成效如何？",
+     "url": "https://www.huxiu.com/article/4917618.html?f=rss",
+     "time": "12-28 14:32",
+     "ts": 1798439553,
+     "summary": "本文来自微信公众号： 底线思维 ，作者：鹿鸣临近年底，事关“钱袋子”的消息不断传出。全国金融系统工作会议12月11日在京召开，中共中央政治局委员、中央金融委员会办公室主任何立峰出席会议并讲话。他强调，“清醒认识明年金融工作形势，统筹推进防风险、强监管工作，不断强化对经济高质量发展的金融支持并实现金融自身高质量发展。”上",
+     "source": "虎嗅"
+    },
+    {
+     "title": "东南亚跨境小包清关时效波动时，本地化素材要不要按国家拆开做？",
+     "url": "https://www.baijing.cn/question/639731",
+     "time": "12-28 14:28",
+     "ts": 1798439306,
+     "summary": "做印尼和越南的跨境小包，同一批货在雅加达清关平均3天、到胡志明市却拖到7天。我们8人团队用J&T和Shopee物流，起量中月预算约15万，素材统一用中文转译的英文图文，印尼站点击率1.2%、越南站0.4%。试过把标题改成越南语、加本地节日元素，越南站点击率升到0.9%，但清关慢的订单退款率仍高。卡在不知道素材该按国家拆",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "靠一部出口管制法，美国拼得出“AI北约”吗？",
+     "url": "https://www.huxiu.com/article/4917617.html?f=rss",
+     "time": "12-28 14:27",
+     "ts": 1798439263,
+     "summary": "本文来自微信公众号： 底线思维 ，作者：戴丽婷就在中美刚刚商定将双边经贸休战延长半年后不久，美东时间12月24日，美国总统特朗普却在电话采访中表态，国会通过的《2026年出口管制现代化法案》（S.6088）虽“会引发许多问题”，但他“不会否决”，将在法案送达后尽快签署。此前在12月22日冬至，中国半导体行业协会已发表声",
+     "source": "虎嗅"
+    },
+    {
+     "title": "大起大落，嘉美包装跟追觅俞浩之间的拉扯震荡波",
+     "url": "https://www.huxiu.com/article/4917616.html?f=rss",
+     "time": "12-28 14:27",
+     "ts": 1798439247,
+     "summary": "本文来自微信公众号： 正经社 ，作者：智者正叔，原文标题：《大起大落！嘉美包装跟追觅俞浩之间的拉扯震荡波》12月28日开盘后，嘉美包装的股价直奔跌停。在此之前3个交易日，其刚刚收获了2个连续涨停，加一个6.29%的大涨。事实上，自从被绑上俞浩追觅战车后，这家长期以来看上去平淡无奇的上市公司，就跑起了过山车行情。故事的起",
      "source": "虎嗅"
     },
     {
@@ -2301,54 +2353,6 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "QCY 推出 C50 Pro 蓝牙耳机：双磁镀钛动圈、至高 45 小时续航，239 元",
-     "url": "https://www.ithome.com/1/048/420.htm",
-     "time": "12-28 14:19",
-     "ts": 1798438748,
-     "summary": "IT之家 12 月 28 日消息，QCY 现已在京东上架 C50 Pro 蓝牙耳机，该耳机主打双磁镀钛动圈、Hi-Res 金标认证，定价为 239 元。京东 QCY C50 Pro 耳夹式蓝牙耳机 239 元直达链接系列耳机提供奶昔白、沙丘灰、千金粉与冰海蓝四种配色，充电仓表面采用仿荔枝皮纹材质，耳机表面经过珍珠细闪喷",
-     "source": "IT之家"
-    },
-    {
-     "title": "孟加拉20架歼-10C落地，南亚“歼-10C弧”逐渐成形",
-     "url": "https://www.huxiu.com/article/4917609.html?f=rss",
-     "time": "12-28 14:17",
-     "ts": 1798438678,
-     "summary": "本文来自微信公众号： 底线思维 ，作者：晨枫一直传说的孟加拉歼-10C落地了。12月24日，孟加拉国空军与中航技正式签约，订购20架歼-10C，孟加拉媒体估计价值达到23亿美元，包括基本武器、备件、训练、后勤支持和设施建设。至此，孟加拉成为巴基斯坦、乌兹别克斯坦之后第三个歼-10C的外销用户。歼-10在中国航空科技史上",
-     "source": "虎嗅"
-    },
-    {
-     "title": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
-     "url": "https://www.ithome.com/1/048/419.htm",
-     "time": "12-28 14:16",
-     "ts": 1798438617,
-     "summary": "IT之家 12 月 28 日消息，新石器今日宣布，郎咸朋博士加入公司，出任技术合伙人。他将全面负责公司技术战略和研发体系，统筹技术团队建设，推动无人驾驶技术在物流领域的规模化落地。IT之家从新石器无人车公众号获悉，郎咸朋 2018 年加入理想汽车，全面负责智能驾驶的技术路线、研发组织和量产交付，任职期间从 0 到 1 ",
-     "source": "IT之家"
-    },
-    {
-     "title": "追觅京东联合狂促 1 月大加码：追觅 A30 洗地机 1299 → 599 元直降",
-     "url": "https://www.ithome.com/1/048/418.htm",
-     "time": "12-28 14:12",
-     "ts": 1798438323,
-     "summary": "追觅感恩回馈现已开启，京东全系爆品低至 6.66 折，支持至高 3 年保修 + PLUS 180 天只换不修：点此查看。追觅 A30 洗地机日常售价为 1299 元，支持 20000Pa 吸力 + 防毛发缠绕。现已开启预售，宝贝头图预告 1 月 1 日起限时不高于 599 元：京东追觅洗地 机 A30 防缠毛 强贴边券",
-     "source": "IT之家"
-    },
-    {
-     "title": "Flipkart 印度入驻后主图素材本地化差异怎么判断？",
-     "url": "https://www.baijing.cn/question/639729",
-     "time": "12-28 14:11",
-     "ts": 1798438278,
-     "summary": "去年 Q4 以跨境卖家身份入驻 Flipkart 印度站，团队 6 人、月投放预算约 8 万卢比，卖厨房小家电。上架 30 款后发现，同一批白底主图在印度站点的点击率只有 1.2%，换成带家庭场景、英文+印地语双语标注的素材后涨到 2.8%，但审核被驳回两次，卡在“图片文字比例”和“模特肤色呈现”上。已经试过对照竞品主",
-     "source": "白鲸出海"
-    },
-    {
-     "title": "1499 元：华硕 MQ14FCKV 便携显示器开启预约，14 英寸 WUXGA OLED 面板",
-     "url": "https://www.ithome.com/1/048/417.htm",
-     "time": "12-28 14:10",
-     "ts": 1798438235,
-     "summary": "IT之家 12 月 28 日消息，华硕 MQ14FCKV 便携显示器现已在京东开启预约，新品定价 1499 元，采用 14 英寸 OLED 面板。据介绍，这款显示器采用铝合金机身，重量仅 480g，最薄处仅 8mm，采用 OLED 面板，分辨率为 WUXGA（1920*1200），覆盖 100% DCI-P3 色域，Δ",
-     "source": "IT之家"
-    },
-    {
      "title": "AppMagic estimates players have spent $1B+ on Chinese \"otome\" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg)",
      "url": "https://www.techmeme.com/261228/p3#a261228p3",
      "time": "12-28 14:10",
@@ -2356,46 +2360,6 @@ window.DATA = {
      "summary": "K. Oanh Ha / Bloomberg: AppMagic estimates players have spent $1B+ on Chinese &ldquo;otome&rdquo; romance game Love and Deepspace, as some women turn such games",
      "source": "Techmeme",
      "zh": "AppMagic估计，玩家已在中国“乙女”恋爱游戏《恋与深空》上花费了超过10亿美元，一些女性将此类游戏的角色转变为定制的AI聊天机器人（K. Oanh Ha/彭博社）"
-    },
-    {
-     "title": "AI十倍加速：复盘2000年美国电信，这场游戏走到哪了？",
-     "url": "https://www.huxiu.com/article/4917606.html?f=rss",
-     "time": "12-28 14:06",
-     "ts": 1798437974,
-     "summary": "本文来自微信公众号： 时间支点 ，作者：林衡硅谷投资人Elad Gil在《AI 10X Acceleration in 2027》中判断，2027年AI还可能十倍加速。非营利机构METR估计，近一年，Anthropic的模型能力提升速度约为过去的2倍。Anthropic的安全研究员Tao Lin在11月15日的一次采访",
-     "source": "虎嗅"
-    },
-    {
-     "title": "巴西短剧付费转化卡在3%，本地支付回款周期到底怎么算？",
-     "url": "https://www.baijing.cn/question/639728",
-     "time": "12-28 14:03",
-     "ts": 1798437797,
-     "summary": "巴西短剧刚上线两个月，DAU 8万，团队12人，用Pix和Boleto收款，首集付费转化只有3.2%，比墨西哥低一半。Boleto付款要2-3天才到账，回款周期拉长到T+15，现金流吃紧。试过在剧集结尾加Pix即时支付弹窗、把首集价格压到R$2.9，转化只涨0.5个点。现在卡在本地支付渠道对接和回款节奏上，是继续用聚合",
-     "source": "白鲸出海"
-    },
-    {
-     "title": "太盟的“入籍”考试",
-     "url": "https://www.huxiu.com/article/4917588.html?f=rss",
-     "time": "12-28 14:00",
-     "ts": 1798437659,
-     "summary": "太盟拿到了入场的资格，但还没拿到全部筹码，它的本土化是真实的，但是有限的",
-     "source": "虎嗅"
-    },
-    {
-     "title": "韩国网红合作报价与结算，回款周期到底该怎么定？",
-     "url": "https://www.baijing.cn/question/639727",
-     "time": "12-28 13:57",
-     "ts": 1798437430,
-     "summary": "我们做美妆护肤，在韩国市场刚起量，月投放预算约30万人民币，通过Agency对接了12位韩国YouTube和Instagram达人，单条报价从80万到500万韩元不等。目前卡在结算环节：Agency要求预付50%，尾款在内容上线后30天结清，但达人实际交付经常延后7-10天，导致我方现金流被拖到45天以上。我们试过改用",
-     "source": "白鲸出海"
-    },
-    {
-     "title": "人形机器人前三季出货3.8万台，先上岗的不是工厂",
-     "url": "https://www.huxiu.com/article/4917602.html?f=rss",
-     "time": "12-28 13:53",
-     "ts": 1798437236,
-     "summary": "本文来自微信公众号： 知形局 ，作者：武占国9月24日，珠海横琴长隆飞船乐园，300多台智元机器人“上岗”。园区设了100多个交互体验点，机器人做导览、表演、科普问答、零售和酒店接待；同一天，智元第2万台人形机器人下线，交付给长隆。这不是工厂流水线的画面，却是2026年人形机器人最真实的一批“工位”。Counterpo",
-     "source": "虎嗅"
     },
     {
      "title": "吴永辉，意难平",
@@ -2412,14 +2376,6 @@ window.DATA = {
      "ts": 1798436975,
      "summary": "显示产业的增长，不必局限已有的屏幕。",
      "source": "钛媒体"
-    },
-    {
-     "title": "墨西哥独立站接入OXXO后，备货和退货成本该怎么算？",
-     "url": "https://www.baijing.cn/question/639726",
-     "time": "12-28 13:44",
-     "ts": 1798436699,
-     "summary": "墨西哥站独立站上线3个月，主推小家电配件，客单价约650比索，团队8人。接入OXXO现金支付后，OXXO订单占比从12%涨到31%，但弃单率仍有42%，COD订单退货率18%，比信用卡高9个点。备货按本地仓1500件铺货，现在滞销库存占三成，退货逆向物流每单约85比索。已试过预付折扣和短信提醒，效果不明显。想问：在墨西",
-     "source": "白鲸出海"
     },
     {
      "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
@@ -2456,15 +2412,6 @@ window.DATA = {
      "source": "钛媒体"
     },
     {
-     "title": "FM Radio Cartridge for Game Boy",
-     "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-     "time": "12-28 12:39",
-     "ts": 1798432766,
-     "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Poin",
-     "source": "Hacker News",
-     "zh": "适用于 Game Boy 的 FM 收音机盒"
-    },
-    {
      "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
      "url": "https://www.techmeme.com/261227/p20#a261227p20",
      "time": "12-28 12:30",
@@ -2480,51 +2427,6 @@ window.DATA = {
      "ts": 1798430047,
      "summary": "站在岁末眺望2027年，变革仍将继续。",
      "source": "钛媒体"
-    },
-    {
-     "title": "University of Arizona Systems Down After Cybersecurity Incident",
-     "url": "https://it.arizona.edu/incident",
-     "time": "12-28 11:45",
-     "ts": 1798429535,
-     "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 43 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "网络安全事件后亚利桑那大学系统瘫痪"
-    },
-    {
-     "title": "Show HN: Multiplayer ADE for Teams Alignment",
-     "url": "https://chord.xerus.ai",
-     "time": "12-28 11:23",
-     "ts": 1798428214,
-     "summary": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to h",
-     "source": "Hacker News",
-     "zh": "Show HN：用于团队调整的多人 ADE"
-    },
-    {
-     "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
-     "url": "https://www.techmeme.com/261227/p18#a261227p18",
-     "time": "12-28 11:10",
-     "ts": 1798427401,
-     "summary": "Katie Silver / BBC: Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February ",
-     "source": "Techmeme",
-     "zh": "新加坡根据旨在打击洗钱的法律正式对 Megaspeed 提出两项刑事指控，并定于 2 月 22 日举行法庭听证会（Katie Silver/BBC）"
-    },
-    {
-     "title": "Writing Leads to Thinking",
-     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-     "time": "12-28 10:59",
-     "ts": 1798426746,
-     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=510",
-     "source": "Hacker News",
-     "zh": "写作引发思考"
-    },
-    {
-     "title": "My Little Software Factory",
-     "url": "https://obryant.dev/p/little-software-factory/",
-     "time": "12-28 10:42",
-     "ts": 1798425720,
-     "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 35 # Comments: 17",
-     "source": "Hacker News",
-     "zh": "我的小软件工厂"
     },
     {
      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
