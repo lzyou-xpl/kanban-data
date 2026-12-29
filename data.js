@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-29 10:05",
+ "generated_at": "2026-12-29 10:36",
  "recent_days": 7,
  "industries": [
   {
@@ -10,27 +10,67 @@ window.DATA = {
    "total": 13,
    "items": [
     {
-     "title": "台交所加权股价指数上涨2.1%",
-     "url": "https://finance.eastmoney.com/news/1439,202612293966597561.html",
-     "time": "12-29 09:54",
-     "ts": 1798509269,
-     "summary": "台交所加权股价指数上涨2.1%至38,649.75点。",
+     "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
+     "url": "http://www.eeo.com.cn/2026/1229/1143819.shtml",
+     "time": "12-29 10:33",
+     "ts": 1798511613,
+     "summary": "场监管总局近期对电动自行车、电线电缆、照明电器、玩具、童车类产品等5种CCC认证领域指定实验室组织开展了能力核查，覆盖指定实验室115家、指定资格172项。",
+     "source": "经济观察网"
+    },
+    {
+     "title": "毕马威中国副主席吴旭初：云值守重构便利店成本逻辑",
+     "url": "http://www.eeo.com.cn/2026/1229/1143783.shtml",
+     "time": "12-29 10:14",
+     "ts": 1798510444,
+     "summary": "在即时零售与数字化浪潮的双重推动下，便利店行业正迎来一场关于运营效率与成本结构的深刻变革。当夜间时段的“沉没成本”被重新计价，当人力成本从固定支出转向弹性配置，一种名为“云值守”的新模式正在悄然改写零售门店的底层逻辑。近日，毕马威中国副主席、北方区首席合伙人、零售及消费品行业主管合伙人吴旭初接受《证券日报》记者专访，深",
+     "source": "经济观察网"
+    },
+    {
+     "title": "A股三大股指早盘震荡走低，网络安全再爆发，电池产业链下挫，恒科指涨超1%，科网股反弹",
+     "url": "https://wallstreetcn.com/articles/3789092",
+     "time": "12-29 10:11",
+     "ts": 1798510267,
+     "summary": "12月29日，A股早盘高开，三大股指盘初震荡回落，先后转跌，科创50、科创综指亦高开低走。AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，稀土概念股调整。生物科技有所反弹，餐饮旅游、银行、走强。房地产、基本金属等回落。 港股集体高开，恒指、恒科指早盘双双维持涨",
+     "source": "华尔街见闻"
+    },
+    {
+     "title": "中际旭创股价走高 市传800G光模块涨价10% 业内反馈DSP紧缺",
+     "url": "https://hk.eastmoney.com/news/1797,202612293966599366.html",
+     "time": "12-29 09:58",
+     "ts": 1798509507,
+     "summary": "中际旭创(03308)早盘涨超5%。截至发稿，涨4.35%，报436.4港元，成交额2.07亿港元。 消息面上，据上海证券报报道，近日有消息显示，因物料紧缺，有厂商光模块价格上涨，800G光模块涨价10%，1.6T产品涨价25%至30%。采访多家厂商及资本市场人士，业内反馈不一，多家光模块厂商人士确认800G现货产品确",
      "source": "东方财富股票"
     },
     {
-     "title": "美股三大指數收跌；稀土股走強，CRML大漲19%；芯片股普漲，阿斯麥漲超4%",
-     "url": "https://stock.eastmoney.com/news/1768,202612293966595790.html",
-     "time": "12-29 09:53",
-     "ts": 1798509198,
-     "summary": "美股三大指數集體收跌，道指、標普500及納指分別下跌0.11%、0.16%及0.38%。古巴遭美軍打擊後宣佈與美國斷交並誓言回擊，特朗普威脅追加打擊；美國延長古巴空域禁飛令，郵輪及航空股承壓，油價沖高後轉跌。 板塊方面，稀土及芯片股普漲，存儲股漲跌不一。 （文章来源：东方财富(国际)）",
+     "title": "“考公第一股”连续5日跌停",
+     "url": "https://finance.eastmoney.com/news/11215,202612293966599479.html",
+     "time": "12-29 09:57",
+     "ts": 1798509449,
+     "summary": "12月29日，中公教育开盘跌停，现报0.83元/股，总市值为51.19亿元，该股已经连续5个交易日跌停。 12月28日，中公教育公告称，公司股票于2026年12月28日收盘价为0.92元/股，首次出现收盘价低于1元。根据深交所股票上市规则，若公司股票连续二十个交易日收盘价均低于1元，深交所将终止其股票上市交易。公司股票",
      "source": "东方财富股票"
     },
     {
-     "title": "软件ETF国泰（515230）标的指数涨近2%，近10日资金净流入超7100万元，配置价值显现",
-     "url": "https://stock.eastmoney.com/news/11622,202612293966593649.html",
-     "time": "12-29 09:52",
-     "ts": 1798509155,
-     "summary": "12月29日早盘，A股三大指数集体飘红上涨，其中创业板指涨0.34%领涨两市，深证成指涨幅0.25%，上证指数涨幅0.09%。科技成长方向表现亮眼，软件相关领域展现出较强上行动能，软件ETF国泰（515230）标的指数中证全指软件指数盘中涨幅达1.94%。 在市场震荡整固的过程中，配置型资金对软件赛道展现出浓厚兴趣。最",
+     "title": "生成式人工智能与智能体技术发展加快，AI应用商业化重估，科创AIETF博时(588790)标的指数盘中涨超1%",
+     "url": "https://finance.eastmoney.com/news/1353,202612293966598933.html",
+     "time": "12-29 09:57",
+     "ts": 1798509432,
+     "summary": "2026年12月29日早盘，科创AIETF博时(588790)标的指数上证科创板人工智能指数(950180)强势上涨1.19%，成分股奇安信上涨17.67%，安路科技上涨4.01%，星环科技上涨3.16%，优刻得，乐鑫科技等个股跟涨。 流动性方面，科创AIETF博时盘中换手0.93%，成交2197.77万元。拉长时间看",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "美邦服饰8连跌停！创始人直播喊话：不要如此悲观",
+     "url": "https://finance.eastmoney.com/news/11215,202612293966599521.html",
+     "time": "12-29 09:56",
+     "ts": 1798509360,
+     "summary": "12月29日，美邦服饰再度跌停，现报0.45元，总市值11.31亿元。这是自12月18日以来，公司连续第8个交易日跌停。 据证券时报消息，股价持续跌停之际，美特斯邦威创始人周成建于12月27日晚及12月28日早上在抖音开了两场直播。 直播之前，周成建发布了直播预告，表示将在直播中回应近期争议，“还有件重要的事，要在直播",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "光大证券：关注三条均衡配置方向",
+     "url": "https://stock.eastmoney.com/news/11215,202612293966599840.html",
+     "time": "12-29 09:55",
+     "ts": 1798509347,
+     "summary": "近日，光大证券发布研报称，向后看，A股指数下行空间有限，跨年更可能以筑底蓄势过渡，并逐步酝酿春季修复，建议关注三条均衡配置方向。 一是政策链，即沿着政策发力的重点方向进行布局，涵盖基建链、地产链、消费链以及各类细分领域。二是硬科技赛道，聚焦半导体、AI、高端制造等具有核心技术壁垒的领域。三是有自下而上景气的其他板块，例",
      "source": "东方财富股票"
     },
     {
@@ -40,22 +80,6 @@ window.DATA = {
      "ts": 1798509145,
      "summary": "蓝鲸新闻12月29日讯（记者 陆鹏鹏）明星生意越做越大，品控越来越差？上架两天卖出14万份，狂揽超1000万元，二手市场成交价一度达到原价的3倍多，随着消费者陆续收到货，赵露思旗下的爆款有线耳机陷入品控争议。断线、开裂、配件脱落<p c...",
      "source": "经济观察网"
-    },
-    {
-     "title": "港股网络安全概念股分化 亚信科技涨超6%",
-     "url": "https://finance.eastmoney.com/news/11223,202612293966596417.html",
-     "time": "12-29 09:51",
-     "ts": 1798509113,
-     "summary": "截至发稿，亚信科技(01675.HK)涨6.87%，安领国际(01410.HK)涨1.08%，智盈科创(01489.HK)跌6.72%。消息面上，近期金融及政企客户安全应急请求远超以往，多家企业紧急追加网络安全预算。（文章来源：财联社）",
-     "source": "东方财富股票"
-    },
-    {
-     "title": "20cm速递丨创业板软件ETF国泰（158011）标的指数飘红2.05%，近10日吸金超390万元",
-     "url": "https://stock.eastmoney.com/news/11622,202612293966596980.html",
-     "time": "12-29 09:51",
-     "ts": 1798509088,
-     "summary": "12月29日，A股三大指数集体走高，创业板指上涨0.32%领涨两市，上证指数上涨0.12%，深证成指上涨0.25%。软件板块表现抢眼，创业板软件ETF国泰（158011）标的指数盘中大幅飘红2.05%。 资金流向方面，创业板软件ETF国泰（158011）持续受到市场资金关注。最新数据显示，该ETF上一交易日获得资金净流",
-     "source": "东方财富股票"
     },
     {
      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -107,14 +131,6 @@ window.DATA = {
      "ts": 1798506714,
      "summary": "黑客借助AI工具密集攻击银企直连账户，资金安全防线承压。另据外媒报道，三大行拟将2027年网安支出增加约10%-15%。AI正倒逼企业加大投入，网络安全基建升级有望提速。 金融政企紧急追加安全预算 据媒体报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口所涉及的结算账户，遭到黑客借助AI工具发起的入侵",
      "source": "东方财富资讯"
-    },
-    {
-     "title": "无论你的孩子多大，这7句话一定要告诉他，会受益一生",
-     "url": "http://www.eeo.com.cn/2026/1229/1143689.shtml",
-     "time": "12-29 09:00",
-     "ts": 1798506000,
-     "summary": "成长从来不是一帆风顺的，考试失利、被人否定、努力无果，这些“跌倒”都是常态。告诉孩子，眼泪不是终点，重要的是，哭过之后，要站起来，别放弃。",
-     "source": "经济观察网"
     },
     {
      "title": "防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻",
@@ -171,14 +187,6 @@ window.DATA = {
      "time": "12-29 08:40",
      "ts": 1798504830,
      "summary": "Anthropic在Claude桌面端内置了一款未向用户披露的设备扫描模块，可对用户电脑做一次相当细致的“体检”。模块被开发者拆解曝光后，Anthropic在约33小时内将其从新版安装包中移除，但未在更新日志中提及。安全研究者直指其为“真正的间谍软件”，事件也把这家公司近期因限制外部预训练研究而引发的抵制浪潮推向新高潮",
-     "source": "华尔街见闻"
-    },
-    {
-     "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
-     "url": "https://wallstreetcn.com/articles/3789081",
-     "time": "12-29 08:35",
-     "ts": 1798504531,
-     "summary": "高盛全球对冲基金业务主管Tony Pasquariello在最新的年末展望中判断，2027年美股将呈现“跷跷板”式行情，主要牛市趋势虽未破坏，但投资者将要求更高的风险溢价，市场至少会经历一次显著回调。过去75年中，美股出现15%回调的概率约为三分之一，出现20%回调的概率约为六分之一。 Pasquariello在年末报",
      "source": "华尔街见闻"
     },
     {
@@ -668,6 +676,15 @@ window.DATA = {
      "zh": "从全双工模型到语音计算机使用：2026 年 12 项顶级语音 AI 技术"
     },
     {
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "time": "12-27 22:50",
+     "ts": 1798383031,
+     "summary": "",
+     "source": "DeepMind",
+     "zh": "Gemini 的专用密码分析保护措施"
+    },
+    {
      "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
      "time": "12-27 20:59",
@@ -824,6 +841,15 @@ window.DATA = {
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande",
      "source": "OpenAI",
      "zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
+    },
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "time": "12-22 22:02",
+     "ts": 1797948166,
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+     "source": "DeepMind",
+     "zh": "为人工智能代理带来实时安全监督"
     },
     {
      "title": "An update on OpenAI’s approach to safety cases",
@@ -1094,6 +1120,24 @@ window.DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Documenting a Process with AI: Flowcharts, Diagrams and Where They Still Need a Human",
+     "url": "https://roboticsandautomationnews.com/2026/12/29/documenting-a-process-with-ai-flowcharts-diagrams-and-where-they-still-need-a-human/109452/",
+     "time": "12-29 10:27",
+     "ts": 1798511246,
+     "summary": "Every automation project hits the same wall at roughly the same point. Someone asks for the current process to be written down before anybody changes it, and it",
+     "source": "Robotics & Automation",
+     "zh": "用人工智能记录流程：流程图、图表以及仍然需要人工的地方"
+    },
+    {
+     "title": "Stainless Steel vs. Galvanized Wire Rope: How to Choose the Right Cable for Your Application",
+     "url": "https://roboticsandautomationnews.com/2026/12/29/stainless-steel-vs-galvanized-wire-rope-how-to-choose-the-right-cable-for-your-application/109445/",
+     "time": "12-29 10:18",
+     "ts": 1798510703,
+     "summary": "Wire rope is widely used in industrial equipment, construction, marine operations, lifting systems, and material handling applications. Selecting the right cabl",
+     "source": "Robotics & Automation",
+     "zh": "不锈钢钢丝绳与镀锌钢丝绳：如何为您的应用选择合适的钢丝绳"
+    },
+    {
      "title": "From Meta’s Bombyx to NBN’s Cable Rover: The evolution of robotic fibre installation",
      "url": "https://roboticsandautomationnews.com/2026/12/29/from-metas-bombyx-to-nbns-cable-rover-the-evolution-of-robotic-fibre-installation/109441/",
      "time": "12-29 09:56",
@@ -1146,24 +1190,6 @@ window.DATA = {
      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So",
      "source": "IEEE Spectrum 机器人",
      "zh": "人形机器人从腿上退一步"
-    },
-    {
-     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
-     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
-     "time": "12-24 04:23",
-     "ts": 1798057396,
-     "summary": "One of the privileges of working as a journalist in London is the opportunity to visit a few of the many magnificent old buildings in the city, usually when inv",
-     "source": "Robotics & Automation",
-     "zh": "火车、大脑和电力政治：Canopy 计算和人工智能革命"
-    },
-    {
-     "title": "Who Holds Negligent Parties Fully Accountable for Your Injuries?",
-     "url": "https://roboticsandautomationnews.com/2026/12/23/who-holds-negligent-parties-fully-accountable-for-your-injuries/109386/",
-     "time": "12-24 01:16",
-     "ts": 1798046188,
-     "summary": "For many families, an injury changes far more than one day. It can disrupt paychecks, school runs, sleep, and the simple comfort of feeling safe. Harm can follo",
-     "source": "Robotics & Automation",
-     "zh": "谁让过失方对您的伤害承担全部责任？"
     },
     {
      "title": "The Top 5 Robotics Stories of 2026",
@@ -1371,6 +1397,14 @@ window.DATA = {
    "total": 9,
    "items": [
     {
+     "title": "中天合创内蒙古乌审旗风光制氢一体化项目制氢主体工程暨光伏发电主体工程实现机械竣工",
+     "url": "https://www.in-en.com/article/html/energy-2344451.shtml",
+     "time": "12-29 18:12",
+     "ts": 1798539146,
+     "summary": "12月28日，中天合创乌审旗风光制氢一体化项目制氢及光伏主体工程在图克工业园区机械竣工。该项目是国家能源局首批氢能试点和产业链重点示范项目，依托鄂尔多斯风光资源，以绿电电解水制氢，打造国内首个年产3万吨绿氢并与煤化工集成的综合示范项目，推动氢能与煤化工绿色融合高质量发展。",
+     "source": "国际能源网"
+    },
+    {
      "title": "国家电投集团刘明胜与中国中煤王树东座谈！深化能源领域合作",
      "url": "https://www.in-en.com/article/html/energy-2344450.shtml",
      "time": "12-29 17:36",
@@ -1400,14 +1434,6 @@ window.DATA = {
      "time": "12-29 16:58",
      "ts": 1798534684,
      "summary": "12月24日，东方电气集团与中国中煤能源集团在京签署深化战略合作协议。双方将聚焦新一代煤电、多能互补、综合能源解决方案及新能源合作模式，在产业协同、科技创新、产业链共建等领域深化务实合作，共同服务国家能源安全与绿色低碳转型战略。",
-     "source": "国际能源网"
-    },
-    {
-     "title": "甘肃庆阳市发布“十五五”综合能源化工基地建设规划",
-     "url": "https://www.in-en.com/article/html/energy-2344445.shtml",
-     "time": "12-29 16:53",
-     "ts": 1798534405,
-     "summary": "庆阳市发布“十五五”综合能源化工基地建设规划，明确到2030年目标：原油产量1300万吨、天然气30亿立方米（力争煤制气70亿）、煤炭产能超4000万吨、新能源装机2000万千瓦（力争3000万）、火电1000万千瓦、发电量600亿千瓦时、储能超350万千瓦、制氢20万吨、能源化工总产值超1700亿元；推进千万千瓦级风",
      "source": "国际能源网"
     },
     {
@@ -2127,59 +2153,107 @@ window.DATA = {
    "total": 16,
    "items": [
     {
-     "title": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围",
-     "url": "https://www.ithome.com/1/048/871.htm",
-     "time": "12-29 10:00",
-     "ts": 1798509655,
-     "summary": "IT之家 12 月 29 日消息，据科技媒体 9To5Mac 今天报道，苹果诉 OpenAI 案迎来新进展，美国联邦地区法院现已部分批准苹果的申请，要求 OpenAI 及前苹果高管 Tang Tan 等被告提交与商业秘密窃取案有关的文件，并要求苹果缩小检索范围。苹果于今年 7 月起诉 OpenAI、前员工 Tang T",
+     "title": "巴西跨境店税制调整后，投放CPA涨到多少才该停投？",
+     "url": "https://www.baijing.cn/question/639740",
+     "time": "12-29 10:33",
+     "ts": 1798511609,
+     "summary": "巴西站跨境店税制调整后，我们做3C配件的8人小团队在Mercado Libre和Shopee巴西站投放，5月CPA从约22雷亚尔升到35雷亚尔，广告花费占GMV比例由9%升到14%，8月单月投放预算约6万雷亚尔。已把广告关键词词包收窄、砍掉低转化素材，并把部分预算挪到墨西哥站测试，但巴西站毛利仍被税费和运费压到不足8%",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+     "url": "https://www.ithome.com/1/048/890.htm",
+     "time": "12-29 10:27",
+     "ts": 1798511274,
+     "summary": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文，爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称",
      "source": "IT之家"
     },
     {
-     "title": "摩尔线程官宣 MUSA 中国开发者数量超 100 万，开源项目超 300 个",
-     "url": "https://www.ithome.com/1/048/870.htm",
-     "time": "12-29 10:00",
-     "ts": 1798509610,
-     "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。张建中宣布，摩尔线程在中国已经拥有超 100 万个 MUSA 开发者，MUSA 开源项目超 300 个，MUSA Skills 超 1000 个。IT之家注",
+     "title": "铭瑄发布英特尔 Z990 主板最终预热：ATX 二次元、ITX MCIO、MATX 4PCIe 亮相",
+     "url": "https://www.ithome.com/1/048/889.htm",
+     "time": "12-29 10:27",
+     "ts": 1798511247,
+     "summary": "IT之家 12 月 29 日消息，铭瑄 (Maxsun) 昨日发布 CES 2027 展前英特尔 Z990 芯片组主板最终预热，三款主板新品一齐亮相。MS-iCraft Z990 AIGA作为铭瑄定位最高的“二次元”主板，MS-iCraft Z990 AIGA 将瑷珈形象融入装饰细节，左上供电散热马甲的镜面灯板、左下 ",
      "source": "IT之家"
     },
     {
-     "title": "特斯拉 Cybercab 首位个人买家晒日常：车去自助充电，人去遛狗",
-     "url": "https://www.ithome.com/1/048/869.htm",
-     "time": "12-29 09:58",
-     "ts": 1798509504,
-     "summary": "IT之家 12 月 29 日消息，特斯拉私人版 Cybercab 首位车主马特 · 霍尔姆（Matt Holm）于 12 月 27 日在社交平台 X 上发布视频，展示了“车辆自助充电”体验。IT之家曾于 12 月 25 日报道，美国得州房地产经纪人霍尔姆家里虽有 4 个充电桩，但都是普通家用桩，无法为 Cybercab",
+     "title": "上海：加快推动 L3、L4 级自动驾驶汽车量产应用",
+     "url": "https://www.ithome.com/1/048/888.htm",
+     "time": "12-29 10:25",
+     "ts": 1798511127,
+     "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》。其中提到，提升自动驾驶产品落地能力。推进智能辅助驾驶大模型核心技术攻关，布局软硬集成的智能座舱系统，推动智能底盘控制技术迭代。其中提到，完善智能汽车芯片“设计 — 制造 — 检测 — 应用”全链条产业",
      "source": "IT之家"
     },
     {
-     "title": "鑫谷推出 M-ATX 机箱卓灵 M400s：左侧下部 45° 斜切进气，169 元",
-     "url": "https://www.ithome.com/1/048/868.htm",
-     "time": "12-29 09:57",
-     "ts": 1798509454,
-     "summary": "IT之家 12 月 29 日消息，鑫谷 (Segotep) 近日推出了卓灵 (Gremlin) M400s 侧透机箱。其拥有 4 条扩展槽，兼容 Micro-ATX 主板，采用上下布局，左侧下部 45° 斜切进气，搭配高风量格栅前板，标价 169 元。鑫谷表示，这一特殊设计可大幅增加底部吸风面积，提升冷空气流量，在双烤",
+     "title": "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造",
+     "url": "https://www.ithome.com/1/048/887.htm",
+     "time": "12-29 10:25",
+     "ts": 1798511112,
+     "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。张建中表示，中国芯片如果不能中国造，那么芯片主权就不可能掌握在自己手里。所以在三年前，摩尔线程创建了一个项目 —— 庐山工程。张建中介绍称，从芯片设计、晶圆",
      "source": "IT之家"
     },
     {
-     "title": "连测多个量化策略,华尔街经典指标8成没用了?把世坤的alpha101量化指标搬到A股,能赚钱吗?",
-     "url": "https://www.huxiu.com/article/4916925.html?f=rss",
-     "time": "12-29 09:54",
-     "ts": 1798509291,
-     "summary": "拆解顶级量化投资机构的选股思路",
+     "title": "自建了一套本地知识库，近千万字的稿件能管起来了",
+     "url": "https://www.huxiu.com/article/4917906.html?f=rss",
+     "time": "12-29 10:22",
+     "ts": 1798510924,
+     "summary": "本文来自微信公众号： EarlMind ，作者：张翼轸Earl作为一个码字人，日常高频更新EarlETF这个谈投资的账号，今年开始也颇为高频的更新EarlMind这个更多聊AI的账号。写的多了，随之而来的麻烦就是找资料麻烦，想看自己以前关于某个话题写过几篇，分别是什么时候，去微信后台搜索，这种精准的关键词匹配模型，往往",
      "source": "虎嗅"
     },
     {
-     "title": "建议连夜卸载Claude，这才叫AI 安全",
-     "url": "https://www.huxiu.com/article/4917894.html?f=rss",
-     "time": "12-29 09:53",
-     "ts": 1798509208,
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《建议连夜卸载 Claude，这才叫 AI 安全》Anthropic，你是不是对AI安全有什么误解？天天教育别人如何负责任地使用AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。如此操作，别说用户看不下去",
+     "title": "开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办",
+     "url": "https://www.huxiu.com/article/4917904.html?f=rss",
+     "time": "12-29 10:18",
+     "ts": 1798510733,
+     "summary": "本文来自微信公众号： 芯东西 ，作者：依佳，编辑：程茜，原文标题：《开盘大涨100%！上海功率芯片公司港股敲钟，前中芯国际老兵创办》已打入全球8家头部新能源车企供应链。芯东西12月29日报道，刚刚，上海功率器件及音频芯片供应商瑶芯微在港交所挂牌上市。瑶芯微发行价为每股26.40港元（约合人民币22.57元），开盘价为每",
      "source": "虎嗅"
     },
     {
-     "title": "人类正在耗尽几千年隔离所积累的文明红利",
-     "url": "https://www.huxiu.com/article/4917888.html?f=rss",
-     "time": "12-29 09:50",
-     "ts": 1798509038,
-     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡一位职业棋手要是偶然得到一本失传已久的棋谱，里面尽是当世高手未曾见过的妙手，想必会十分高兴。要是天下棋手人手一本呢？2016年，AlphaGo击败李世石。此后几年，职业棋手陆续用上了远比自己高明的围棋软件。2023年，一项研究分析了1950年至2021年间职业棋手的58",
+     "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+     "url": "https://www.ithome.com/1/048/880.htm",
+     "time": "12-29 10:15",
+     "ts": 1798510530,
+     "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅近日印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，其中提到加快具身智能产品实景推广。IT之家注意到，该《方案》提及加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关，加快具身智能产品研发，推进具身智能全链条协同突破。同",
+     "source": "IT之家"
+    },
+    {
+     "title": "几多全、薛记扎堆卖菜，零食店抢街头生意，卖得越多亏得越快",
+     "url": "https://www.huxiu.com/article/4917902.html?f=rss",
+     "time": "12-29 10:15",
+     "ts": 1798510520,
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的几多全、薛记和良品铺子接连把菜篮子搬进了零食店。商场里最贵的铺位开始卖几块钱的青菜，这门生意到底能走多远？抢菜篮子近日，湖南株洲神农万达广场B馆一层排起了长队。不少顾客手里拎着购物篮，挤在货架前挑选4.99元一份的紫长茄、7.8元一份的冷鲜猪里脊和23.8元一份的",
+     "source": "虎嗅"
+    },
+    {
+     "title": "对2050年AI的畅想",
+     "url": "https://www.huxiu.com/article/4917860.html?f=rss",
+     "time": "12-29 10:14",
+     "ts": 1798510440,
+     "summary": "本文来自微信公众号： AI时代仍不辍思考 ，作者：创业思考碎片，原文标题：《对2050 年AI的畅想》来源：英国皇家学会（Royal Society）观点文章《AI in 2050:Three obsessions and a utopia》，Bernhard Schölkopf FRS著，2026年12月2日发布。本",
+     "source": "虎嗅"
+    },
+    {
+     "title": "斋月投放成本暴涨，中东休闲游戏该提前多久调整投放节奏？",
+     "url": "https://www.baijing.cn/question/639739",
+     "time": "12-29 10:10",
+     "ts": 1798510219,
+     "summary": "去年斋月期间，我们一款休闲手游在沙特和阿联酋的Meta投放CPA从平时的1.8美元涨到3.6美元，TikTok的CPM也涨了约60%，但转化率反而掉了三成。我们提前两周把预算往晚间时段倾斜，效果并不明显，反而拉高了整体成本。团队8个人，月投放预算约15万美元，目前卡在不知道斋月前多久开始压量、斋月期间是继续投还是收缩、",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "从四轮到两轮，这届打工人不再困在通勤里",
+     "url": "https://www.tmtpost.com/8255604.html",
+     "time": "12-29 10:07",
+     "ts": 1798510028,
+     "summary": "跳出“最后一公里接驳工具”的窄门，以九号为代表的智能电动两轮车品牌，正在通过智能化、安全性和产品体验的升级，重新定义两轮出行的体验边界。",
+     "source": "钛媒体"
+    },
+    {
+     "title": "华发又爆3颗雷，万科彻底摊牌",
+     "url": "https://www.huxiu.com/article/4917899.html?f=rss",
+     "time": "12-29 10:06",
+     "ts": 1798509998,
+     "summary": "本文来自微信公众号： 风财讯 ，作者：W=T=T，原文标题：《突发！华发又爆3颗雷，万科彻底摊牌》*华发“第二波爆雷”开始，影响太广了年底了，刷到不少珠海华发员工的视频和帖子，讲述被裁员后的心情，或迷茫、或愤怒、或坦然、或不舍。在巨大的裁员力度之下，不少在华发工作了10年、20年甚至更长时间的人也被裁撤，n+1是常态，",
      "source": "虎嗅"
     },
     {
@@ -2191,30 +2265,6 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
-     "url": "https://www.huxiu.com/article/4917878.html?f=rss",
-     "time": "12-29 09:48",
-     "ts": 1798508922,
-     "summary": "苹果是在用上了AI的情况下，依然审不过来",
-     "source": "虎嗅"
-    },
-    {
-     "title": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少",
-     "url": "https://www.ithome.com/1/048/867.htm",
-     "time": "12-29 09:47",
-     "ts": 1798508876,
-     "summary": "IT之家 12 月 29 日消息，据韩国《电子时报》今天（29 日）上午报道，韩国音乐表演者联合会最新调查显示，超半数韩国音乐表演者预计，AI 音乐的普及将导致自己的表演收入减少。八成受访者认为，利用自己的声音和演奏制作 AI 合成内容，应事先征得本人同意。这项调查于本月 16 日至 27 日面向全体会员展开，了解音乐",
-     "source": "IT之家"
-    },
-    {
-     "title": "Token太贵，字节开始收权",
-     "url": "https://www.huxiu.com/article/4917892.html?f=rss",
-     "time": "12-29 09:46",
-     "ts": 1798508762,
-     "summary": "本文来自微信公众号： 万点研究 ，作者：章力12月8日，梁汝波给字节跳动全员发了一封信。信里宣布，运行了五年的BU（业务单元）制度正式退出历史舞台。梁汝波亲自兼任大模型部门Seed Model负责人，原本分散在不同业务线的十五位高管，汇报关系和职权迎来一轮大调整。消息一出，互联网圈最关心的是人事。谁升了，谁降了，谁又被",
-     "source": "虎嗅"
-    },
-    {
      "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
      "url": "https://www.techmeme.com/261228/p23#a261228p23",
      "time": "12-29 09:41",
@@ -2222,14 +2272,6 @@ window.DATA = {
      "summary": "Claude Support: Anthropic removes a Claude Desktop &ldquo;fraud prevention&rdquo; test that profiled devices on &lt;10% of personal accounts, says its iOS and A",
      "source": "Techmeme",
      "zh": "Anthropic 删除了 Claude Desktop“欺诈预防”测试，该测试在不到 10% 的个人帐户上分析设备，并表示其 iOS 和 Android 应用程序也有类似的测试（Claude 支持）"
-    },
-    {
-     "title": "为什么Visa有望迎来自2019年以来表现最好的一年",
-     "url": "https://www.tmtpost.com/8255995.html",
-     "time": "12-29 09:39",
-     "ts": 1798508371,
-     "summary": "这家支付巨头的股价今年以来已上涨近28%，并正逼近创纪录的收盘价。",
-     "source": "钛媒体"
     },
     {
      "title": "北美旺季备货压到仓里，选品和供应链该怎么调？",
@@ -2263,6 +2305,15 @@ window.DATA = {
      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=510",
      "source": "Hacker News",
      "zh": "删除 Claude 的欺诈预防测试"
+    },
+    {
+     "title": "Humane",
+     "url": "https://www.yanirnulman.com/humane",
+     "time": "12-29 09:13",
+     "ts": 1798506830,
+     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 18 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "人道"
     },
     {
      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
@@ -2320,18 +2371,9 @@ window.DATA = {
      "url": "https://inference.coop/",
      "time": "12-29 08:18",
      "ts": 1798503526,
-     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 23 # Comments: 5",
+     "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 34 # Comments: 6",
      "source": "Hacker News",
      "zh": "推理合作社"
-    },
-    {
-     "title": "Progress in the slow removal of high memory",
-     "url": "https://lwn.net/Articles/1111617/",
-     "time": "12-29 07:09",
-     "ts": 1798499372,
-     "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 19 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "慢速清除高内存的进展"
     },
     {
      "title": "Trump's attempts to prop up coal aren't working",
@@ -2545,22 +2587,6 @@ window.DATA = {
      "source": "Solidot"
     },
     {
-     "title": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？",
-     "url": "https://www.baijing.cn/question/639735",
-     "time": "12-28 15:01",
-     "ts": 1798441315,
-     "summary": "我们30人团队做休闲模拟经营手游，去年Q4在韩国Google Play上线，起量期DAU约3万。最近收到平台通知，要求补齐GRAC分级信息并调整游戏内付费抽奖展示，否则面临下架风险。我们已对照GRAC自查表修改了年龄提示和广告标识，但发现韩语本地化文本里仍有未标注的概率说明，审核反馈也说不清具体哪一条不合规。现在卡在不",
-     "source": "白鲸出海"
-    },
-    {
-     "title": "东南亚小包清关时效波动，备货和退货该怎么调整？",
-     "url": "https://www.baijing.cn/question/639734",
-     "time": "12-28 14:47",
-     "ts": 1798440464,
-     "summary": "做美妆个护的，团队12人，主攻印尼和菲律宾，走Shopee跨境小包。最近两个月清关时效波动很大，印尼线从7天拉到14天以上，菲律宾线也有10天左右。原来按7天时效备的货，现在经常断货或压仓，退货率从5%涨到9%。试过改走本地仓，但SKU多、周转慢，压货成本吃不消。现在卡在备货节奏和退货处理上：是继续用小包、提前备货，还",
-     "source": "白鲸出海"
-    },
-    {
      "title": "What if your data analytics agent can learn in between requests?",
      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
      "time": "12-23 00:00",
@@ -2586,6 +2612,15 @@ window.DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
+     "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+     "time": "12-29 10:21",
+     "ts": 1798510862,
+     "summary": "Samsung is preparing two new audio products, the Galaxy Studio over-ear headphones and the Galaxy Buds Active ear-hook earbuds, and today both have leaked in cl",
+     "source": "GSMArena",
+     "zh": "三星首款头戴式耳机和耳挂式耳机图片泄露"
+    },
     {
      "title": "What’s new in Android’s December 2026 Google System Updates",
      "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
@@ -2782,15 +2817,6 @@ window.DATA = {
      "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had t",
      "source": "DPReview",
      "zh": "Leica Q3 43 Monochrom：令人难以置信的传感器，锐利的镜头。有疑问吗？"
-    },
-    {
-     "title": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4",
-     "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
-     "time": "12-28 23:49",
-     "ts": 1798472942,
-     "summary": "After revealing the phone’s design and color options last week, Honor has now revealed the launch date for the X90 Pro Max. The brand has also confirmed the pho",
-     "source": "GSMArena",
-     "zh": "配备 7 英寸显示屏和 13,500mAh 电池的荣耀 X90 Pro Max 将于 1 月 4 日发布"
     },
     {
      "title": "The camera gear DPReview editors have loved most over the past decade",
