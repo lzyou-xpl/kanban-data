@@ -1,6 +1,6 @@
 // data.js —— 各行业源真实数据(最近7天,北京时间,新→旧)。fetch.py 抓取 → digest.py 补 AI 要点+翻译。
 window.DATA = {
- "generated_at": "2026-12-29 11:08",
+ "generated_at": "2026-12-29 11:40",
  "recent_days": 7,
  "industries": [
   {
@@ -10,36 +10,68 @@ window.DATA = {
    "total": 13,
    "items": [
     {
-     "title": "诺瓦聚变：“诺瓦一号”实现首次等离子体点亮",
-     "url": "https://finance.eastmoney.com/news/1351,202612293966633185.html",
-     "time": "12-29 10:59",
-     "ts": 1798513170,
-     "summary": "诺瓦聚变今日宣布，公司第一代核心验证装置“诺瓦一号”实现首次等离子体点亮。这一节点标志着公司从物理与工程设计、关键部件研制与总装集成，正式迈入物理实验阶段，具备了开展高参数等离子体实验的能力，FRC-SMR（场反位形小型模块化聚变堆）商业化路径完成关键一跃。 （文章来源：金十数据快讯）",
+     "title": "房贷贴息若扩大范围，楼市库存或消化得更快",
+     "url": "https://wallstreetcn.com/articles/3789097",
+     "time": "12-29 11:33",
+     "ts": 1798515229,
+     "summary": "中泰证券认为，全国性购房贷款贴息政策能有效减轻微观购房负担并加速宏观楼市去化，若适度放宽政策门槛将进一步加快库存消化，但需警惕过度扩围带来的财政资金效率边际递减。 12月28日，中泰证券在最新研报中对10月1日起实施的全国性购房贷款贴息政策进行了深度拆解。报告称，该政策的核心增量在于通过财政定向补贴直接干预需求端，其对",
+     "source": "华尔街见闻"
+    },
+    {
+     "title": "美国对进口自中国的活页文件夹发起反规避调查",
+     "url": "https://finance.eastmoney.com/news/1355,202612293966645979.html",
+     "time": "12-29 11:29",
+     "ts": 1798514942,
+     "summary": "据中国贸易救济信息网，12月21日，应Coalition of Domestic Folder Manufacturers的申请，美国商务部对进口自中国的活页文件夹反倾销案发起反规避调查，审查使用中国产纸板在马来西亚和泰国加工完成的活页文件夹是否规避了美国对中国涉案产品现行的反倾销措施。 2022年11月2日，美国商务",
      "source": "东方财富股票"
     },
     {
-     "title": "印度对华手机壳征收反倾销税",
-     "url": "https://finance.eastmoney.com/news/1355,202612293966633076.html",
-     "time": "12-29 10:58",
-     "ts": 1798513101,
-     "summary": "据中国贸易救济信息网，2026年12月23日，印度财政部税收局发布第42/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月24日对原产于或进口自中国的手机壳（Mobile Covers）作出的反倾销肯定性终裁建议，决定征收为期5年的反倾销税，生产商东莞强硕科技有限责任公司（Dongguan Q",
+     "title": "上海农商银行“鑫动能+”线上赋能平台获“金信通”金融科技创新应用奖",
+     "url": "https://finance.eastmoney.com/news/1586,202612293966645724.html",
+     "time": "12-29 11:27",
+     "ts": 1798514836,
+     "summary": "近日，中国信息通信研究院主办的2026年度“金信通”金融科技创新应用案例评选结果正式公布，上海农商银行“鑫动能+”线上赋能平台在全国800余个申报项目中获“智新实践”金融科技创新应用奖。 科技企业的成长除金融支持外，还需要政策咨询、产业对接、股权融资、人才服务、财税法律等多方面资源。然而，这些资源往往分散在不同部门和专",
      "source": "东方财富股票"
     },
     {
-     "title": "御风翱翔完成数亿元天使轮融资",
-     "url": "https://finance.eastmoney.com/news/1354,202612293966632810.html",
-     "time": "12-29 10:58",
-     "ts": 1798513080,
-     "summary": "近日，陕西御风翱翔科技有限责任公司完成数亿元天使轮融资，由西安财金集团旗下两支基金——西安财金硬科技天使创业投资合伙企业（有限合伙）、西安财金拨改投投资合伙企业（有限合伙）联合投资。资金将主要用于可重复使用空天飞行器系列产品的试验验证，以及研发团队扩充与市场拓展等。（文章来源：人民财讯）",
+     "title": "半导体产业链国产化加速，催化板块行情，科创200ETF鹏华涨超2%",
+     "url": "https://finance.eastmoney.com/news/1353,202612293966645685.html",
+     "time": "12-29 11:26",
+     "ts": 1798514786,
+     "summary": "半导体产业链盘中活跃，消息面上，国产化加速，蚂蚁百灵发布并开源新一代Flash模型Ling-3.3-flash，已完成对平头哥真武系列AI芯片的适配。目前，真武AI芯片已在蚂蚁阿福、灵光等核心C端产品中实现规模化部署，在高并发的真实生产环境中支撑用户请求。此外，摩尔线程公告称，公司拟在2026MUSA开发者大会发布应用",
      "source": "东方财富股票"
     },
     {
-     "title": "福耀集团发布新品 高精度贴装产线100%国产化",
-     "url": "https://finance.eastmoney.com/news/11219,202612293966633836.html",
-     "time": "12-29 10:57",
-     "ts": 1798513023,
-     "summary": "上证报中国证券网讯（记者陈铭）12月29日，福耀集团、福耀科技大学、福金微电子联合实验室新产品发布会在福耀集团举行，三方联合发布“Chrolight·流光系列”产品。 据介绍，该系列产品将红、绿、蓝三色发光芯片与AM驱动芯片集成于尺寸仅为0.5×0.5×0.4毫米的微型灯珠中，实现单颗灯珠亮度与色彩的独立控制，并通过高",
+     "title": "恒生科技指数涨幅扩大至2%",
+     "url": "https://finance.eastmoney.com/news/11792,202612293966645830.html",
+     "time": "12-29 11:26",
+     "ts": 1798514764,
+     "summary": "恒生科技指数涨幅扩大至2%，恒生指数现涨1.16%。",
      "source": "东方财富股票"
+    },
+    {
+     "title": "摩尔线程拟发布多款AI新产品，科创芯片设计ETF鹏华涨超3%",
+     "url": "https://finance.eastmoney.com/news/1353,202612293966645560.html",
+     "time": "12-29 11:24",
+     "ts": 1798514694,
+     "summary": "消息面上，摩尔线程公告称，公司拟在2026MUSA开发者大会发布应用于AI大模型训练、推理等场景的新产品，包括MTTS6000、MTTT1000及相关AI基础设施产品、MTTS180、MTTX500等产品。 银河证券分析指出，外部许可风险加速倒逼国产设备验证导入节奏提速。虽然短期在高端参数指标和长期稳定性上与海外存在差",
+     "source": "东方财富股票"
+    },
+    {
+     "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
+     "url": "https://wallstreetcn.com/articles/3789093",
+     "time": "12-29 11:03",
+     "ts": 1798513408,
+     "summary": "亚特兰大联储GDPNow模型对2026年四季度美国GDP环比折年率的预测已下修至0.78%，较12月初3.1%的高点累计回落2.3个百分点。但这一数字未必意味着美国经济动能崩塌，也未必构成美联储1月加息的障碍。 东吴证券在12月28日发布的海外周报中指出，预测值走低主要来自净出口拖累，反映内生增长动能的私人国内最终购买",
+     "source": "华尔街见闻"
+    },
+    {
+     "title": "“古巴不是伊朗”！美军空袭后业内如何研判？一文盘点古巴主要矿产",
+     "url": "https://futures.eastmoney.com/news/1765,202612293966631537.html",
+     "time": "12-29 10:54",
+     "ts": 1798512869,
+     "summary": "美国于当地时间周一凌晨对古巴发动的空袭，一度引发了全球市场对潜在经济冲击的担忧，不少投资者不禁联想到伊朗战争带来的连锁反应。不过，至少就目前而言，业内专家普遍预计此次最新军事行动的影响将相对温和。 “古巴既不是委内瑞拉，也不是伊朗，”美国战略与国际研究中心(CSIS)研究员Henry Ziemer表示，“这次的局势要可",
+     "source": "东方财富资讯"
     },
     {
      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
@@ -72,6 +104,14 @@ window.DATA = {
      "ts": 1798512502,
      "summary": "国内大型国有银行正酝酿新一轮网络安全投入。 据路透周二报道，三位知情人士透露，工商银行、农业银行和建设银行计划在2027年将网络安全支出提高约10%至15%，用于升级计算机系统、收紧安全控制，并扩大后量子加密技术的试点。其中一家银行2027年的网安预算增幅约为15%，而今年的增幅不到5%。如果明年发生重大网络攻击，银行",
      "source": "华尔街见闻"
+    },
+    {
+     "title": "阿联酋央行：石油产量回升之下 2027年经济预计重拾增长势头",
+     "url": "https://finance.eastmoney.com/news/1352,202612293966639425.html",
+     "time": "12-29 10:47",
+     "ts": 1798512463,
+     "summary": "阿联酋中央银行（CBUAE）预测，2027年该国实际国内生产总值（GDP）将增长9.4%，较2026年预计的1.3%增速有所加快，得益于石油产量回升以及非石油部门活动增强。 此前央行9月发布的《2026年经济回顾》预计今年整体GDP增长1.6%，2027年将增长10.4%；其中，预计非石油GDP今年增长0.9%，而20",
+     "source": "东方财富资讯"
     },
     {
      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -140,22 +180,6 @@ window.DATA = {
      "source": "东方财富资讯"
     },
     {
-     "title": "2027年黄金能否重启牛市？专家：美联储加息空间有限 新涨势正充能！",
-     "url": "https://finance.eastmoney.com/news/11253,202612293966604243.html",
-     "time": "12-29 10:02",
-     "ts": 1798509754,
-     "summary": "由于美联储维持其“鹰派倾向”，黄金市场在2027 年开局就将面临挑战，价格目前在每盎司3600美元附近盘整。但一位分析师认为，美联储大幅提高利率的能力正变得越来越有限，这可能为黄金的又一次历史性上涨创造条件。 美国投资公司GraniteShares的首席执行官Will Rhind在接受最新采访时表示，在美联储货币政策出",
-     "source": "东方财富资讯"
-    },
-    {
-     "title": "半导体涨价的风吹到成熟制程 部分报价明年一季度或升两成",
-     "url": "https://stock.eastmoney.com/news/11134,202612293966602832.html",
-     "time": "12-29 10:02",
-     "ts": 1798509748,
-     "summary": "据台湾经济日报今日报道，半导体供应链消息称，明年一季度，部分成熟制程代工报价将大涨两成。 报道称，这一轮成熟制程供需格局转变，来自供给、需求两端的共同变化。台积电、三星相继缩减8英寸晶圆代工产能，与此同时，AI服务器单机功耗显著提升，带动电源管理IC、功率半导体的需求快速增长。不少代工厂把原本用于驱动IC的高压制程产能",
-     "source": "东方财富资讯"
-    },
-    {
      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "time": "12-29 09:30",
@@ -191,14 +215,6 @@ window.DATA = {
      "source": "华尔街见闻"
     },
     {
-     "title": "估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”",
-     "url": "https://wallstreetcn.com/articles/3789085",
-     "time": "12-29 08:57",
-     "ts": 1798505844,
-     "summary": "CoreWeave的估值已接近自建同等规模算力的成本。若股价进一步走低，这家AI新型云服务商（neocloud）可能成为大型云厂商或私募股权机构的收购目标。 今年以来，随着市场对其前景的信心减弱，CoreWeave股价已下跌超20%。计入620亿美元债务，截至周四，公司企业价值为937亿美元，相当于每吉瓦在运容量约55",
-     "source": "华尔街见闻"
-    },
-    {
      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
      "time": "12-29 08:50",
@@ -206,14 +222,6 @@ window.DATA = {
      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
      "source": "MarketWatch",
      "zh": "这个假期，这些围绕人工智能、财富等话题的对话听起来很聪明"
-    },
-    {
-     "title": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
-     "url": "https://wallstreetcn.com/articles/3782813",
-     "time": "12-29 08:43",
-     "ts": 1798505008,
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻"
     },
     {
      "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
@@ -797,15 +805,6 @@ window.DATA = {
      "zh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。"
     },
     {
-     "title": "Transforming raw NMR spectra into precise molecular structures",
-     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-     "time": "12-23 23:21",
-     "ts": 1798039260,
-     "summary": "General Science",
-     "source": "Google Research",
-     "zh": "将原始 NMR 光谱转化为精确的分子结构"
-    },
-    {
      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
      "time": "12-23 23:00",
@@ -858,15 +857,6 @@ window.DATA = {
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande",
      "source": "OpenAI",
      "zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能"
-    },
-    {
-     "title": "Embedding-free topic discovery in Google Shopping",
-     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-     "time": "12-22 23:57",
-     "ts": 1797955060,
-     "summary": "Machine Intelligence",
-     "source": "Google Research",
-     "zh": "Google 购物中的免嵌入主题发现"
     },
     {
      "title": "Bringing real-time security oversight to AI agents",
@@ -1423,6 +1413,22 @@ window.DATA = {
    "total": 9,
    "items": [
     {
+     "title": "毛里塔尼亚内马市光伏储能混合供电项目举行竣工仪式",
+     "url": "https://www.in-en.com/article/html/energy-2344455.shtml",
+     "time": "12-29 19:24",
+     "ts": 1798543451,
+     "summary": "12月24日，中国电建承建的毛里塔尼亚内马市光伏储能混合供电项目竣工，总统加兹瓦尼出席剪彩。该项目为中企在毛首个多能互补微电网，年发电880万千瓦时，减排CO₂约6400吨/年；提升当地供水能力至2万立方米/日，解决城镇及畜牧业用水难题，并惠及周边多个城市。项目EPC模式建设，提前45天完工。",
+     "source": "国际能源网"
+    },
+    {
+     "title": "投运！南非乌莫115MW光伏电站项目",
+     "url": "https://www.in-en.com/article/html/energy-2344453.shtml",
+     "time": "12-29 19:13",
+     "ts": 1798542781,
+     "summary": "12月24日，中国能建承建的南非乌莫115MW光伏项目正式商运。项目位于北开普省，含光伏电站、32公里输电线路及储能基础工程，是EDF乌莫风光储一体化项目关键部分，通过虚拟电厂模式协同900公里外风电与储能系统，向国家电网提供最高75MW可调度电力。项目年发电约3亿千瓦时，助力南非能源转型与绿色低碳发展。",
+     "source": "国际能源网"
+    },
+    {
      "title": "国投集团雅砻江流域水风光一体化基地两座大型风光电站同步投产",
      "url": "https://www.in-en.com/article/html/energy-2344452.shtml",
      "time": "12-29 18:40",
@@ -1444,22 +1450,6 @@ window.DATA = {
      "time": "12-29 17:36",
      "ts": 1798536970,
      "summary": "12月28日，国家电投集团董事长刘明胜拜访中国中煤董事长王树东，双方就深化能源合作座谈。围绕能源安全新战略、“两个联营”、大基地建设等深入交流，一致同意巩固战略伙伴关系，在煤炭供应、电力开发等领域加强协同，保障国家能源安全，助力新型能源体系建设。",
-     "source": "国际能源网"
-    },
-    {
-     "title": "重庆市“十五五”能源发展规划：2030年电力装机超53GW、新能源装机达12GW",
-     "url": "https://www.in-en.com/article/html/energy-2344449.shtml",
-     "time": "12-29 17:21",
-     "ts": 1798536090,
-     "summary": "重庆市印发《“十五五”能源发展规划（2026—2030年）》，明确到2030年初步建成清洁低碳安全高效新型能源体系：电力装机超5300万千瓦，外电入渝达2600万千瓦，清洁能源装机占比50%；推进风光水火储一体化，新能源装机达1200万千瓦，水电850万千瓦，生物质发电75万千瓦；加快川渝特高压、抽水蓄能、储气库群等重",
-     "source": "国际能源网"
-    },
-    {
-     "title": "江西电力现货市场转正式运行！",
-     "url": "https://www.in-en.com/article/html/energy-2344448.shtml",
-     "time": "12-29 17:10",
-     "ts": 1798535409,
-     "summary": "江西电力现货市场自2025年10月1日启动连续结算试运行，历经一年以上多场景检验，运行平稳有序。经江西省政府同意并报国家发改委、国家能源局备案，决定自2026年12月26日起正式运行，支撑能源安全、绿色低碳转型与经济社会发展。",
      "source": "国际能源网"
     },
     {
@@ -2126,6 +2116,51 @@ window.DATA = {
    "total": 5,
    "items": [
     {
+     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+     "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "time": "12-29 11:01",
+     "ts": 1798513285,
+     "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned",
+     "source": "The Hacker News",
+     "zh": "mailcow 警告针对 SOGo 缺陷的攻击可能会暴露服务器上的每个邮箱"
+    },
+    {
+     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+     "time": "12-29 01:00",
+     "ts": 1798477239,
+     "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details",
+     "source": "The Hacker News",
+     "zh": "⚡ 回顾：iPhone 0-Day、Halo2Shell、无审查AI模型、W3C数据泄露、Coinbase黑客攻击等"
+    },
+    {
+     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+     "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+     "time": "12-29 00:27",
+     "ts": 1798475260,
+     "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial ",
+     "source": "The Hacker News",
+     "zh": "React2Shell攻击者窃取LiteLLM主密钥，创建预算为100万美元的虚拟密钥"
+    },
+    {
+     "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+     "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+     "time": "12-29 00:09",
+     "ts": 1798474164,
+     "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, accordin",
+     "source": "The Hacker News",
+     "zh": "黑客在 PyPI 上发布了 9 个 AdalFlow 后门，其中包含能够“幸免于”卸载的窃取工具"
+    },
+    {
+     "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+     "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+     "time": "12-29 00:04",
+     "ts": 1798473890,
+     "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to dist",
+     "source": "The Hacker News",
+     "zh": "CryRaster 在 npm 包的 SVG 徽标中隐藏了 CryBound RAT 的 64 MB Windows 安装程序"
+    },
+    {
      "title": "A Tour of Hacktivism in the United States",
      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
      "time": "12-28 22:30",
@@ -2179,20 +2214,100 @@ window.DATA = {
    "total": 16,
    "items": [
     {
+     "title": "徐文伟：一边“去专家化”，一边渴求老师傅经验，AI时代的创新机会藏在哪？",
+     "url": "https://www.huxiu.com/article/4917956.html?f=rss",
+     "time": "12-29 11:35",
+     "ts": 1798515316,
+     "summary": "本文来自微信公众号： 复旦管院 ，编辑：王菲妮，责编：孙睿，作者：复旦管院，原文标题：《徐文伟：一边“去专家化”，一边渴求老师傅经验，AI时代的创新机会藏在哪？| 智能涌见》过去，企业遇到棘手的技术难题，往往会请经验丰富的专家来“把把关”。如今，AI也能在短时间内给出一份有理有据的分析报告，甚至提出多种解决方案。可是，",
+     "source": "虎嗅"
+    },
+    {
+     "title": "补完漫威宇宙，就是为了看懂这些英语烂梗...",
+     "url": "https://www.huxiu.com/article/4916870.html?f=rss",
+     "time": "12-29 11:35",
+     "ts": 1798515300,
+     "summary": "漫威宇宙双关特辑",
+     "source": "虎嗅"
+    },
+    {
+     "title": "博士点自主审核名单公布后，矿业大学开始上太空",
+     "url": "https://www.huxiu.com/article/4917952.html?f=rss",
+     "time": "12-29 11:29",
+     "ts": 1798514941,
+     "summary": "本文来自微信公众号： 高校历史现况研究 ，作者：高历研12月23日，教育部公布《2026年新增学位授予资格自主审核单位名单》：新增28所博士自主审核单位、41所硕士自主审核单位。数字不起眼，事情不小。从2018年首批19所985加国科大开始，博士学位授权自主审核这张门票，被985攥了整整八年。这一次，28所新增单位里，",
+     "source": "虎嗅"
+    },
+    {
+     "title": "摩托罗拉小折叠手机 Razr 27 认证曝光，支持 15W 无线快充",
+     "url": "https://www.ithome.com/1/048/939.htm",
+     "time": "12-29 11:28",
+     "ts": 1798514933,
+     "summary": "IT之家 12 月 29 日消息，科技媒体 Notebookcheck 昨日（12 月 28 日）发布博文，报道称摩托罗拉小折叠手机 Razr 27 已出现在无线充电联盟（WPC）的认证数据库中。该机于 2026 年 12 月 27 日登记，支持 Qi2.2.1 标准，并兼容扩展功率配置（EPP），无线快充功率最高可达",
+     "source": "IT之家"
+    },
+    {
+     "title": "一文盘点古巴主要矿产",
+     "url": "https://www.huxiu.com/article/4917950.html?f=rss",
+     "time": "12-29 11:22",
+     "ts": 1798514537,
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘美国于当地时间周一凌晨对古巴发动的空袭，一度引发了全球市场对潜在经济冲击的担忧，不少投资者不禁联想到伊朗战争带来的连锁反应。不过，至少就目前而言，业内专家普遍预计此次最新军事行动的影响将相对温和。“古巴既不是委内瑞拉，也不是伊朗，”美国战略与国际研究中心(CSIS)研究员Hen",
+     "source": "虎嗅"
+    },
+    {
+     "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+     "url": "https://www.ithome.com/1/048/937.htm",
+     "time": "12-29 11:22",
+     "ts": 1798514534,
+     "summary": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具",
+     "source": "IT之家"
+    },
+    {
+     "title": "96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩",
+     "url": "https://www.ithome.com/1/048/936.htm",
+     "time": "12-29 11:20",
+     "ts": 1798514453,
+     "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程发布了面向个人智算时代的显卡新品 —— MTT S180。MTT S180 定位第四代 GPU，宣称是智能时代首款全功能 GPU，拥有 96GB 超大显存。MTT S180 支持前沿大模型本地 AI",
+     "source": "IT之家"
+    },
+    {
+     "title": "WIPO 公布华为全新车型外观设计专利，或为鸿蒙智行尊界首款旗舰 SUV",
+     "url": "https://www.ithome.com/1/048/935.htm",
+     "time": "12-29 11:20",
+     "ts": 1798514436,
+     "summary": "IT之家 12 月 29 日消息，当地时间 12 月 25 日，华为技术有限公司申请的“汽车及汽车部件”专利获世界知识产权组织（WIPO）公布。该专利的国际注册号为 DM/243607，国际申请日、注册日均为 2024 年 12 月 20 日，专利权人是华为技术有限公司。该专利展示了一款全新的大型 SUV 外观设计，整",
+     "source": "IT之家"
+    },
+    {
+     "title": "词元工厂，正在成为城市竞争的新筹码",
+     "url": "https://www.huxiu.com/article/4917947.html?f=rss",
+     "time": "12-29 11:18",
+     "ts": 1798514313,
+     "summary": "本文来自微信公众号： 巨潮WAVE ，编辑：杨旭然，作者：小卢鱼，原文标题：《2026词元经济观察：词元工厂，正在成为城市竞争的新筹码 | 巨潮》今年三月份，Token的中文名被正式确定为“词元”，标志着这个人工智能领域最重要的技术计量单位，真正获得了自己在经济学意义上的身份。国家数据局将其定义为“智能时代的价值锚点”",
+     "source": "虎嗅"
+    },
+    {
+     "title": "法国站法语本地化描述不到位，退货率飙到18%该怎么取舍？",
+     "url": "https://www.baijing.cn/question/639742",
+     "time": "12-29 11:17",
+     "ts": 1798514277,
+     "summary": "做家居收纳的，团队12人，刚在法国站起量，月GMV约8万欧。商品详情页和售后邮件只做了英法双语机翻，法语描述里尺寸和材质表述不准确，近两个月退货率从9%涨到18%，退货集中在大件收纳柜，单件退货运费约25欧。试过找翻译公司重写前20个SKU的页面，但改完后备货周期拉长到45天，退货只降了2个点。现在卡在：是先继续投钱做",
+     "source": "白鲸出海"
+    },
+    {
+     "title": "三星 Galaxy S27 Ultra 手机渲染图曝光：5 种配色",
+     "url": "https://www.ithome.com/1/048/934.htm",
+     "time": "12-29 11:15",
+     "ts": 1798514152,
+     "summary": "IT之家 12 月 29 日消息，SammyGuru 媒体撰稿人 Chris Franklin 昨日（12 月 29 日）发布系列渲染图，展示了三星 Galaxy S27 Ultra 旗舰手机，并直观呈现了 5 种配色效果。颜色方面，IT之家此前报道，Galaxy S27 Ultra 预计提供五种颜色：Aqua Blu",
+     "source": "IT之家"
+    },
+    {
      "title": "盘点丨2026年，谁的IPO梦碎了？",
      "url": "https://www.tmtpost.com/8256023.html",
      "time": "12-29 11:03",
      "ts": 1798513391,
      "summary": "98家企业告别A股IPO。",
      "source": "钛媒体"
-    },
-    {
-     "title": "换视角看风景：兰博基尼 Temerario Spyder 敞篷版首秀洛杉矶街头",
-     "url": "https://www.ithome.com/1/048/920.htm",
-     "time": "12-29 10:57",
-     "ts": 1798513072,
-     "summary": "IT之家 12 月 29 日消息，兰博基尼（Lamborghini）于 12 月 24 日启动新一轮宣传攻势，发布了一组 Temerario Spyder 敞篷超跑的洛杉矶街拍图片。IT之家曾于 11 月报道，全新敞篷超跑 Temerario Spyder 耀目登场，首次在 Spyder 车型上搭载可伸缩硬顶，可在 1",
-     "source": "IT之家"
     },
     {
      "title": "沙特COD签收率掉到68%，物流时效和回款怎么抠？",
@@ -2203,76 +2318,13 @@ window.DATA = {
      "source": "白鲸出海"
     },
     {
-     "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
-     "url": "https://www.huxiu.com/article/4917932.html?f=rss",
-     "time": "12-29 10:55",
-     "ts": 1798512959,
-     "summary": "本文来自微信公众号： 夕小瑶科技说 ，作者：阿雅为了抓倒卖账号的人，Anthropic到底有多拼？竟然在大家使用的Claude桌面端里，偷偷塞了一个加密程序，专门用来监控我们的电脑。监控的内容也是事无巨细啊，包括电脑上装了什么杀毒软件、有没有使用代理、硬盘有没有加密，甚至连在Claude窗口里5秒钟敲了几次键盘、动了几",
-     "source": "虎嗅"
-    },
-    {
-     "title": "美国南瓜咋搞那么大的？",
-     "url": "https://www.huxiu.com/article/4917389.html?f=rss",
-     "time": "12-29 10:55",
-     "ts": 1798512900,
-     "summary": "谁给南瓜用上了九龙拉棺？",
-     "source": "虎嗅"
-    },
-    {
-     "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
-     "url": "https://www.ithome.com/1/048/915.htm",
-     "time": "12-29 10:54",
-     "ts": 1798512892,
-     "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。MTT T1000 支持原生 FP4 精度，搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用。“一般的中小企业，可能买一张卡",
-     "source": "IT之家"
-    },
-    {
-     "title": "“大空头”伯里谈Anthropic：会做空，而且时机已近",
-     "url": "https://www.huxiu.com/article/4917926.html?f=rss",
-     "time": "12-29 10:53",
-     "ts": 1798512818,
-     "summary": "本文来自微信公众号： AI价值官 ，作者：AI价值官美东时间12月21日上午9点21分，离开盘还有9分钟，24/7 Wall St.刊出了迈克尔·伯里在专栏Cassandra Unchained订户群里的回复。有订户嫌看跌期权太贵，想知道Anthropic股价涨到多少，伯里才会考虑大举做空。“对，会做空，而且很近了。”",
-     "source": "虎嗅"
-    },
-    {
-     "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
-     "url": "https://www.ithome.com/1/048/908.htm",
-     "time": "12-29 10:51",
-     "ts": 1798512696,
-     "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布驱动 AI 基础设施核心算力的旗舰级 GPU——MTT S6000。IT之家从发布会现场获悉，MTT S6000 具备全精度、高算力、大带宽、超互联的特性。大显存高带宽，面向万亿级大",
-     "source": "IT之家"
-    },
-    {
-     "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
-     "url": "https://www.ithome.com/1/048/902.htm",
-     "time": "12-29 10:49",
-     "ts": 1798512599,
-     "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造，单台性能号称强于某“国际旗舰 BXXX”。IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造",
-     "source": "IT之家"
-    },
-    {
-     "title": "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个",
-     "url": "https://www.ithome.com/1/048/895.htm",
-     "time": "12-29 10:43",
-     "ts": 1798512202,
-     "summary": "IT之家 12 月 29 日消息，科技媒体 electrek 昨日（12 月 28 日）发布博文，梳理了全球首富埃隆 · 马斯克（Elon Musk）过去 2 年提出的 28 项关于特斯拉的预测（截至 2026 年 12 月 31 日），结果显示只有 7 项按期实现，命中率约为 25%。该媒体梳理了马斯克在 2025 ",
-     "source": "IT之家"
-    },
-    {
-     "title": "战魔田默｜一家门店的价值，不能只算卖货的账",
-     "url": "https://www.huxiu.com/article/4917915.html?f=rss",
-     "time": "12-29 10:40",
-     "ts": 1798512026,
-     "summary": "本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜一家门店的价值，不能只算卖货的账》一家门店赚了钱，企业却可能因此少赚了钱；一家门店亏了钱，企业却可能因为它的存在而多赚了钱。2026年9月，俞敏洪透露，东方甄选计划在三年内开设一千家实体门店。此后，东方甄选又提出由小型体验店、中型生活店和大型会员",
-     "source": "虎嗅"
-    },
-    {
-     "title": "2026年，消费者的钱都花到哪里去了？",
-     "url": "https://www.huxiu.com/article/4917918.html?f=rss",
-     "time": "12-29 10:39",
-     "ts": 1798511971,
-     "summary": "本文来自微信公众号： Fast Company中文版 ，作者：Mos Wu、Yao，原文标题：《2026 年，消费者的钱都花到哪里去了？》过去一年，商场里的品牌与业态愈发多样，实体门店在零售体系中的角色也在悄然改变。在一线城市的高端购物中心，专业运动品牌的门店越来越多，有些甚至与奢侈品牌做起了邻居。习惯在网上淘二手货的",
-     "source": "虎嗅"
+     "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+     "url": "https://facebookresearch.github.io/DeFormer/",
+     "time": "12-29 10:34",
+     "ts": 1798511660,
+     "summary": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "DeFormer：基于潜在的音乐源分离超越四个茎"
     },
     {
      "title": "巴西跨境店税制调整后，投放CPA涨到多少才该停投？",
@@ -2288,14 +2340,6 @@ window.DATA = {
      "time": "12-29 10:32",
      "ts": 1798511529,
      "summary": "冬天的街头，正在从一种颜色变成明媚的多种色彩。",
-     "source": "钛媒体"
-    },
-    {
-     "title": "今日图表：美国运通可能会迎来强势回归",
-     "url": "https://www.tmtpost.com/8256075.html",
-     "time": "12-29 10:16",
-     "ts": 1798510570,
-     "summary": "尽管盈利持续增长、消费者支出依然强劲，美国运通的股价今年仍下跌了17%。",
      "source": "钛媒体"
     },
     {
@@ -2315,12 +2359,13 @@ window.DATA = {
      "source": "钛媒体"
     },
     {
-     "title": "苹果的AI投入策略帮助它赢下2026，更聪明的Siri或许能助力2027",
-     "url": "https://www.tmtpost.com/8256019.html",
-     "time": "12-29 09:54",
-     "ts": 1798509279,
-     "summary": "苹果有望成为今年“七巨头”中表现最好的股票。要做到这一点，它需要在2027年兑现其在AI代理方面的承诺。",
-     "source": "钛媒体"
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+     "time": "12-29 10:05",
+     "ts": 1798509949,
+     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/ Comments URL: https://news.ycombinator.com/item?id=51097830 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "由于缺乏资金，Linux 手册页不再维护"
     },
     {
      "title": "韩国网红报价比日本低三成，但素材转化差一半，怎么判断？",
@@ -2344,17 +2389,25 @@ window.DATA = {
      "url": "https://openuncensored.com",
      "time": "12-29 09:30",
      "ts": 1798507804,
-     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 17 # Comments: 5",
      "source": "Hacker News",
      "zh": "用于无审查模型的 OpenRouter"
     },
     {
-     "title": "北美旺季备货压到仓里，选品和供应链该怎么调？",
-     "url": "https://www.baijing.cn/question/639737",
+     "title": "汽车代工，困在第一代",
+     "url": "https://www.tmtpost.com/8255850.html",
      "time": "12-29 09:27",
-     "ts": 1798507672,
-     "summary": "去年旺季前我们把SKU从40个扩到120个，北美海外仓备货量按预测翻倍，结果到11月底有35%的货没动，退货率还冲到18%，仓租和尾程运费吃掉毛利。今年想从选品和供应链两头改：只留周转快的款、分批小单补货，但卡在不知道该按什么标准砍SKU、补货频次怎么定。有同行能说说你们旺季前的选品筛选和备货节奏是怎么定的吗？",
-     "source": "白鲸出海"
+     "ts": 1798507650,
+     "summary": "中国车企出海送来新订单，为什么也只把代工厂当第一站？",
+     "source": "钛媒体"
+    },
+    {
+     "title": "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确",
+     "url": "https://www.tmtpost.com/8255957.html",
+     "time": "12-29 09:26",
+     "ts": 1798507602,
+     "summary": "当天美国对古巴哈瓦那港军事设施发动打击，军工股与邮轮股走势分化，市场人气同时承压。",
+     "source": "钛媒体"
     },
     {
      "title": "Removing a fraud prevention test from Claude",
@@ -2370,27 +2423,9 @@ window.DATA = {
      "url": "https://www.yanirnulman.com/humane",
      "time": "12-29 09:13",
      "ts": 1798506830,
-     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 43 # Comments: 10",
      "source": "Hacker News",
      "zh": "人道"
-    },
-    {
-     "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-     "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-     "time": "12-29 09:12",
-     "ts": 1798506728,
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/it",
-     "source": "Hacker News",
-     "zh": "电子产品的未来是欧洲的：汉堡的一家主权工厂[视频]"
-    },
-    {
-     "title": "Springer Nature websites offline for days after cyberattack",
-     "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-     "time": "12-29 09:05",
-     "ts": 1798506350,
-     "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=",
-     "source": "Hacker News",
-     "zh": "施普林格自然网站在网络攻击后离线数天"
     },
     {
      "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
@@ -2639,6 +2674,23 @@ window.DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Dolphin’s latest update fixes broken graphics and adds hotkey support",
+     "url": "https://www.androidauthority.com/dolphin-emulator-2612-snapdragon-graphics-fix-hotkeys-3750434/",
+     "time": "12-29 11:23",
+     "ts": 1798514590,
+     "summary": "Your GameCube and Wii games can finally look right again.",
+     "source": "Android Authority",
+     "zh": "Dolphin 的最新更新修复了损坏的图形并添加了热键支持"
+    },
+    {
+     "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+     "url": "https://sspai.com/post/120982",
+     "time": "12-29 10:39",
+     "ts": 1798511963,
+     "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
+     "source": "少数派"
+    },
+    {
      "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
      "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
      "time": "12-29 10:21",
@@ -2773,15 +2825,6 @@ window.DATA = {
      "zh": "MagSafe Monday：HiWe 钱包是我日常携带的新钱包，可容纳现金、9 张卡和“查找我的”功能"
     },
     {
-     "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
-     "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
-     "time": "12-29 03:11",
-     "ts": 1798485065,
-     "summary": "The tool was reportedly intended to catch account farms and Claude access resellers.",
-     "source": "Android Authority",
-     "zh": "克劳德的桌面应用程序有一个隐藏工具，能够收集有关您的电脑的大量详细信息"
-    },
-    {
      "title": "Using my Mac to research family history",
      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
      "time": "12-29 02:55",
@@ -2875,14 +2918,6 @@ window.DATA = {
      "time": "12-28 11:33",
      "ts": 1798428839,
      "summary": "突破通用控制限制，让三指手势也能传递。查看全文",
-     "source": "少数派"
-    },
-    {
-     "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-     "url": "https://sspai.com/post/121734",
-     "time": "12-28 07:21",
-     "ts": 1798413669,
-     "summary": "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全",
      "source": "少数派"
     },
     {
